@@ -1,0 +1,325 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "The mum effect, a project member's reluctance to report bad news about a troubled project, has been recognized as an important contributor to project failure; if bad news about a project's status is withheld from senior management, troubled projects can escalate and become runaway software projects.",
+  "bukti": [
+   {
+    "kutipan": "The mum effect – a project member's reluctance to report bad news about a troubled project – has been recognized as an important contributor to project failure.",
+    "halaman": 2,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "If bad news about a project's status is withheld from senior management, troubled projects can escalate and become runaway software projects.",
+    "halaman": 3,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To examine how fault responsibility and time urgency affect a project member's IT project reporting decision, using the basic whistle-blowing model adapted from Dozier and Miceli (1985).",
+  "bukti": [
+   {
+    "kutipan": "We draw upon the basic whistle-blowing model adapted from Dozier and Miceli (1985) to examine how fault responsibility and time urgency ultimately affect a project member's IT project reporting decision.",
+    "halaman": 2,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "In this study, we examine empirically the effects of fault responsibility and time urgency on bad news reporting behavior by investigating how these variables exert their influence on the central decision model from whistle-blowing theory shown in Figure 2.",
+    "halaman": 8,
+    "bagian": "3.2. Influencing Factors"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pertanyaan penelitian eksplisit; studi dirumuskan dengan enam hipotesis (H1-H6)."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "To complete the empirical testing of Smith and Keil's (2003) theoretical model; advancing research on time within the IS community; the first time that these two factors have been empirically investigated using a theoretically grounded model.",
+  "bukti": [
+   {
+    "kutipan": "Thus, one major contribution of our study is to complete the empirical testing of Smith and Keil's (2003) theoretical model.",
+    "halaman": 17,
+    "bagian": "7. Contributions and Directions for Future Research"
+   },
+   {
+    "kutipan": "Thus, another contribution of our study is in advancing research on time within the IS community.",
+    "halaman": 17,
+    "bagian": "7. Contributions and Directions for Future Research"
+   },
+   {
+    "kutipan": "This study represents the first time that these two factors have been empirically investigated using a theoretically grounded model.",
+    "halaman": 4,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "The model has been adopted by IS researchers investigating this phenomenon (Keil et al., 2004; Smith and Keil, 2003; Smith et al., 2001); Smith et al. (2001) empirically examine the level of behavioral immorality and risk, and Keil et al. (2004) test information asymmetry.",
+  "bukti": [
+   {
+    "kutipan": "the model has been adopted by IS researchers investigating this phenomenon (Keil et al., 2004; Smith and Keil, 2003; Smith et al., 2001).",
+    "halaman": 4,
+    "bagian": "2. Theoretical Background"
+   },
+   {
+    "kutipan": "For example, Smith et al. (2001) empirically examine the level of behavioral immorality and risk, and Keil et al. (2004) test information asymmetry.",
+    "halaman": 17,
+    "bagian": "7. Contributions and Directions for Future Research"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "Bad news reporting has received only limited attention from IS researchers and has focused on a relatively small number of factors; fault responsibility has never been measured in the IT project reporting context; the effect of time urgency is not known because it has never been subjected to an empirical test in the context of the IT project environment; the central decision-making model has only been empirically tested on two occasions.",
+  "bukti": [
+   {
+    "kutipan": "To date, bad news reporting has received only limited attention from IS researchers and has focused on a relatively small number of factors.",
+    "halaman": 3,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "this construct has never been measured in the IT project reporting context.",
+    "halaman": 3,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "Unlike the other factors, the effect of time urgency is not known because it has never been subjected to an empirical test in the context of the IT project environment.",
+    "halaman": 3,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "To date, however, the central decision-making model has only been empirically tested on two occasions",
+    "halaman": 6,
+    "bagian": "3.1. Central Decision-Making Model"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "An experiment with a two-factor, four-cell design with two exogenous variables (fault responsibility and time urgency) manipulated independently at two levels; each subject read a short scenario about a troubled software project called CAPS and assumed the role of a project team member; subjects were randomly assigned to one of the four treatment conditions; six hypotheses corresponding to the six paths in the research model.",
+  "bukti": [
+   {
+    "kutipan": "The experiment involved a two-factor, four-cell design with two exogenous variables (fault responsibility and time urgency) that are manipulated independently at two levels.",
+    "halaman": 8,
+    "bagian": "4. Research Methodology"
+   },
+   {
+    "kutipan": "Each subject was asked to read a short scenario about a troubled software project called CAPS and to assume the role of a project team member",
+    "halaman": 8,
+    "bagian": "4. Research Methodology"
+   },
+   {
+    "kutipan": "Subjects were randomly assigned to one of the four treatment conditions.",
+    "halaman": 9,
+    "bagian": "4.2. Procedure"
+   },
+   {
+    "kutipan": "We explicitly state six hypotheses corresponding to the six paths in the research model",
+    "halaman": 5,
+    "bagian": "3. Research Model"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "A total of 192 undergraduate students enrolled in an introductory information systems course at a large urban university in the southeastern United States; thirty-three subjects were dropped because they could not answer a question designed to check if they had read the scenario; the mean age of the remaining 159 subjects was 22.8 years and the mean work experience was 2.6 years; forty-five percent of the subjects were male and 55 percent were female.",
+  "bukti": [
+   {
+    "kutipan": "A total of 192 undergraduate students enrolled in an introductory information systems course at a large urban university in the southeastern United States were recruited for the study.",
+    "halaman": 9,
+    "bagian": "4.3. Subjects"
+   },
+   {
+    "kutipan": "Thirty-three subjects were dropped from the subject pool because they could not answer a question that was designed to check if subjects had actually read the scenario or not.",
+    "halaman": 9,
+    "bagian": "4.3. Subjects"
+   },
+   {
+    "kutipan": "The mean age of the remaining 159 subjects was 22.8 years, and the mean work experience was 2.6 years.",
+    "halaman": 10,
+    "bagian": "4.3. Subjects"
+   },
+   {
+    "kutipan": "Forty-five percent of the subjects were male, and 55 percent were female.",
+    "halaman": 10,
+    "bagian": "4.3. Subjects"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "All measurement scales were validated through extensive pilot testing involving six rounds of experimentation; the Cronbach's alphas (0.75 and 0.95) were deemed adequate; a 2x2 multiple analysis of variance (MANOVA) with perceived fault responsibility and perceived time urgency as dependent variables; to test the robustness of the results, the analysis was re-ran including those subjects who failed the reading comprehension question; Partial Least Squares (PLS) analysis for measurement validation and for testing the paths, with the bootstrapping method (with 500 resamples); common method bias; a post-hoc test of the reporting decision difference between subjects with work experience as a member of a software development project team (n = 50) and those with no experience (n = 109).",
+  "bukti": [
+   {
+    "kutipan": "We validated all measurement scales through extensive pilot testing of the experimental materials involving six rounds of experimentation aimed at fine-tuning the scenario, the manipulations, and the instrumentation.",
+    "halaman": 10,
+    "bagian": "4.4. Measures"
+   },
+   {
+    "kutipan": "The Cronbach’s alphas (0.75 and 0.95) were deemed adequate for both.",
+    "halaman": 10,
+    "bagian": "5.1. Manipulation Checks"
+   },
+   {
+    "kutipan": "We performed a 2x2 multiple analysis of variance (MANOVA) with perceived fault responsibility and perceived time urgency as the dependent variables",
+    "halaman": 10,
+    "bagian": "5.1. Manipulation Checks"
+   },
+   {
+    "kutipan": "In order to test the robustness of our results, we re-ran the analysis including those subjects who failed the reading comprehension question.",
+    "halaman": 10,
+    "bagian": "5.1. Manipulation Checks"
+   },
+   {
+    "kutipan": "We used Partial Least Squares (PLS) analysis (with PLS Graph version 3.0) for measurement validation and for testing the paths hypothesized in the research model",
+    "halaman": 11,
+    "bagian": "5.2. Partial Least Squares Analysis"
+   },
+   {
+    "kutipan": "employed the bootstrapping method (with 500 resamples) to obtain the t-values corresponding to each path",
+    "halaman": 14,
+    "bagian": "5.4. Structural Model"
+   },
+   {
+    "kutipan": "Thus, common method bias is unlikely to be a serious concern in this study.",
+    "halaman": 15,
+    "bagian": "5.5. Assessing Common Method Bias"
+   },
+   {
+    "kutipan": "we conducted a post-hoc test to check the reporting decision difference between two groups: those with work experience as a member of a software development project team (n = 50) and those with no experience (n = 109).",
+    "halaman": 15,
+    "bagian": "6. Discussion and Implications"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "Willingness to report bad news had an R2 value of 0.32 (the research model accounts for 32 percent of the variance); perceived fault responsibility had an indirect positive effect through the assessment of whether the status ought to be reported (β = 0.35) and a direct positive effect on the willingness to report bad news (β = 0.16), supporting H3 and H4; perceived time urgency had a positive effect on the assessment of whether the status ought to be reported (β = 0.22) and on the assessment of personal responsibility to report (β = 0.12), supporting H5 and H6; fault responsibility exerts both direct and indirect influence on willingness to report bad news, while time urgency exerts only an indirect influence.",
+  "bukti": [
+   {
+    "kutipan": "The final dependent construct, willingness to report bad news, had an R2 value of 0.32, indicating that the research model accounts for 32 percent of the variance in the dependent variable.",
+    "halaman": 13,
+    "bagian": "5.4. Structural Model"
+   },
+   {
+    "kutipan": "Perceived fault responsibility had an indirect positive effect through the assessment of whether the status ought to be reported (β = 0.35, p < 0.01) as well as a direct positive effect on the willingness to report bad news (β = 0.16, p < 0.05), thus supporting both H3 and H4.",
+    "halaman": 14,
+    "bagian": "5.4. Structural Model"
+   },
+   {
+    "kutipan": "Perceived time urgency had a positive effect on the assessment of whether the status ought to be reported (β = 0.22, p < 0.01) and on the assessment of personal responsibility to report (β = 0.12, p < 0.05), thus supporting both H5 and H6.",
+    "halaman": 14,
+    "bagian": "5.4. Structural Model"
+   },
+   {
+    "kutipan": "Fault responsibility exerts both direct and indirect influence on willingness to report bad news, while time urgency was found only to exert an indirect influence on willingness to report bad news.",
+    "halaman": 2,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "The basic whistle-blowing model holds in an IT project context, and both fault responsibility and time urgency can have significant effects on an individual's willingness to report bad news; managers may be able to increase willingness to report by emphasizing that there is a narrow window of time to correct defects before a project is delivered; by keeping fault responsibility low and maintaining a sense of time urgency, managers may be able to reduce the incidence of project failure.",
+  "bukti": [
+   {
+    "kutipan": "we confirmed that the basic whistle-blowing model holds in an IT project context and found that both fault responsibility and time urgency can have significant effects on an individual's willingness to report bad news.",
+    "halaman": 2,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "With respect to time urgency, our results suggest that managers may be able to increase individuals' willingness to report by emphasizing that there is a narrow window of time to correct defects before a project is delivered",
+    "halaman": 2,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "If managers can make use of these results by creating an environment that encourages bad news reporting (by keeping fault responsibility low and maintaining a sense of time urgency), they may be able to reduce the incidence of project failure.",
+    "halaman": 17,
+    "bagian": "7. Contributions and Directions for Future Research"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Theoretically identifying and empirically testing these factors, allowing further extension of the basic whistle-blowing model in the context of IT project management; examine other situations along the continuum (e.g., the case of an internal department other than an outside vendor that bears some responsibility); address the individual-difference issue of time urgency.",
+  "bukti": [
+   {
+    "kutipan": "Theoretically identifying and empirically testing these factors are worthwhile goals for future research and may allow further extension of the basic whistle-blowing model in the context of IT project management.",
+    "halaman": 18,
+    "bagian": "7. Contributions and Directions for Future Research"
+   },
+   {
+    "kutipan": "in future studies it may be fruitful to examine other situations along this continuum (e.g., the case of an internal department other than an outside vendor that bears some responsibility).",
+    "halaman": 18,
+    "bagian": "7. Contributions and Directions for Future Research"
+   },
+   {
+    "kutipan": "Future research may be able to address this individual-difference issue of time urgency.",
+    "halaman": 18,
+    "bagian": "7. Contributions and Directions for Future Research"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "The experiment is based on role playing scenarios; the decision choice presented to the subjects represents a necessarily narrow and simplified view of the options available; subjects' self-reported behavioral intentions were measured rather than actual behaviors; using student subjects can be seen as a limitation; the subjects' personal characteristics were not measured, assuming a similar level of sensitivity to time urgency.",
+  "bukti": [
+   {
+    "kutipan": "First, our experiment is based on role playing scenarios.",
+    "halaman": 15,
+    "bagian": "6. Discussion and Implications"
+   },
+   {
+    "kutipan": "Second, the decision choice presented to the subjects in our experiment represents a necessarily narrow and simplified view of the options available",
+    "halaman": 15,
+    "bagian": "6. Discussion and Implications"
+   },
+   {
+    "kutipan": "Third, we have measured subjects' self-reported behavioral intentions rather than actual behaviors.",
+    "halaman": 15,
+    "bagian": "6. Discussion and Implications"
+   },
+   {
+    "kutipan": "Finally, using student subjects can be seen as a limitation.",
+    "halaman": 15,
+    "bagian": "6. Discussion and Implications"
+   },
+   {
+    "kutipan": "In this study, we did not measure the subjects' personal characteristics and assumed that subjects had a similar level of sensitivity to time urgency.",
+    "halaman": 18,
+    "bagian": "7. Contributions and Directions for Future Research"
+   }
+  ],
+  "catatan": ""
+ }
+]

@@ -1,0 +1,22 @@
+# Versi mengikuti lingkungan eksperimen (Python 3.11.9, CUDA 12.6)
+torch==2.6.0
+transformers==4.51.3
+datasets==3.5.0
+accelerate==1.6.0
+peft==0.15.2
+bitsandbytes==0.45.5
+optuna==4.3.0
+scikit-learn==1.9.1
+scipy==1.17.1
+pandas==3.0.6
+numpy
+matplotlib
+openai==2.32.0
+python-dotenv
+pymupdf==2.1
+faiss-cpu==1.15.1
+bert-score==0.3.13
+rouge-score==0.1.2
+openpyxl
+tqdm
+jupyter

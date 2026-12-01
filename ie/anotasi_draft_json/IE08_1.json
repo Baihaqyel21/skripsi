@@ -1,0 +1,227 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "Software bug prediction is a vital activity in development and maintenance to identify flawed code, and software fault prediction still has much scope for work.",
+  "bukti": [
+   {
+    "kutipan": "Software bug prediction becomes the vital activity during software development and maintenance. Fault prediction model able to engaged to identify flawed software code by utilizing machine learning techniques.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Although software fault prediction has still so much scope to work.",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To compare various Bayesian network classifiers and how they are useful for bugs prediction, regarding ROC, AUC and the H-measure.",
+  "bukti": [
+   {
+    "kutipan": "The objective of this paper to compare various Bayesian network and classifier and how they are useful for bugs prediction. Regarding ROC, AUC and lastly introduced H-measure.",
+    "halaman": 8,
+    "bagian": "8. Conclusion and future work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pertanyaan penelitian eksplisit."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pernyataan kontribusi eksplisit selain judul 'prototype ... comprehensive model'."
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "Different approaches have been applied for software fault prediction (SFP), such as statistical method, expert-driven models, and various machine learning algorithms; the result between SVM and Naive Bayes was justified after experimenting using nine different datasets from NASA MDP; the combined techniques by Chen et al. (Random sampling + NB + C4.5 and RS + K-nearest neighbor) using promise and NASA MDP datasets; the cross-project fault prediction concept by using the Transfer NB method.",
+  "bukti": [
+   {
+    "kutipan": "Different approaches have been applied for software fault prediction(SFP) such as statistical method, expert-driven models, and various machine learning algorithms[1].",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "justify the result between SVM and Naive Bayes after experimenting using nine different datasets from NASA MDP.",
+    "halaman": 2,
+    "bagian": "2. Related work"
+   },
+   {
+    "kutipan": "The combined techniques by Chen et al.[12] Random sampling(Rs) + NB + C4.5 and RS + K-nearest neighbor(KNN) using promise and NASA MDP dataset.",
+    "halaman": 2,
+    "bagian": "2. Related work"
+   },
+   {
+    "kutipan": "applied cross-project fault prediction concept in an experiment by using Transfer NB method",
+    "halaman": 2,
+    "bagian": "2. Related work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "The Naive Bayes model involved in SFP has limitations: in spite of restriction of network architecture, it applies the assumption of conditional interdependency.",
+  "bukti": [
+   {
+    "kutipan": "The Naive Bayes model[6] also involved in SFP with limitations. In spite of restriction of network architecture, it applies assumption of conditional interdependency.",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "Bayesian classifiers such as SAN (searching all possible arcs over the class variable), SAND (similar to the SAN operator, with discarding) and the forest augmenter (establishing dependencies among variables by the number of disjoint trees); the experiments consist of preprocessing, classification evaluation and statistical testing; ID or attributes with null variance are abandoned and continuous features are converted into discrete values by the algorithm of Irani and Faiyad; every dataset is partitioned randomly into 2/3 training and 1/3 testing, iterated ten to fifteen times.",
+  "bukti": [
+   {
+    "kutipan": "SAN searches for the all possible arcs over the class variable(y)",
+    "halaman": 5,
+    "bagian": "5. Augmented NB classification Techniques"
+   },
+   {
+    "kutipan": "Selective Augmented Naive Bayes with Discarding (SAND) It is similar to SAN operator",
+    "halaman": 5,
+    "bagian": "5. Augmented NB classification Techniques"
+   },
+   {
+    "kutipan": "By the number of disjoint trees, the forest augmenter establishes dependencies among variables.",
+    "halaman": 5,
+    "bagian": "5. Augmented NB classification Techniques"
+   },
+   {
+    "kutipan": "The preprocessing and classification evaluation are two most crucial phase of the experiments. The final steps are statistical testing.",
+    "halaman": 6,
+    "bagian": "6. Experiment Design"
+   },
+   {
+    "kutipan": "Every dataset needs to partition into two mutually exclusive sets randomly, one for(2/3) training and other for testing(1/3), for avoiding sampling bias this partitioned need to be iterate to ten to fifteen times.",
+    "halaman": 6,
+    "bagian": "6.2. Data Preprocessing"
+   },
+   {
+    "kutipan": "Many of the Bayesian learner are not capable to manage continuous features, so it is converted into discrete values by algorithm of Irani and Faiyad",
+    "halaman": 6,
+    "bagian": "6.2. Data Preprocessing"
+   },
+   {
+    "kutipan": "so ID or attribute which have null variance will be abandon",
+    "halaman": 6,
+    "bagian": "6.2. Data Preprocessing"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "Two open source datasets: NASA datasets from the Metric data program repository of NASA, and the Eclipse dataset from the Eclipse foundation; static code parameters include object-oriented (OO) metrics, Halstead metrics, LOC, and McCabe complexity.",
+  "bukti": [
+   {
+    "kutipan": "we have considered two open source datasets, first is NASA datasets which freely available and can be directly downloaded from the repository(Metric data program) of NASA. Second is Eclipse dataset; it is also openly can be obtained from Eclipse foundation.",
+    "halaman": 6,
+    "bagian": "6.1. Datasets"
+   },
+   {
+    "kutipan": "The static code parameters are heterogeneous, which includes object-oriented(OO) metrics, Halstead metrics, LOC, and McCabe complexity.",
+    "halaman": 6,
+    "bagian": "6.1. Datasets"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "Performance measurement with the ROC (receiver operating characteristics) method and H-measure parameters (α = β = 2); the Friedman test, a nonparametric way to detect multiple test attempts, and, when the Friedman test rejects the null hypothesis, the Nemenyi test for comparing all the factors with each other.",
+  "bukti": [
+   {
+    "kutipan": "A common performance measurement tools are ROC(receiver operating characteristics) method.",
+    "halaman": 6,
+    "bagian": "6.3. Classifier assessment"
+   },
+   {
+    "kutipan": "When their is no extra information about c is available, then a symmetric distribution is propose with α = β = 2 called H-measure parameters.",
+    "halaman": 8,
+    "bagian": "6.3. Classifier assessment"
+   },
+   {
+    "kutipan": "The Friedman test is considers for this two factors, it is a nonparametric way to detect multiple test attempt.",
+    "halaman": 8,
+    "bagian": "7. Testing"
+   },
+   {
+    "kutipan": "When the Friedman rejected null hypothesis, Nemenyi test is applied for comparing all the factor with each other.",
+    "halaman": 8,
+    "bagian": "7. Testing"
+   }
+  ],
+  "catatan": "Prosedur hanya dideskripsikan; hasil pengujian tidak dilaporkan."
+ },
+ {
+  "aspek": "Main finding",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada hasil eksperimen (angka AUC/H-measure atau uji statistik) yang dilaporkan."
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "The augmented classifier can be better performing than other Bayesian classifiers, but boosting performance makes the model complicated; the random forest can be a supportive model rather than BN for better classification, more predictive and less costly.",
+  "bukti": [
+   {
+    "kutipan": "As from the study, the augmented classifier can be better performing than another Bayesian classifier. If we want to boost performance than, then the model will become complicated.",
+    "halaman": 8,
+    "bagian": "8. Conclusion and future work"
+   },
+   {
+    "kutipan": "Our supportive model rather then BN can be the random forest for better classification, the model can be more predictive and less costly.",
+    "halaman": 8,
+    "bagian": "8. Conclusion and future work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "The performance of the Support vector machine and Neural network in such situations is still unexplored; additional information besides static code, about inter-module relation and metrics requirements, in the fault prediction model.",
+  "bukti": [
+   {
+    "kutipan": "There can be many queries that performance of the Support vector machine and Neural network under such situation, that area is still unexplored.",
+    "halaman": 8,
+    "bagian": "8. Conclusion and future work"
+   },
+   {
+    "kutipan": "According to latest research the addition information besides static code in fault prediction model. That additional information is about inter-module relation and metrics requirements.",
+    "halaman": 8,
+    "bagian": "8. Conclusion and future work"
+   }
+  ],
+  "catatan": "Arah lanjutan dinyatakan secara tidak tegas; perlu dicek penilai."
+ },
+ {
+  "aspek": "Limitation",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Penulis tidak menyatakan keterbatasan."
+ }
+]

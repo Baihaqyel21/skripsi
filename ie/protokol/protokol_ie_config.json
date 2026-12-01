@@ -1,0 +1,341 @@
+{
+ "protocol_version": "1.0",
+ "locked": true,
+ "paths": {
+  "pilot_pdfs": "ie/Sample IE",
+  "manifest": "ie/ie_manifest.csv",
+  "human_reference_xlsx": "ie/IE_human_reference_draft.xlsx",
+  "human_reference_json": "ie/anotasi_draft_json",
+  "trial_pdfs": "ie/uji_coba_segmentasi_unduh",
+  "hf_home": "hf_cache"
+ },
+ "preprocessing": {
+  "extractor": "pymupdf",
+  "unicode_normalization": "NFKC",
+  "ligature_map": {
+   "↵": "ff"
+  },
+  "dehyphenation": "keep_if_hyphenated_form_in_document_or_(joined_form_absent_and_prefix_in_compound_list)_else_join",
+  "header_footer_min_page_fraction": 0.3,
+  "header_footer_final": "TRIAL_DONE",
+  "references_headings": [
+   "References",
+   "REFERENCES",
+   "Bibliography",
+   "BIBLIOGRAPHY",
+   "Literature Cited"
+  ],
+  "keep_appendix_after_references": true,
+  "keep_tables_and_captions": true,
+  "footnotes": "size<body-0.8, bottom 28%, starts with digit/symbol -> kind footnote, kept as separate paragraph",
+  "heading_rules": {
+   "numbered": "scheme_from_Introduction(roman+letter|dotted); sequential_numbering_required; maxsize>=body-0.3 or (>=body-1.2 and bold/caps); title<=15 words, capitalized, no final period",
+   "run_in": "dotted>=2 levels, split at first period or question mark within heading font",
+   "paren_labels": "level 3 in roman scheme if sequential and font differs from body (caps standalone or run-in with colon)",
+   "keyword": "fixed list, maxsize>=body-2.5",
+   "appendix": "letter labels after references",
+   "fallback": "if <3 numbered: style of anchor headings",
+   "final": "TRIAL_DONE"
+  },
+  "ocr": {
+   "engine": "ocrmypdf+tesseract",
+   "language": "eng",
+   "min_alnum_chars_per_page": 50,
+   "final": "TRIAL_DONE_NOT_EXERCISED",
+   "requires_images": true
+  },
+  "code": "ie/pipeline/preprocess.py",
+  "segmentation_version_trial": "seg-0.5",
+  "reading_order": "two_column_if_left_and_right_each_ge_15pct_chars_fullwidth_blocks_split_segments",
+  "header_footer_band": 0.08,
+  "header_footer_min_pages": 3,
+  "rotated_text": "drop_and_count",
+  "cover_page_markers": true,
+  "front_matter": "title=first_largest_items_max3; drop_between_title_and_abstract_marker_if_found_else_keep",
+  "captions": "Fig./Figure/Table N followed by . : - or all caps",
+  "abstract_keywords_small_text_as_body": true,
+  "paragraph_merge": "body without final punctuation + next body starting lowercase/punct",
+  "references_start": "last_references_heading_including_numbered",
+  "column_midpoint": "text_extent"
+ },
+ "chunking": {
+  "tokenizer": "Qwen/Qwen2.5-7B-Instruct",
+  "max_tokens_including_overlap": 512,
+  "overlap_tokens": 64,
+  "overlap_within_section_only": true,
+  "split_priority": [
+   "paragraph",
+   "sentence",
+   "token"
+  ],
+  "page_break_is_boundary": false,
+  "code": "ie/pipeline/chunking.py",
+  "overlap_word_boundary_and_retokenized_le_64": true,
+  "sentence_split_protected_abbreviations": [
+   "et al.",
+   "e.g.",
+   "i.e.",
+   "Fig.",
+   "Eq.",
+   "vs.",
+   "No.",
+   "Sec.",
+   "Ref.",
+   "cf."
+  ]
+ },
+ "embedding": {
+  "model": "BAAI/bge-m3",
+  "output": "dense",
+  "dtype": "fp16",
+  "normalize": true,
+  "max_length": 1024,
+  "embed_text": "article_title | section_path \\n chunk_text",
+  "query_prefix": "",
+  "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "loader": "transformers AutoModel, CLS pooling, L2 normalize"
+ },
+ "index": {
+  "type": "faiss.IndexFlatIP",
+  "scope": "per_article"
+ },
+ "retrieval": {
+  "top_k": 5,
+  "similarity_threshold": null,
+  "tie_break": "chunk_order",
+  "max_context_tokens": 2560
+ },
+ "generation": {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "adapter": null,
+  "dtype": "bfloat16",
+  "do_sample": false,
+  "repetition_penalty": 1.0,
+  "max_new_tokens": 2048,
+  "batch_size": 1,
+  "seed": 42,
+  "chat_template": "tokenizer_default",
+  "one_call_per_aspect": true,
+  "retry_on_invalid_output": false,
+  "context_order": "retrieval_rank",
+  "context_header": "[Context {i} | pages: {pages} | section: {section}]",
+  "system_prompt": "You are an information extraction assistant for systematic literature reviews.",
+  "general_instruction": "Use only the retrieved context from the current article. Extract information only when it is explicitly supported by the text. Return the aspect name, extracted information, verbatim textual evidence, and source page number(s). If the retrieved context does not provide sufficient support, return \"not reported\". Do not use external knowledge or invent missing information.",
+  "output_schema": {
+   "aspect": "str",
+   "information": "str",
+   "evidence": [
+    {
+     "quote": "str",
+     "pages": [
+      "int"
+     ]
+    }
+   ],
+   "status": [
+    "available",
+    "not reported"
+   ]
+  },
+  "status_map": {
+   "available": "tersedia",
+   "not reported": "not reported"
+  },
+  "output_format": "Output format: return only one JSON object, without any other text, with these keys in this order:\n{\"aspect\": \"<aspect name>\",\n \"information\": \"<extracted information in English; empty string if not reported>\",\n \"evidence\": [{\"quote\": \"<text copied verbatim from the context>\", \"pages\": [<page numbers>]}],\n \"status\": \"available\" or \"not reported\"}\nIf status is \"not reported\", evidence must be an empty list."
+ },
+ "aspects": [
+  {
+   "no": 1,
+   "aspect": "Research problem",
+   "from_table_3_9": true,
+   "query": "What main research problem does this study aim to address?",
+   "rule": "Extract the explicitly stated problem addressed by the current study. Do not substitute limitations of previous studies for the current research problem."
+  },
+  {
+   "no": 2,
+   "aspect": "Research objective",
+   "from_table_3_9": false,
+   "query": "What are the objectives or aims of this study?",
+   "rule": "Extract the objectives or aims stated by the authors for the current study. Do not formulate new objectives and do not infer them from the results."
+  },
+  {
+   "no": 3,
+   "aspect": "Research questions",
+   "from_table_3_9": true,
+   "query": "What research questions are explicitly stated in this study?",
+   "rule": "Extract all explicitly stated research questions and preserve their order. Do not turn research objectives into research questions."
+  },
+  {
+   "no": 4,
+   "aspect": "Research contribution",
+   "from_table_3_9": false,
+   "query": "What does this paper propose or introduce that is new compared with previous work?",
+   "rule": "Extract the contributions (methods, artifacts, systems, or knowledge) explicitly claimed by the authors. Do not add contributions that the authors do not claim."
+  },
+  {
+   "no": 5,
+   "aspect": "Previous method",
+   "from_table_3_9": false,
+   "query": "What approaches have other authors proposed in related work?",
+   "rule": "Extract methods, techniques, or tools attributed to previous or related studies. Do not report the methods used in the current study."
+  },
+  {
+   "no": 6,
+   "aspect": "Research gap",
+   "from_table_3_9": true,
+   "query": "What limitations or unresolved issues in previous research motivate this study?",
+   "rule": "Extract the explicitly stated gap in previous knowledge, methods, or evidence. Do not report limitations of the current study as the research gap."
+  },
+  {
+   "no": 7,
+   "aspect": "Research design",
+   "from_table_3_9": false,
+   "query": "What are the steps of the proposed approach or the experimental design of this study?",
+   "rule": "Extract the research design, approach, or procedure of the current study as described by the authors. Do not assign a design category that is not supported by the text."
+  },
+  {
+   "no": 8,
+   "aspect": "Dataset",
+   "from_table_3_9": true,
+   "query": "What data or research objects are actually used in this study?",
+   "rule": "Extract the names and sources of datasets, repositories, projects, participants, documents, systems, or other research objects actually used. Exclude data mentioned only in previous studies."
+  },
+  {
+   "no": 9,
+   "aspect": "Validation",
+   "from_table_3_9": false,
+   "query": "What experimental setup and evaluation metrics are used to assess the results?",
+   "rule": "Extract the testing or evaluation procedures actually carried out in the current study. Do not report evaluations that are only planned for future work."
+  },
+  {
+   "no": 10,
+   "aspect": "Main finding",
+   "from_table_3_9": true,
+   "query": "What main findings are reported from the analysis or evaluation?",
+   "rule": "Extract the main findings, including reported values, directions, and relevant conditions. Do not substitute claimed contributions or future expectations for findings."
+  },
+  {
+   "no": 11,
+   "aspect": "Main conclusion",
+   "from_table_3_9": false,
+   "query": "What are the final conclusions and implications of the proposed work?",
+   "rule": "Extract the conclusions stated by the authors based on their results. Do not substitute numerical results or untested expectations for conclusions."
+  },
+  {
+   "no": 12,
+   "aspect": "Future direction",
+   "from_table_3_9": false,
+   "query": "What is planned as future work?",
+   "rule": "Extract only future work or research directions explicitly suggested by the authors. Do not generate new recommendations."
+  },
+  {
+   "no": 13,
+   "aspect": "Limitation",
+   "from_table_3_9": false,
+   "query": "What are the limitations and threats to validity of this study?",
+   "rule": "Extract the limitations of the current study acknowledged by the authors. Do not add your own criticism or limitations, and do not report gaps in previous research as limitations."
+  }
+ ],
+ "evaluation": {
+  "retrieval": [
+   "Hit@5",
+   "MRR@5",
+   "evidence_coverage"
+  ],
+  "gold_mapping": {
+   "unit": "one_reference_quote",
+   "merge_split_quotes": true,
+   "partial_rule": "one_full_sentence_or_50pct_contiguous_alnum",
+   "partial_manual_review": true
+  },
+  "status": {
+   "metric": "macro_f1",
+   "zero_division": 0,
+   "only_aspects_with_both_statuses": true
+  },
+  "bertscore": {
+   "package": "bert-score==0.3.13",
+   "lang": "en",
+   "model_type": "roberta-large",
+   "num_layers": 17,
+   "idf": false,
+   "rescale_with_baseline": true,
+   "revision": "722cf37b1afa9454edce342e7895e588b6ff1d59",
+   "hub_id": "FacebookAI/roberta-large"
+  },
+  "rougeL": {
+   "package": "rouge-score==0.1.2",
+   "use_stemmer": true,
+   "measure": "fmeasure"
+  },
+  "evidence_check": {
+   "checks": [
+    "quote_in_source",
+    "quote_supports_answer",
+    "page_correct"
+   ],
+   "pair_passes_if": "all_quotes_pass"
+  },
+  "latency": {
+   "timer": "time.perf_counter",
+   "cuda_synchronize": true,
+   "components": [
+    "preprocess_index",
+    "retrieval",
+    "generation",
+    "total"
+   ]
+  },
+  "comparison": {
+   "available_case": "tiap konfigurasi pada pasangan yang acuan dan keluarannya sama-sama memuat informasi (proposal 3.3.9)",
+   "complete_case": "pasangan yang acuannya memuat informasi dan dijawab ketiga konfigurasi",
+   "statistics": {
+    "block": "artikel",
+    "score": "rata-rata pasangan dalam artikel",
+    "omnibus": "friedman",
+    "pairwise": "wilcoxon signed-rank, zero_method=zsplit, dua sisi",
+    "correction": "holm (3 pasangan per metrik)",
+    "alpha": 0.05,
+    "metrics": [
+     "hit@5",
+     "mrr@5",
+     "coverage",
+     "bertscore_complete_case",
+     "rougeL_complete_case"
+    ],
+    "status_macro_f1": "deskriptif, tidak diuji (dihitung per aspek)"
+   }
+  }
+ },
+ "proposals_approved": "2026-11-20",
+ "section_priority": {
+  "formula": "score(a, c) = cosine(q_a, c) + lambda * match(a, section_path_c)",
+  "match": "regex (case-insensitive, re.search) on \" > \".join(section_path); 1 if found, else 0",
+  "configurations": {
+   "SP0": 0.0,
+   "SP05": 0.05,
+   "SP10": 0.1
+  },
+  "labels": {
+   "SP0": "Tanpa section priority (λ = 0)",
+   "SP05": "Section priority λ = 0,05",
+   "SP10": "Section priority λ = 0,10"
+  },
+  "sections": {
+   "Research problem": "abstract|introduction",
+   "Research objective": "abstract|introduction|conclusion|concluding|summary",
+   "Research questions": "introduction|research question|\\bRQ|method|design|experiment",
+   "Research contribution": "abstract|introduction|conclusion|concluding|summary",
+   "Previous method": "related work|background|literature|state of the|previous|introduction",
+   "Research gap": "abstract|introduction|related work|background|literature|state of the",
+   "Research design": "method|approach|design|procedure|framework|architecture|experiment",
+   "Dataset": "data|experiment|setup|case stud|subject|material|evaluation",
+   "Validation": "evaluation|validation|experiment|result|threats|case stud|application",
+   "Main finding": "result|finding|evaluation|discussion|experiment|abstract",
+   "Main conclusion": "conclusion|concluding|summary",
+   "Future direction": "conclusion|concluding|summary|future|discussion|outlook|threats",
+   "Limitation": "limitation|threats|discussion|conclusion|concluding|summary"
+  }
+ }
+}

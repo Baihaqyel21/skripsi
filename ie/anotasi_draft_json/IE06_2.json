@@ -1,0 +1,284 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "With the increasing adoption of Design-by-Contract (DBC) methodologies, evidence of bad design practices can be found in programs that combine actual production code with interface contracts; if these problems are not addressed properly, they may hinder the quality benefits of DBC development, such as encapsulation, maintainability, and readability.",
+  "bukti": [
+   {
+    "kutipan": "With the increasing adoption of Design-by-Contract (DBC) methodologies in formal software development, evidence of bad design practices can similarly be found in programs that combine actual production code with interface contracts.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "If these problems are not addressed properly, they may hinder the quality benefits of DBC development, such as encapsulation, maintainability, and readability.",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To present a catalog of bad smells that appear during DBC practice, considering JML as the language for specifying contracts.",
+  "bukti": [
+   {
+    "kutipan": "This paper presents a catalog of bad smells that appear during DBC practice, considering JML as the language for specifying contracts.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pertanyaan penelitian eksplisit."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "A catalog of DBC code smells with JML as the target contract language, with six smells described in detail (Open Doors, Field Obsession, Illogical Contracts, Complexity Magnetism, Long Specs, and Specification Overkill); an evaluation of bad smells in student projects and classes from the JML models API.",
+  "bukti": [
+   {
+    "kutipan": "A catalog of DBC code smells with JML as the target contract language (Section IV).",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "Evaluation of bad smells in student projects, and classes from the JML models API (Section V).",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "Six smells are described in detail: Open Doors, Field Obsession, Illogical Contracts, Complexity Magnetism, Long Specs, and Specification Overkill.",
+    "halaman": 4,
+    "bagian": "IV. A Catalog of Bad Smells in DBC Development"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "Fowler et al. presented 22 bad code smells as indications of issues in code that can be solved by refactoring; Wake presented bad smells by means of a standard format (smell name, symptoms, causes, what to do, payoff, and contraindications); Mantyla et al. developed a taxonomy classifying the 22 code smells proposed by Fowler into 7 higher-level categories; Tsantalis et al. presented JDeodorant; Correa et al. defined OCL smells as constructions in OCL expressions that affect the understandability or maintainability of OCL specifications.",
+  "bukti": [
+   {
+    "kutipan": "Fowler et al. [1] presented 22 bad code smells as indications that there are issues in code that can be solved by refactoring.",
+    "halaman": 10,
+    "bagian": "VI. Related Work"
+   },
+   {
+    "kutipan": "Wake [9] presented bad smells by means of a standard format which introduces the smell name, symptoms, and causes, and also indicated what to do, the payoff, and contraindications.",
+    "halaman": 10,
+    "bagian": "VI. Related Work"
+   },
+   {
+    "kutipan": "Mantyla et al. [14] developed a taxonomy of bad code smells, classifying the 22 code smells proposed by Fowler into 7 higher-level categories",
+    "halaman": 10,
+    "bagian": "VI. Related Work"
+   },
+   {
+    "kutipan": "Tsantalis et al. [16] presented the JDeodorant Eclipse",
+    "halaman": 10,
+    "bagian": "VI. Related Work"
+   },
+   {
+    "kutipan": "Correa et al. [17] defined OCL [18] smells as constructions present in OCL expressions that affect the understandability or maintainability of OCL specifications.",
+    "halaman": 11,
+    "bagian": "VI. Related Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pernyataan eksplisit tentang kekurangan penelitian terdahulu; bagian terkait hanya membandingkan."
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "A catalog whose format was inspired by code smells from Wake's book on refactoring, with examples such as a document editing system for LaTeX-based papers; the recurrence of DBC smells is evaluated in two ways: a small study with graduate student projects, and counting occurrences of smells in contracts from the JML models application programming interface (API).",
+  "bukti": [
+   {
+    "kutipan": "The format used for the catalog was inspired by code smells from Wake's book on refactoring [9].",
+    "halaman": 4,
+    "bagian": "IV. A Catalog of Bad Smells in DBC Development"
+   },
+   {
+    "kutipan": "We evaluate the recurrence of DBC smells in two ways: first by describing a small study with graduate student projects, and second by counting occurrences of smells in contracts from the JML models application programming interface (API).",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "As an example, consider a document editing system for LaTeX-based [7] papers.",
+    "halaman": 3,
+    "bagian": "III. Motivating Example"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "Five graduate student projects for JML by subjects at the University of Pernambuco (Brazil) in the Systems Specification and Verification course; a representative subset of six files sampled out of 113 classes and interfaces (one class for each category), including JMLEqualsSequence with more than 1,600 lines of specification code.",
+  "bukti": [
+   {
+    "kutipan": "The first idea of gathering bad smells initially developed from observing five graduate student projects for JML-",
+    "halaman": 8,
+    "bagian": "V.A JML Student Projects"
+   },
+   {
+    "kutipan": "subjects at the University of Pernambuco (Brazil) in the Systems Specification and Verification course",
+    "halaman": 9,
+    "bagian": "V.A JML Student Projects"
+   },
+   {
+    "kutipan": "One class was chosen for each category by sampling: out of 113 classes and interfaces, a representative subset of six files was picked.",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "For instance, a single class, JMLEqualsSequence, contains more than 1,600 lines of specification code.",
+    "halaman": 9,
+    "bagian": "V.B JML Models API Analysis"
+   }
+  ],
+  "catatan": "Jumlah kelas tertulis 'six' di hal. 2 dan 9, tetapi daftar di hal. 9 dan Tabel 2 memuat tujuh kelas."
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "An attempt was made to detect bad smells in systems with considerable use of contracts; one API class was chosen with no previous inspection for each category, and the results of manual detection of bad smells in the selected classes are shown in Table 2.",
+  "bukti": [
+   {
+    "kutipan": "With the goal of finding evidence of bad smells appearing in contracts, an attempt was made to detect their characterization in systems with considerable use of contracts.",
+    "halaman": 8,
+    "bagian": "V. Evaluation"
+   },
+   {
+    "kutipan": "one API class was chosen with no previous inspection for each of the following categories.",
+    "halaman": 9,
+    "bagian": "V.B JML Models API Analysis"
+   },
+   {
+    "kutipan": "The results of manual detection of bad smells in the selected classes are shown in Table 2.",
+    "halaman": 9,
+    "bagian": "V.B JML Models API Analysis"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "At least one type of bad smell in every exemplar, with a total of seven distinct smells; in the student projects, contract maintenance became more difficult as the end of the projects drew near, and Open Doors, Long Specs, Field Obsession, and Illogical Contracts were more recurrent; the number of detected bad smells is proportional to the class size; Long Specs, Illogical Contracts, and Open Doors are recurrent; JMLValueBag exhibits more smells than any other selected class.",
+  "bukti": [
+   {
+    "kutipan": "The analyses showed at least one type of bad smell in every exemplar, with a total of seven distinct smells.",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "Contract maintenance became more difficult as the end of the projects drew near, and some smells were more recurrent, such as Open Doors, Long Specs, Field Obsession, and Illogical Contracts.",
+    "halaman": 9,
+    "bagian": "V.A JML Student Projects"
+   },
+   {
+    "kutipan": "The number of detected bad smells is proportional to the class size",
+    "halaman": 9,
+    "bagian": "V.B JML Models API Analysis"
+   },
+   {
+    "kutipan": "On the other hand, other smells are recurrent: Long Specs, Illogical Contracts, and Open Doors.",
+    "halaman": 9,
+    "bagian": "V.B JML Models API Analysis"
+   },
+   {
+    "kutipan": "Among the selected classes, JMLValueBag happens to exhibit more smells than any other.",
+    "halaman": 9,
+    "bagian": "V.B JML Models API Analysis"
+   }
+  ],
+  "catatan": "Tabel 2 di halaman 10 tidak dikutip."
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "Good DBC contracts are succinct and abstract and should not threaten encapsulation in the specified program; the most recurrent smells were detected in the analyzed classes, showing that they can happen in real development contexts; contract size is often an important alarm for the need of simplification.",
+  "bukti": [
+   {
+    "kutipan": "From the catalogued smells, it can be concluded that good DBC contracts are succinct and abstract.",
+    "halaman": 11,
+    "bagian": "VII. Conclusion"
+   },
+   {
+    "kutipan": "Most importantly, they should not threaten encapsulation in the specified program.",
+    "halaman": 11,
+    "bagian": "VII. Conclusion"
+   },
+   {
+    "kutipan": "The most recurrent smells were detected in the analyzed classes, showing that they can happen in real development contexts.",
+    "halaman": 11,
+    "bagian": "VII. Conclusion"
+   },
+   {
+    "kutipan": "Also, contract size is often an important alarm for the need of simplification, as shown in the results of the evaluation.",
+    "halaman": 11,
+    "bagian": "VII. Conclusion"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Investigation of how refactored contracts affect programs (and vice-versa); extensions of the bad smells catalog to more advanced JML constructs (such as refinement) and issues related to behavioral subtyping; a tool support to automatically detect the smells and to analyze other classes of the JML API; experiments to point out the most frequent smells and reason about causes that lead to smells in DBC code.",
+  "bukti": [
+   {
+    "kutipan": "future work will include the investigation of how refactored contracts affect programs (and vice-versa).",
+    "halaman": 11,
+    "bagian": "VII. Conclusion"
+   },
+   {
+    "kutipan": "Regarding extensions of the bad smells catalog, further steps will consider more advanced JML constructs (such as refinement), in addition to issues related to behavioral subtyping. Moreover, plans have been established to build a tool support to automatically detect the smells and to analyze other classes of the JML API.",
+    "halaman": 11,
+    "bagian": "VII. Conclusion"
+   },
+   {
+    "kutipan": "Still, experiments must be carried out in order to point out the most frequent smells and reason about causes that lead to smells in DBC code.",
+    "halaman": 10,
+    "bagian": "V.B JML Models API Analysis"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "The intent of the evaluation was only to provide evidence that smells are present in applications with contracts in JML; the numbers are an interpretation of the analyzed specifications under the DBC perspective; the paper's focus is not on refactoring.",
+  "bukti": [
+   {
+    "kutipan": "The intent with this evaluation was only to provide evidence that smells are present in applications with contracts in JML.",
+    "halaman": 10,
+    "bagian": "V.B JML Models API Analysis"
+   },
+   {
+    "kutipan": "These numbers are an interpretation of the analyzed specifications, under the DBC perspective.",
+    "halaman": 9,
+    "bagian": "V.B JML Models API Analysis"
+   },
+   {
+    "kutipan": "The paper's focus is not on refactoring, although actions were suggested for removing bad smells as part of their description.",
+    "halaman": 11,
+    "bagian": "VII. Conclusion"
+   }
+  ],
+  "catatan": ""
+ }
+]

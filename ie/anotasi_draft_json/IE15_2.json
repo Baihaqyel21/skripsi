@@ -1,0 +1,300 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "Despite the significant economic incentives and large amount of research and publication on best practices, many software organizations fail to deliver on their promises, while a few achieve outstanding results; organizations involved in concurrent software development not only experience the dynamics common to single projects, but also face interactions between different releases of their product.",
+  "bukti": [
+   {
+    "kutipan": "Despite the significant economic incentives and large amount of research and publication on best practices, many software organizations fail to deliver on their promises, while a few achieve outstanding results.",
+    "halaman": 1,
+    "bagian": "Introduction"
+   },
+   {
+    "kutipan": "Organizations involved in concurrent software development not only experience the dynamics common to single projects, but also face interactions between different releases of their product",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To document and analyze a few of the feedback processes that cut across multiple software projects within an organization, using the development organization rather than the project as the unit of analysis; drawing on two case studies, to discuss feedback processes central to concurrent software development and build a simple simulation model to analyze the resulting dynamics.",
+  "bukti": [
+   {
+    "kutipan": "In this study we document and analyze a few of the feedback processes that cut across multiple software projects within an organization. As a result we use the development organization, rather than the project, as the unit of analysis.",
+    "halaman": 2,
+    "bagian": "Introduction"
+   },
+   {
+    "kutipan": "Drawing on two case studies we discuss some of the feedback processes central to concurrent software development and build a simple simulation model to analyze the resulting dynamics.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pertanyaan penelitian formal. Hal. 14 memuat tiga 'aspects' berbentuk pertanyaan untuk eksperimen simulasi (resiliensi, schedule pressure vs capability, kebijakan alokasi); perlu dicek penilai."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "Three major ways through which multiple software development projects interact with each other in reinforcing processes; new feedback processes introduced to this literature, and analysis of the impact of alternative resource allocation policies.",
+  "bukti": [
+   {
+    "kutipan": "We identified three major ways through which multiple software development projects interact with each other in reinforcing processes.",
+    "halaman": 22,
+    "bagian": "Contributions"
+   },
+   {
+    "kutipan": "We introduce new feedback processes to this literature and analyze the impact of alternative resource allocation policies.",
+    "halaman": 22,
+    "bagian": "Contributions"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "System dynamics has been used to model and simulate software development projects (Abdel-Hamid and Madnick); Weinberg (1994) qualitatively discussed several feedback processes in software development organizations; Madachy and colleagues have used system dynamics for different problems in software engineering, separately modeling specific software development issues such as Brooks' law, morale and burnout, learning, software reuse, and business value; Repenning (2000) was the first to identify the importance of interactions among multiple product development projects; Taylor and Ford (2006) demonstrate tipping dynamics in a single project as a result of the impact of schedule pressure on quality.",
+  "bukti": [
+   {
+    "kutipan": "To understand the variability in software development performance, system dynamics has been used to model and simulate software development projects (Abdel-Hamid and Madnick, 1989, 1991;",
+    "halaman": 1,
+    "bagian": "Introduction"
+   },
+   {
+    "kutipan": "Weinberg (1994) has qualitatively discussed several feedback processes in software development organizations, with a focus on controlling problematic dynamics.",
+    "halaman": 2,
+    "bagian": "Introduction"
+   },
+   {
+    "kutipan": "Madachy and colleagues have used system dynamics for tackling different problems in software engineering (Kellner et al., 1999).",
+    "halaman": 2,
+    "bagian": "Introduction"
+   },
+   {
+    "kutipan": "They focused on separately modeling specific software development issues such as Brooks' law, morale and burnout, learning, software reuse, and business value",
+    "halaman": 2,
+    "bagian": "Introduction"
+   },
+   {
+    "kutipan": "Repenning (2000) was the first to identify the importance of interactions among multiple product development projects.",
+    "halaman": 3,
+    "bagian": "Introduction"
+   },
+   {
+    "kutipan": "Taylor and Ford (2006) demonstrate tipping dynamics in a single project as a result of the impact of schedule pressure on quality.",
+    "halaman": 3,
+    "bagian": "Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "Previous studies tend to focus on individual projects and few inter-project dynamics are discussed.",
+  "bukti": [
+   {
+    "kutipan": "However, previous studies tend to focus on individual projects and few inter-project dynamics are discussed.",
+    "halaman": 2,
+    "bagian": "Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "Two software products (Alpha and Beta) selected following a polar research design; an analysis process of three stages: identifying qualitative feedback loops, building a detailed simulation model, and distilling a simple model from the detailed one; case studies and simulation models used to build grounded theory.",
+  "bukti": [
+   {
+    "kutipan": "The two software products (Alpha and Beta) were selected following a polar research design",
+    "halaman": 3,
+    "bagian": "Empirical background and analysis process"
+   },
+   {
+    "kutipan": "The analysis process for this research consisted of three stages: identifying qualitative feedback loops, building a detailed simulation model, and distilling a simple model from the detailed one to summarize the most important insights",
+    "halaman": 6,
+    "bagian": "Analysis process"
+   },
+   {
+    "kutipan": "As such, this paper follows a rich tradition of using case studies and simulation models to build grounded theory",
+    "halaman": 6,
+    "bagian": "Analysis process"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "Two detailed case studies in Sigma, a large telecommunications firm: Alpha, with about 120 full-time employees who work in five main locations, and Beta, whose over-80-person R&D resources mostly focus on the software part; seventy semi-structured interviews (including 48 initial interviews), a few development group meetings, and extensive archival data.",
+  "bukti": [
+   {
+    "kutipan": "This study is motivated by two detailed case studies in Sigma,2 a large telecommunications firm.",
+    "halaman": 3,
+    "bagian": "Empirical background and analysis process"
+   },
+   {
+    "kutipan": "Seventy semi-structured interviews (by phone and in person, ranging between 30 to 90 min), a few development group meetings, and extensive archival data from Alpha and Beta inform the case studies we draw on.",
+    "halaman": 4,
+    "bagian": "Case study overview"
+   },
+   {
+    "kutipan": "It has about 120 full-time employees who work in five main locations.",
+    "halaman": 4,
+    "bagian": "Case study overview"
+   },
+   {
+    "kutipan": "Beta includes both software and hardware elements and the majority of its over-80-person R&D resources focus on the software part.",
+    "halaman": 5,
+    "bagian": "Case study overview"
+   },
+   {
+    "kutipan": "Primary data gathering included 48 initial interviews and gathering of archival data.",
+    "halaman": 4,
+    "bagian": "Case study overview"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "Causal links and loops confirmed by multiple interviewees were captured in a detailed simulation model; an iterative procedure for structural validation, extraction of table functions, and parameterization of the model to replicate the historical behavior modes; sensitivity analysis in the detailed model to narrow the focus on the inter-project feedback loops.",
+  "bukti": [
+   {
+    "kutipan": "Causal links and loops that were confirmed by multiple interviewees were then captured in a detailed simulation model.",
+    "halaman": 6,
+    "bagian": "Analysis process"
+   },
+   {
+    "kutipan": "A similar iterative procedure was used for structural validation (Sterman, 2000), extraction of table functions (Ford and Sterman, 1998b), and parameterization of this model to replicate the historical behavior modes",
+    "halaman": 6,
+    "bagian": "Analysis process"
+   },
+   {
+    "kutipan": "In the last stage, through sensitivity analysis in the detailed model and consulting the previous studies, we narrowed our focus on the inter-project feedback loops",
+    "halaman": 6,
+    "bagian": "Analysis process"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "Alpha illustrates declining performance over time; an unexpected surge in feature requests or current engineering demand, as well as temporary cuts to resources available, can tip an otherwise healthy organization into spending less time on capability building or good development practices; an organization that has benefited from virtuous loops becomes more resilient; raising the priority of current engineering does not help any of the performance metrics, while raising the priority of capability development promises the best long-term outcomes.",
+  "bukti": [
+   {
+    "kutipan": "yet Alpha illustrates declining performance over time",
+    "halaman": 4,
+    "bagian": "Case study overview"
+   },
+   {
+    "kutipan": "An unexpected surge in feature requests or current engineering demand, as well as temporary cuts to resources available, can tip an otherwise healthy organization into the slippery slopes of spending less time on capability building or good development practices",
+    "halaman": 14,
+    "bagian": "Firefighting in concurrent software development"
+   },
+   {
+    "kutipan": "An organization that has benefited from virtuous loops becomes more resilient, that is, it can tolerate much stronger external pressures",
+    "halaman": 14,
+    "bagian": "Virtuous cycles and organizational resilience"
+   },
+   {
+    "kutipan": "Raising the priority of capability development beyond other activities (third row) promises the best long-term outcomes.",
+    "halaman": 18,
+    "bagian": "Impact of alternative resource allocation policies"
+   },
+   {
+    "kutipan": "Not surprisingly, raising the priority of current engineering (second row) does not help any of the performance metrics we track.",
+    "halaman": 18,
+    "bagian": "Impact of alternative resource allocation policies"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "Several reinforcing loops that cut across multiple projects can drive a wedge between successful and unsuccessful development groups; given these tipping dynamics, the core managerial challenge is to avoid, under pressure, capability erosion and quality sacrifice that tips the software organization into firefighting; taking more work than its capacity is a significant contributor to an organization's risk of falling into firefighting dynamics.",
+  "bukti": [
+   {
+    "kutipan": "Our analysis shows how several reinforcing loops that cut across multiple projects can drive a wedge between successful and unsuccessful development groups.",
+    "halaman": 20,
+    "bagian": "Discussion"
+   },
+   {
+    "kutipan": "Given these tipping dynamics, the core managerial challenge is to avoid, under pressure, capability erosion and quality sacrifice that tips the software organization into firefighting.",
+    "halaman": 23,
+    "bagian": "Contributions"
+   },
+   {
+    "kutipan": "Finally, our analysis suggests that taking more work than its capacity is a significant contributor to an organization's risk of falling into firefighting dynamics.",
+    "halaman": 23,
+    "bagian": "Contributions"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Empirical estimation of the strength and speed of different feedback processes; additional case studies and large sample empirical analyses to add to the list of important feedback loops and to extend the results into other contexts; more detailed and realistic models underlying simulation-based learning environments.",
+  "bukti": [
+   {
+    "kutipan": "Empirical estimation of the strength and speed of different feedback processes is an important extension of this work.",
+    "halaman": 22,
+    "bagian": "Boundary assumptions and limitations"
+   },
+   {
+    "kutipan": "Additional case studies and large sample empirical analyses are needed to add to the list of important feedback loops and to extend the results into other contexts.",
+    "halaman": 22,
+    "bagian": "Boundary assumptions and limitations"
+   },
+   {
+    "kutipan": "More detailed and realistic models can also underlie simulation-based learning environments",
+    "halaman": 22,
+    "bagian": "Boundary assumptions and limitations"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "The empirical base comes from only two case studies; the field study departs from a controlled experiment; the cases come from relatively stable and mature markets; the model is very simple with generic parameter values.",
+  "bukti": [
+   {
+    "kutipan": "The empirical base for this research comes from only two case studies.",
+    "halaman": 20,
+    "bagian": "Boundary assumptions and limitations"
+   },
+   {
+    "kutipan": "Our field study departs from a controlled experiment:",
+    "halaman": 5,
+    "bagian": "Case study overview"
+   },
+   {
+    "kutipan": "The model presented here is very simple with generic parameter values.",
+    "halaman": 22,
+    "bagian": "Boundary assumptions and limitations"
+   },
+   {
+    "kutipan": "Our cases come from relatively stable and mature markets where competitors compete over efficient development practices",
+    "halaman": 21,
+    "bagian": "Market characteristics"
+   }
+  ],
+  "catatan": ""
+ }
+]

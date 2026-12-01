@@ -1,0 +1,295 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "Minimum viable product (MVP) is the main focus of both business and product development activities in software startups; it plays an important role not only for a startup team, but also for the startup's external stakeholders, such as potential users, investors and mentors; different MVPs might be used to serve the same purpose.",
+  "bukti": [
+   {
+    "kutipan": "Minimum viable product (MVP) is the main focus of both business and product development activities in software startups.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "It plays an important role not only for a startup team, but also the startup’s external stakeholders, such as potential users, investors and mentors.",
+    "halaman": 1,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "Besides, different MVPs might be used to serve the same purpose, for instance, to communicate with investors.",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": "Penulis tidak menyatakan masalah secara terpisah. \"we are interested in understanding how the MVP is used\" dicatat pada Research objective; \"It is little known about how MVPs are used\" pada Research gap. Perlu dicek penilai."
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To understand how MVPs are used in early stage software startups, by empirically exploring five early stage software startups.",
+  "bukti": [
+   {
+    "kutipan": "We empirically explored five early stage software startups to understand how MVP are used in early stages.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Given the importance of MVPs for early stage startups, we are interested in understanding how the MVP is used in software startups:",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "tersedia",
+  "informasi": "RQ: How are MVPs used in early stage software startups?",
+  "bukti": [
+   {
+    "kutipan": "RQ: How are MVPs used in early stage software startups?",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pernyataan kontribusi eksplisit; implikasi (MVP sebagai MFP, arah penelitian) dicatat pada aspek lain."
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "According to Lean Startup, every startup should start with building a Minimum viable product (MVP) and use it to validate hypotheses about customer needs; Eric Ries initiates the classification of MVP types; different types of software prototypes are used in early phases of software development, such as throwaway or rapid prototypes.",
+  "bukti": [
+   {
+    "kutipan": "According to Lean Startup [3], every startup should start with building a Minimum viable product (MVP), and use it to validate their hypotheses about customer needs.",
+    "halaman": 1,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "Eric Ries initiates the classification of MVP types [3], which are discussed among the community of practitioners, including:",
+    "halaman": 2,
+    "bagian": "2.1 Classification of MVPs and Prototypes"
+   },
+   {
+    "kutipan": "There are different types of software prototypes often used in early phases of software development, such as throwaway, or rapid prototype",
+    "halaman": 3,
+    "bagian": "2.1 Classification of MVPs and Prototypes"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "It is little known about how MVPs are used after their creation, from both the community of practitioners and researchers; in SE research, there is little discussion about prototypes in the context of software startups.",
+  "bukti": [
+   {
+    "kutipan": "However, in SE research, there is little discussion about prototypes in the context of software startups",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "It is little known about how MVPs are used after their creation, from both community of practitioners and researchers.",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "A multiple-case study design with a mixed approach of deductive and inductive research; thematic analysis was used to analyze the data, coded according to open coding.",
+  "bukti": [
+   {
+    "kutipan": "We conducted this study by using a multiple-case study design [12]. As shown in Fig. 1, we adopted a mixed approach of deductive and inductive research.",
+    "halaman": 4,
+    "bagian": "3.1 Study Design and Case Selection"
+   },
+   {
+    "kutipan": "We used thematic analysis to analyze the data",
+    "halaman": 5,
+    "bagian": "3.2 Data Collection and Analysis"
+   },
+   {
+    "kutipan": "and coded them according to open coding",
+    "halaman": 5,
+    "bagian": "3.2 Data Collection and Analysis"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "Five cases (startups referred to as Company A, B, C, D and E, selected using the authors' industrial network) from Italy, Norway and Finland, with company size varying from three to 18 full-time employees; data collected from interviews (multiple interviews with CEOs, CTOs and co-founders), observation (in Case B, five weekly meetings) and documents.",
+  "bukti": [
+   {
+    "kutipan": "Data was collected from interviews, observation and documents.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Cases come from Italy, Norway and Finland with company size vary from three to 18 full-time employees.",
+    "halaman": 4,
+    "bagian": "3.1 Study Design and Case Selection"
+   },
+   {
+    "kutipan": "In most of the cases, we conducted multiple interviews with their CEOs, CTOs and co-founders.",
+    "halaman": 4,
+    "bagian": "3.2 Data Collection and Analysis"
+   },
+   {
+    "kutipan": "In Case B, the author participated in five weekly meetings.",
+    "halaman": 5,
+    "bagian": "3.2 Data Collection and Analysis"
+   },
+   {
+    "kutipan": "the startups are not named in this paper, but are instead referred to as Company A, B, C, D and E",
+    "halaman": 4,
+    "bagian": "3.1 Study Design and Case Selection"
+   },
+   {
+    "kutipan": "The cases are selected by using our industrial network",
+    "halaman": 4,
+    "bagian": "3.1 Study Design and Case Selection"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "Methodological triangulation in data collection using documents, interviews and observation; the emerged MVP usages were compared across interviews and merged into a final thematic map; to mitigate a threat, CTO and CEO were selected as interviewees; other types of data sources were also used to increase understanding about the cases.",
+  "bukti": [
+   {
+    "kutipan": "Methodological triangulation in data collection is implemented by using documents, interviews and observation.",
+    "halaman": 4,
+    "bagian": "3.2 Data Collection and Analysis"
+   },
+   {
+    "kutipan": "The emerged MVP usages were compared across interviews and finally merged into a final thematic map.",
+    "halaman": 5,
+    "bagian": "3.2 Data Collection and Analysis"
+   },
+   {
+    "kutipan": "In order to mitigate this threat we selected CTO and CEO as interviewees, who have the best understanding about their startups.",
+    "halaman": 11,
+    "bagian": "5 Discussion"
+   },
+   {
+    "kutipan": "We also use other types of data sources to increase our understanding about the cases.",
+    "halaman": 11,
+    "bagian": "5 Discussion"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "Roles of MVPs in startups were not fully aware by entrepreneurs; besides supporting validated learning, MVPs are used to facilitate product design, to bridge communication gaps and to facilitate cost-effective product development activities; landing pages were used by all cases and different types of mockups were used extensively during early stages; MVPs could be useful as a design artifact, a boundary spanning artifact and a reusable artifact; tactics with using MVP are arbitrary and there is no systematic approach to fully utilize the benefit of MVP.",
+  "bukti": [
+   {
+    "kutipan": "We found that roles of MVPs in startups were not fully aware by entrepreneurs. Besides supporting validated learning, MVPs are used to facilitate product design, to bridge communication gaps and to facilitate cost-effective product development activities.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Landing page were used by all cases, often during the product development or close to the product launch. Different types of mockups were used extensively during early stages.",
+    "halaman": 5,
+    "bagian": "4.1 Types of MVPs"
+   },
+   {
+    "kutipan": "Based on five case studies, we found that MVPs could be useful for a startup as a design artifact, a boundary spanning artifact and a reusable artifact.",
+    "halaman": 10,
+    "bagian": "5 Discussion"
+   },
+   {
+    "kutipan": "Moreover, tactics with using MVP are arbitrary and there is no systematic approach to fully utilize the benefit of MVP.",
+    "halaman": 11,
+    "bagian": "5 Discussion"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "MVP is also used as a MFP, where it supports the design process, bridges communication gaps and facilitates the cost-saving activities; entrepreneurs should consider a systematic approach to fully explore the value of MVP, and MVP should be developed as a Multiple Facet Product (MFP).",
+  "bukti": [
+   {
+    "kutipan": "We found that MVP is also be used as a MFP, where it supports the design process, bridges communication gaps and facilitate the cost-saving activities.",
+    "halaman": 12,
+    "bagian": "6 Conclusions"
+   },
+   {
+    "kutipan": "Entrepreneurs should consider a systematic approach to fully explore the value of MVP, as a multiple facet product (MFP).",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "In short, MVP should be developed as a Multiple Facet Product (MFP).",
+    "halaman": 11,
+    "bagian": "5 Discussion"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Include different types of software startups; explore in-depth MVP development processes in other cases; understand how software prototype practices fit into Agile development context; in which way startup companies can really benefit from adopting OSS.",
+  "bukti": [
+   {
+    "kutipan": "Our next step in the research is to include different types of software startups.",
+    "halaman": 12,
+    "bagian": "6 Conclusions"
+   },
+   {
+    "kutipan": "Future study will explore in-depth about MVP development processes in other cases. Another research topic is to understand how software prototype practices fit into Agile development context.",
+    "halaman": 12,
+    "bagian": "6 Conclusions"
+   },
+   {
+    "kutipan": "The question would be in which way startup companies can really benefit from adopting OSS.",
+    "halaman": 12,
+    "bagian": "6 Conclusions"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "Bias in data collection, as data might not represent the comprehensive story, and the limited number of interviews might not represent the complete scenarios; a possible inadequate description of constructs; the representativeness of the selected cases, as the sample is collected from European technical-founded bootstrap startups; the startup decisions on MVP might be influenced by individual personalities.",
+  "bukti": [
+   {
+    "kutipan": "One internal threat of validity is the bias in data collection, as data might not represent the comprehensive story. An important issue is related to the fact that the limited number of interviews might not represent the complete scenarios in our context of study.",
+    "halaman": 11,
+    "bagian": "5 Discussion"
+   },
+   {
+    "kutipan": "A construct threat of validity is a possible inadequate description of constructs.",
+    "halaman": 11,
+    "bagian": "5 Discussion"
+   },
+   {
+    "kutipan": "An external threat of validity is the representativeness of our selected cases. As discussed earlier, the sample is collected from European technical-founded bootstrap startups.",
+    "halaman": 11,
+    "bagian": "5 Discussion"
+   },
+   {
+    "kutipan": "Besides, the startup decisions on MVP might be influenced by individual personalities.",
+    "halaman": 11,
+    "bagian": "5 Discussion"
+   }
+  ],
+  "catatan": ""
+ }
+]

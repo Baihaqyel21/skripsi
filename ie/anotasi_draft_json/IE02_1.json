@@ -1,0 +1,320 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "Code clones are recognized as bad smells and are considered to cause maintenance problems during evolution; it is assumed that the more clones two files share, the more often they have to be changed together; the problem addressed is qualifying change couplings via code clone analysis.",
+  "bukti": [
+   {
+    "kutipan": "Code clones have long been recognized as bad smells in software systems and are considered to cause maintenance problems during evolution. It is broadly assumed that the more clones two files share, the more often they have to be changed together.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "We address this problem of qualifying change couplings via code clone analysis.",
+    "halaman": 13,
+    "bagian": "5 Conclusions and Future Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To examine the relation between code clones and change couplings and discuss whether a correlation between them can be verified.",
+  "bukti": [
+   {
+    "kutipan": "In this paper, we examine this relation and discuss if a correlation between code clones and change couplings can be verified.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "In this paper, we investigate whether this relation holds.",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pertanyaan penelitian eksplisit."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "A framework to examine code clones and relate them to change couplings taken from release history analysis, and a set of metrics and a visualization technique to discover clone candidates for restructuring.",
+  "bukti": [
+   {
+    "kutipan": "For that, we propose a framework to examine code clones and relate them to change couplings taken from release history analysis.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Therefore, to discover clone candidates for restructuring we additionally propose a set of metrics and a visualization technique.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "Four general approaches to clone detection: detection based on lexical analysis, on source code metrics, on abstract syntax tree representations, or on isomorphic program dependence graphs, most of them offering graphical user interfaces using dot plots; work on the classification of code clones by Kapser and Godfrey, who propose a tool to interpret and classify the results of code clone detection tools; Kim et al. provide a classification for evolving code clones.",
+  "bukti": [
+   {
+    "kutipan": "Four different general approaches can be discerned: detection based on lexical analysis [7, 8, 9], on source code metrics [2], on an abstract syntax tree representations of the system [10], or on isomorphic program dependence graphs [11].",
+    "halaman": 2,
+    "bagian": "2 Related Work"
+   },
+   {
+    "kutipan": "Most of these approaches offer graphical user interfaces using dot plots to visualize the code clones.",
+    "halaman": 2,
+    "bagian": "2 Related Work"
+   },
+   {
+    "kutipan": "They propose a tool to interpret and classify the results gathered by code clone detection tools.",
+    "halaman": 3,
+    "bagian": "2 Related Work"
+   },
+   {
+    "kutipan": "The evolution of code clones has been investigated by Kim et al. in [18]. They provide a classification for evolving code clones",
+    "halaman": 3,
+    "bagian": "2 Related Work"
+   },
+   {
+    "kutipan": "Work on the classification of code clones has recently been done by Kapser and Godfrey [19].",
+    "halaman": 3,
+    "bagian": "2 Related Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "The relation between clones and change couplings has been postulated but neither demonstrated nor quantified, and this assumption has been taken for granted but not proven; the impact of clones on the change coupling behavior of the whole system has not been investigated.",
+  "bukti": [
+   {
+    "kutipan": "This relation between clones and change couplings has been postulated but neither demonstrated nor quantified yet.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "This assumption has been taken for granted but not yet been proven.",
+    "halaman": 6,
+    "bagian": "3.4 Relation of Code Clones with Change Couplings"
+   },
+   {
+    "kutipan": "but not for their impact on the change coupling behavior of the whole system.",
+    "halaman": 3,
+    "bagian": "2 Related Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "A framework consisting of six steps, using linear and logarithmic regression analysis, applied to the open source project Mozilla.",
+  "bukti": [
+   {
+    "kutipan": "The framework consists of six steps as shown in Figure 1.",
+    "halaman": 3,
+    "bagian": "3 Framework"
+   },
+   {
+    "kutipan": "In this paper we consider linear and logarithmic regression analysis.",
+    "halaman": 6,
+    "bagian": "3.4 Relation of Code Clones with Change Couplings"
+   },
+   {
+    "kutipan": "For the validation of our framework we applied the tools and methods to the open source project Mozilla",
+    "halaman": 7,
+    "bagian": "4 Framework Validation"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "The seven source code releases of Mozilla (0.92, 0.97, 1.0, 1.3a, 1.4, 1.6 and 1.7; Release 1.7 comprising 5,882 files with 2,980,000 LOC) and 139,523 change coupling records retrieved from the RHDB, which stores modification reports from the CVS repository and problem report data from Mozilla's Bugzilla database.",
+  "bukti": [
+   {
+    "kutipan": "The input data for our clone detection comprised the seven source code releases of Mozilla: 0.92, 0.97, 1.0, 1.3a, 1.4, 1.6, and 1.7.",
+    "halaman": 8,
+    "bagian": "4.1 Clone Detection"
+   },
+   {
+    "kutipan": "Release 1.7 comprising 5,882 files with 2,980,000 lines of code (LOC).",
+    "halaman": 8,
+    "bagian": "4.1 Clone Detection"
+   },
+   {
+    "kutipan": "Summarized we retrieved 139,523 change coupling records from the RHDB for all seven Mozilla releases (up to Mozilla 1.7).",
+    "halaman": 9,
+    "bagian": "4.3 Extraction of Change Coupling Information"
+   },
+   {
+    "kutipan": "In particular, it stores data about the modification reports obtained from versioning control systems (CVS) repository of Mozilla and problem report data obtained from Mozilla's Bugzilla database.",
+    "halaman": 5,
+    "bagian": "3.3 Extraction of Change Coupling Information"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "Validation of the framework with the open source project Mozilla: linear and logarithmic regression analysis on three random samples of 65,536 file pairs sharing code clones and on 30,433 instances where the clone coverage exceeded the threshold of 0.2, with the R2 value better for linear than for logarithmic regression; the configuration of the CCFinder tool was set through a number of test runs.",
+  "bukti": [
+   {
+    "kutipan": "To prove the relation between code clones and change couplings we applied two types of (straightforward) regression analysis: linear and logarithmic regression analysis;",
+    "halaman": 10,
+    "bagian": "4.4 Relation of Clone Data and Change Couplings"
+   },
+   {
+    "kutipan": "we started the regression analysis with three random samples of 65,536 file pairs sharing code clones.",
+    "halaman": 10,
+    "bagian": "4.4 Relation of Clone Data and Change Couplings"
+   },
+   {
+    "kutipan": "Similar regression analyses were computed for the 30,433 instances of data where the clone coverage exceeded the threshold of 0.2.",
+    "halaman": 10,
+    "bagian": "4.4 Relation of Clone Data and Change Couplings"
+   },
+   {
+    "kutipan": "For the configuration of the CCFinder tool we performed a number of test runs",
+    "halaman": 8,
+    "bagian": "4.1 Clone Detection"
+   },
+   {
+    "kutipan": "We further present a validation of our framework with the large open source project Mozilla.",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "In each case, the R2 value was better for linear than for logarithmic regression over the same sample.",
+    "halaman": 10,
+    "bagian": "4.4 Relation of Clone Data and Change Couplings"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "The CCFinder tool detected 661,861 code clones in Release 1.7; a linear regression resulted in the best fitting function with a coefficient of determination of 0.702 (CouplingCoverage = 1.038 · CloneCoverage + 0.097), and another linear regression had a low R2 value of 0.2088; the relation is statistically unverifiable but a reasonable amount of cases where the relation exists was derived; files with a high clone coverage value tend to be coupled more often; file pairs with a strong relation were pointed out as candidates for a refactoring.",
+  "bukti": [
+   {
+    "kutipan": "In total the CCFinder tool detected 661,861 code clones in the source files of Release 1.7.",
+    "halaman": 9,
+    "bagian": "4.1 Clone Detection"
+   },
+   {
+    "kutipan": "A linear regression resulted in the best fitting function with the highest coefficient of determination of 0.702: CouplingCoverage(A, B, I) = 1.038 · CloneCoverage(A, B) + 0.097",
+    "halaman": 10,
+    "bagian": "4.4 Relation of Clone Data and Change Couplings"
+   },
+   {
+    "kutipan": "A linear regression with a low R2 value of 0.2088 resulted in the equation",
+    "halaman": 10,
+    "bagian": "4.4 Relation of Clone Data and Change Couplings"
+   },
+   {
+    "kutipan": "the results of the validation show that although the relation is statistically unverifiable it derives a reasonable amount of cases where the relation exists.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "the general tendency for files with a high clone coverage value is to be coupled more often than files with a lower percentage of duplications.",
+    "halaman": 11,
+    "bagian": "4.4 Relation of Clone Data and Change Couplings"
+   },
+   {
+    "kutipan": "This provided us with more insights into the relation and in particular pointed out file pairs with a strong relation being the candidates for a refactoring.",
+    "halaman": 11,
+    "bagian": "4.5 Visualizing the Impact of Code Clones"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "At least in the Mozilla case study, the correlation between code clones and change couplings is too complex to be expressed easily; a significant distinction between irrelevant and harmful clones needs more information than can be obtained automatically, so the judgement of the software engineer is still needed; the framework is essentially independent of the type of system or of the programming language.",
+  "bukti": [
+   {
+    "kutipan": "A result of this paper is that at least in the Mozilla case study, the correlation between code clones and change couplings is too complex to be expressed easily.",
+    "halaman": 13,
+    "bagian": "5 Conclusions and Future Work"
+   },
+   {
+    "kutipan": "For a significant distinction between clones that are irrelevant to the evolution of a system and clones that are harmful, more information is needed than what can be obtained automatically. Despite sophisticated tools that are available, the judgement of the software engineer is still needed.",
+    "halaman": 13,
+    "bagian": "5 Conclusions and Future Work"
+   },
+   {
+    "kutipan": "Our framework is not limited to the Mozilla case study; it is essentially independent of the type of system or of the programming language in which the system is written.",
+    "halaman": 13,
+    "bagian": "5 Conclusions and Future Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Further improve the examination and visualization of the relation between code duplications and change couplings; integrate this kind of analysis with other evolution analysis tools, combining change dependencies, bugs and code clones; using other functions for the regression.",
+  "bukti": [
+   {
+    "kutipan": "As future work we plan to further improve the examination and visualization of the relation between code duplications and change couplings",
+    "halaman": 13,
+    "bagian": "5 Conclusions and Future Work"
+   },
+   {
+    "kutipan": "We will further integrate this kind of analysis with our other evolution analysis tools to enable a more comprehensive picture by combining change dependencies, bugs, and code clones.",
+    "halaman": 14,
+    "bagian": "5 Conclusions and Future Work"
+   },
+   {
+    "kutipan": "using other functions are subject of future work.",
+    "halaman": 10,
+    "bagian": "4.4 Relation of Clone Data and Change Couplings"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "It is impossible to definitely exclude that there is in fact no statistically relevant correlation between code duplications and change couplings; change couplings can have causes other than code clones; it is not possible to distinguish harmless from dangerous code duplications by looking at a code clone detection run on only one release; most of the criteria are not directly measurable or depend on the subjective perception of the user.",
+  "bukti": [
+   {
+    "kutipan": "From the results of this case study it is impossible to definitely exclude the possibility that there is in fact no statistically relevant correlation between code duplications and change couplings.",
+    "halaman": 11,
+    "bagian": "4.4 Relation of Clone Data and Change Couplings"
+   },
+   {
+    "kutipan": "Change couplings can have causes other than code clones.",
+    "halaman": 11,
+    "bagian": "4.4 Relation of Clone Data and Change Couplings"
+   },
+   {
+    "kutipan": "Using our relation analysis it is not possible to distinguish harmless from dangerous code duplications simply by looking at the results of a code clone detection run on only one release of a software system.",
+    "halaman": 11,
+    "bagian": "4.4 Relation of Clone Data and Change Couplings"
+   },
+   {
+    "kutipan": "Most of these criteria are not directly measurable or even depend on the subjective perception of the user.",
+    "halaman": 3,
+    "bagian": "3.1 Clone Detection"
+   }
+  ],
+  "catatan": "Tidak ada bagian keterbatasan khusus; diambil dari pengakuan penulis di bagian analisis."
+ }
+]

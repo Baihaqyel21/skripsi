@@ -1,0 +1,310 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "A Cyber-Physical System (CPS) has uncertainty in its behavior caused by its unpredictable operating environment, leaving it vulnerable to uncertainty during its operation; to ensure its reliable operation, the CPS should handle such uncertainty, and one method is testing the CPS with model-based testing (MBT) techniques.",
+  "bukti": [
+   {
+    "kutipan": "It is important that a Cyber-Physical System (CPS) with uncertainty in its behavior caused by its unpredictable operating environment, to ensure its reliable operation. One method to ensure that the CPS will handle such uncertainty during its operation is by testing the CPS with model-based testing (MBT) techniques.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "These systems often function in the unpredictable physical environment, leaving them vulnerable to uncertainty during their operation",
+    "halaman": 1,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To devise modeling methodologies for explicitly modeling test ready models with uncertainty for CPSs under test, with the ultimate aim of automatically generating test cases with MBT techniques.",
+  "bukti": [
+   {
+    "kutipan": "where we aim to devise a set of modeling methodologies for explicitly modeling test ready models (with uncertainty) for CPSs under test with the ultimate aim of automatically generating test cases from test ready models with MBT techniques.",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pertanyaan penelitian eksplisit."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "U-Model implemented as UUP, a key contribution, to enable the development of test ready models for supporting MBT; a set of Model Libraries (partially extending MARTE) and a set of precise guidelines to create test ready models using UUP, UTP V.2 and Model Libraries; a modeling approach to check the correctness of test ready models through model execution; the extensive evaluation of the applicability of UncerTum with the three real industrial case studies.",
+  "bukti": [
+   {
+    "kutipan": "In this paper, U-Model was implemented as UUP, i.e., one of the key contributions of this paper, to enable the development of test ready models for supporting MBT. Other contributions include a set of Model Libraries to model (partially extending MARTE), for example, various types of uncertainties and their measures and a set of precise guidelines to create test ready models using UUP, UTP V.2 and Model Libraries.",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "Another contribution of the paper is our modeling approach to check the correctness of test ready models through model execution.",
+    "halaman": 3,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "Finally, we consider the extensive evaluation of the applicability of UncerTum with the three real industrial case studies as a contribution as well.",
+    "halaman": 3,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "Fuzzy modeling with UML 1.5 without violating its semantics; an extension relying on two theories, fuzzy set and possibility distribution; UML state diagrams with fuzzy information transformed into fuzzy petri nets; two stereotypes, moveTo and moveTo?, for UML collaboration diagrams; uncertainty in time modeled in UML sequence diagrams with the UML-SPT profile; a language-independent solution for Partial Modeling with four types of partialities.",
+  "bukti": [
+   {
+    "kutipan": "the authors of [59] proposed to perform fuzzy modeling with UML 1.5 without violating its semantics",
+    "halaman": 31,
+    "bagian": "10 Related work"
+   },
+   {
+    "kutipan": "The extension relies on two theories: fuzzy set and possibility distribution",
+    "halaman": 31,
+    "bagian": "10 Related work"
+   },
+   {
+    "kutipan": "The work reported in [68] is the closest to our work, where uncertainty in time is modeled in UML sequence diagrams applied with the UML-SPT profile [69].",
+    "halaman": 31,
+    "bagian": "10 Related work"
+   },
+   {
+    "kutipan": "In [71], a language-independent solution was proposed for Partial Modeling with four types of partialities",
+    "halaman": 31,
+    "bagian": "10 Related work"
+   },
+   {
+    "kutipan": "Another work in [66] formalizes UML state diagrams with fuzzy information and transforms them into fuzzy petri nets",
+    "halaman": 31,
+    "bagian": "10 Related work"
+   },
+   {
+    "kutipan": "In [67], the authors developed two stereotypes: moveTo and moveTo? for UML collaboration diagrams.",
+    "halaman": 31,
+    "bagian": "10 Related work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "Existing MBT techniques do not explicitly capture uncertainty in test ready models; uncertainty in the context of CPSs is an immature area of research; the proposed extensions to UML 1.5 were not implemented and validated; the closest work only supports modeling uncertainty in time on messages of sequence diagrams; another work only deals with modeling uncertainty using probabilities and does not support other types of uncertainty measures such as ambiguity.",
+  "bukti": [
+   {
+    "kutipan": "However, existing MBT techniques do not explicitly capture uncertainty in test ready models, i.e., capturing the uncertain expected behavior of a CPS in the presence of environment uncertainty.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Uncertainty in the context of CPSs is an immature area of research in general, and several efforts have just begun to study uncertainty in CPSs",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "However, the proposed extensions to UML 1.5 were not implemented and validated.",
+    "halaman": 31,
+    "bagian": "10 Related work"
+   },
+   {
+    "kutipan": "This work, however, only supports modeling uncertainty in time on messages of sequence diagrams.",
+    "halaman": 31,
+    "bagian": "10 Related work"
+   },
+   {
+    "kutipan": "This work only deals with modeling uncertainty using probabilities and does not support other types of uncertainty measures such as ambiguity as supported in UncerTum.",
+    "halaman": 31,
+    "bagian": "10 Related work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "The UUP profile consists of three parts (Belief, Uncertainty, and Measurement profiles) and an internal library; UncerTum relies on the UML Testing Profile (UTP) V.2 and was deployed on IBM Rational Software Architect (RSA); test ready models with uncertainty at three logical testing levels of CPSs: Application, Infrastructure, and Integration; evaluation from three perspectives: completeness and coverage of UUP/Model Libraries to U-Model and MARTE, effort required in terms of the number of model elements and time, and correctness of the developed models by executing the models.",
+  "bukti": [
+   {
+    "kutipan": "The UUP profile consists of three parts (i.e., Belief, Uncertainty, and Measurement profiles) and an internal library containing enumerations required in the profiles.",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "UncerTum allows creating test ready models with uncertainty at three logical testing levels of CPSs: Application, Infrastructure, and Integration.",
+    "halaman": 32,
+    "bagian": "11 Conclusion and future work"
+   },
+   {
+    "kutipan": "With these case studies, we performed evaluation from these three perspectives: (1) Completeness and Coverage of UUP/Model Libraries to UModel and MARTE, (2) Effort required to model uncertainty using UncerTum in terms of the number of model elements and effort measured in terms of time, and (3) Correctness of the developed models by executing the models.",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "UncerTum was deployed on IBM Rational Software Architect (RSA) [12] as shown in Fig. 1.",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "Moreover, UncerTum relies on the UML Testing Profile (UTP) V.2 to model test ready models for the purpose of enabling MBT.",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "Four case studies: GeoSports (GS) from the healthcare domain provided by Future Position X, Sweden, with real operational data from previous Bandy games; Automated Warehouse (AW) provided by ULMA Handling Systems, Spain; embedded Videoconferencing Systems (VCSs) developed by Cisco, Norway; SafeHome, an open-source case study extended for the purpose.",
+  "bukti": [
+   {
+    "kutipan": "In the project, the first use case provider is Future Position X, Sweden [9], who provides the CPS case study about GeoSports (GS) from the healthcare domain",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "The first two case studies are GS and AW available to us as part of the project, whereas the third case study is embedded Videoconferencing Systems (VCSs) developed by Cisco, Norway",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "The fourth case study (SafeHome) is an open-source case study from [19], and we extended it for our purpose.",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "The second case study is about Automated Warehouse (AW) provided by ULMA Handling Systems [10], Spain.",
+    "halaman": 24,
+    "bagian": "9.1 Development and validation of UncerTum and test ready models"
+   },
+   {
+    "kutipan": "provided uncertainty test requirements and real operational data from previous Bandy games in the case of GS",
+    "halaman": 24,
+    "bagian": "9.1 Development and validation of UncerTum and test ready models"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "Descriptive statistics for the mapping of the UUP model elements and the Model Libraries to concepts defined in U-Model and elements in MARTE; checking the correctness of the test ready models against collected (uncertainty) requirements by applying UAL to execute them with IBM RSA Simulation Toolkit; the conformance of the developed test ready models to their corresponding uncertainty test requirements was manually checked.",
+  "bukti": [
+   {
+    "kutipan": "This section provides the descriptive statistics for the mapping of the UUP model elements and the Model Libraries to concepts defined in U-Model and elements in MARTE.",
+    "halaman": 27,
+    "bagian": "9.2.1 Mapping UUP/Model Libraries to U-Model and MARTE"
+   },
+   {
+    "kutipan": "The overall aim is to check the correctness of the test ready models against collected (uncertainty) requirements.",
+    "halaman": 29,
+    "bagian": "9.2.3 Validation of test ready models via model execution"
+   },
+   {
+    "kutipan": "manually checked the conformance of the developed test ready models to their corresponding uncertainty test requirements",
+    "halaman": 24,
+    "bagian": "9.1 Development and validation of UncerTum and test ready models"
+   },
+   {
+    "kutipan": "To validate test ready models, we apply UAL [24] to execute them with IBM RSA Simulation Toolkit [53]",
+    "halaman": 22,
+    "bagian": "8 UncerTum validation process"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "All the identified uncertainties in the four case studies could be modeled; UUP and the Model Libraries need to be applied to on average 16.25% of model elements, with on average additional 18.5% of time to apply UUP; with model execution-based model validation, in total 264 problems were identified and fixed.",
+  "bukti": [
+   {
+    "kutipan": "With UncerTum, we were able to model all the identified uncertainties in the four case studies.",
+    "halaman": 30,
+    "bagian": "9.3 Overall discussion and limitations"
+   },
+   {
+    "kutipan": "we conclude that we need to apply them to on average 16.25% of model elements (Table 8). When estimating effort in terms of time, we observed that we needed on average additional 18.5% of time to apply UUP",
+    "halaman": 30,
+    "bagian": "9.3 Overall discussion and limitations"
+   },
+   {
+    "kutipan": "with our model execution-based model validation, we managed to identify and fix in total 264 problems",
+    "halaman": 30,
+    "bagian": "9.3 Overall discussion and limitations"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "UncerTum is sufficiently complete to create test ready models of CPS with explicit consideration of various types of uncertainties to support testing of CPS in the presence of such uncertainties; modeling all the uncertainties identified in the four case studies was successful.",
+  "bukti": [
+   {
+    "kutipan": "Such modeling suggests that UncerTum is sufficiently complete to create test ready models of CPS with explicit consideration of various types of uncertainties to support testing of CPS in the presence of such uncertainties;",
+    "halaman": 30,
+    "bagian": "9.3 Overall discussion and limitations"
+   },
+   {
+    "kutipan": "Based on the evaluation, we can conclude that we were successful in modeling all the uncertainties identified in the four case studies, which gives us an indication that UncerTum is sufficiently complete.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Implementing test generators that can take test ready models created with UncerTum as input and generate executable test cases; an evaluation at the end of the project, when the complete results have been transferred to the industry partners, with participants who are not the co-authors to obtain unbiased feedback about UncerTum.",
+  "bukti": [
+   {
+    "kutipan": "As a future work, we are implementing test generators that can take test ready models created with UncerTum as input and generate executable test cases.",
+    "halaman": 32,
+    "bagian": "11 Conclusion and future work"
+   },
+   {
+    "kutipan": "We plan to conduct such evaluation at the end of our project when the complete results have been transferred to the industry partners with the participants who are not the co-authors of this paper in order to obtain unbiased feedback about UncerTum.",
+    "halaman": 31,
+    "bagian": "9.3 Overall discussion and limitations"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "A preliminary evaluation of UncerTum; UncerTum cannot be used to model detailed continuous behaviors of a CPS, for example to support analyses during the system design and analysis phase or to generate code; using the VCS case study to evaluate UncerTum is not performed in a real industrial setting.",
+  "bukti": [
+   {
+    "kutipan": "In terms of evaluation, we would like to highlight the fact this section reported a preliminary evaluation of UncerTum from various perspectives.",
+    "halaman": 31,
+    "bagian": "9.3 Overall discussion and limitations"
+   },
+   {
+    "kutipan": "We would also like to mention that UncerTum cannot be used to model detailed continuous behaviors of a CPS, to support, for example, analyses during the system design and analysis phase or to generate code.",
+    "halaman": 31,
+    "bagian": "9.3 Overall discussion and limitations"
+   },
+   {
+    "kutipan": "Thus, this case study is a real case study, but using it to evaluate UncerTum is not performed in a real industrial setting.",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": ""
+ }
+]

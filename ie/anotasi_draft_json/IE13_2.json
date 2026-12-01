@@ -1,0 +1,305 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "Two main challenges have significant influences on the traditional fault diagnostic models: extracting hand-crafted features from multi-dimensional sensors with internal dependencies depends too much on expertise knowledge, and imbalance pervasively exists among faulty and normal samples.",
+  "bukti": [
+   {
+    "kutipan": "However, two main challenges have significant influences on the traditional fault diagnostic models: one is that extracting hand-crafted features from multi-dimensional sensors with internal dependencies depends too much on expertise knowledge; the other is that imbalance pervasively exists among faulty and normal samples.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To study an optimized deep learning model for imbalanced fault diagnosis in CPSs.",
+  "bukti": [
+   {
+    "kutipan": "the objective of this paper is to study an optimized deep learning model for imbalanced fault diagnosis for CPSs.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pertanyaan penelitian eksplisit."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "A novel deep learning framework to learn both internal and external features of high-level patterns in an end-to-end way; data-level sampling policies and weighted loss function integrated to the deep learning model to optimize the imbalanced fault classification; the model is evaluated on real-life datasets, proving its feasibility and effectiveness; the source code of wLRCL-D has been open-sourced on github.",
+  "bukti": [
+   {
+    "kutipan": "A novel deep learning framework is proposed to learn both internal and external features of high-level patterns in an end-to-end way.",
+    "halaman": 2,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "Data-level sampling policies and weighted loss function are integrated to the deep learning model to optimize the imbalanced fault classification.",
+    "halaman": 2,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "The model is evaluated on a real-life datasets and proves its feasibility and effectiveness.",
+    "halaman": 2,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "The source code of wLRCL-D has been open-sourced on github",
+    "halaman": 9,
+    "bagian": "4.1. Data Preparation and Experiment Settings"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "Hybrid models combining CNN with LSTM for classification of time series, such as DeepConvLSTM, which comprises convolutional, recurrent and softmax layers; SMOTE, a synthetic technique to enhance minority classes' distributions, and the borderline-SMOTE; EasyEnsemble and BalanceCascade algorithms (Xu et al.); SMOTEBoost (Chawla et al.) and RUSBoost (Seiffert et al.); a CoSen loss function, which replaces traditional softmax with a regression loss.",
+  "bukti": [
+   {
+    "kutipan": "Furthermore, some hybrid models [14] combining CNN with LSTM have also been proposed to attain classification of time series by encoding both spatial and temporal features.",
+    "halaman": 2,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "SMOTE [18] is a synthetic technique that can enhance minority classes' distributions among all samples.",
+    "halaman": 2,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "Xu et al. [20] propose EasyEnsemble and BalanceCascade algorithms to overcome the the difficulties in the class-imbalance learning problem.",
+    "halaman": 2,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "DeepConvLSTM [24] is a kind of DNN, which comprises convolutional, recurrent and softmax layers.",
+    "halaman": 4,
+    "bagian": "2.1.1. CNN, LSTM and DeepConvLSTM"
+   },
+   {
+    "kutipan": "Han et al. [28] proposed the borderline-SMOTE to over-sample the minority class near the borderline.",
+    "halaman": 4,
+    "bagian": "2.1.2. Class-Imbalance Learning"
+   },
+   {
+    "kutipan": "Chawla et al. [33] proposed a novel approach SMOTEBoost for learning from imbalanced datasets on the basis of the SMOTE algorithm and the boosting procedure.",
+    "halaman": 4,
+    "bagian": "2.1.2. Class-Imbalance Learning"
+   },
+   {
+    "kutipan": "Seiffert et al. [34] presented a different hybrid ensemble methods named RUSBoost, which combined the random under-sampling strategy with the boosting procedure.",
+    "halaman": 4,
+    "bagian": "2.1.2. Class-Imbalance Learning"
+   },
+   {
+    "kutipan": "proposed a new CoSen loss function, which replaces traditional softmax with a regression loss.",
+    "halaman": 5,
+    "bagian": "2.1.2. Class-Imbalance Learning"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "Existing work has not taken the restrictions of these challenges into consideration; there is still plenty of room for improvement by considering temporal features among high-level patterns in a sequential style; the sampling method leads to overfitting or dropping some useful features of majority classes.",
+  "bukti": [
+   {
+    "kutipan": "however, they have not taken the restrictions of these challenges into consideration.",
+    "halaman": 2,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "there is still plenty of room for improvement by considering temporal features among high-level patterns in a sequential style.",
+    "halaman": 2,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "However, it is argued that the sampling method leads to overfitting or dropping some useful features of majority classes.",
+    "halaman": 4,
+    "bagian": "2.1.2. Class-Imbalance Learning"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "A weighted Long-term Recurrent Convolutional LSTM Network (wLRCL-D) for time series classification and imbalanced fault prediction, consisting of 2-layer CNNs, 2-layer inner LSTMs and 2-Layer outer LSTMs, with under-sampling policy and weighted cost-sensitive loss function; recognizing fault types is formulated into a classification problem; fault prediction predicts faulty segments with the trained model and evaluates the performance with precision, recall and F1-measure.",
+  "bukti": [
+   {
+    "kutipan": "Consequently, this paper proposes a weighted Long-term Recurrent Convolutional LSTM Network (wLRCL-D) for time series classification and imbalanced fault prediction.",
+    "halaman": 2,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "The model consists of 2-layer CNNs, 2-layer inner LSTMs and 2-Layer outer LSTMs, with under-sampling policy and weighted cost-sensitive loss function.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "In this paper, we focus on how to recognize fault types and the problem can be formulated into a classification problem based on machine learning models.",
+    "halaman": 5,
+    "bagian": "2.2. Problem Formulation"
+   },
+   {
+    "kutipan": "Fault prediction: predict faulty segments with the trained model and evaluate the performance with precision, recall and F1-measure.",
+    "halaman": 6,
+    "bagian": "3.1. Pipeline Overview"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "The dataset provided by PHM 2015 Challenge, which records the actual working conditions of several industrial plants, including six kinds of faults as well as normal events; plant #1's training datasets with labels, divided into training dataset and test dataset with 9:1 proportion.",
+  "bukti": [
+   {
+    "kutipan": "The dataset is provided by PHM 2015 Challenge",
+    "halaman": 8,
+    "bagian": "4.1. Data Preparation and Experiment Settings"
+   },
+   {
+    "kutipan": "which records the actual working conditions of several industrial plants, including six kinds of faults as well as normal events.",
+    "halaman": 8,
+    "bagian": "4.1. Data Preparation and Experiment Settings"
+   },
+   {
+    "kutipan": "To better evaluate the results, plant #1's training datasets with labels are used to validate the performance of our model on imbalanced fault classification.",
+    "halaman": 9,
+    "bagian": "4.1. Data Preparation and Experiment Settings"
+   },
+   {
+    "kutipan": "Then, the original labeled data are divided into training dataset and test dataset with 9:1 proportion.",
+    "halaman": 9,
+    "bagian": "4.1. Data Preparation and Experiment Settings"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "Time window lengths of 24, 48 and 100; several baseline methods: XGBoost (XGB), EasyEnsemble+SMOTE+XGBoost (Easy-SMT), CNN-D, DeepConvLSTM-D and LRCL-O; t-SNE cluster maps of the feature representation learning of different LRCL-based deep learning models.",
+  "bukti": [
+   {
+    "kutipan": "In our case, we choose 24, 48 and 100 as the time window length. Then, we compare several baseline methods as follows.",
+    "halaman": 9,
+    "bagian": "4.1. Data Preparation and Experiment Settings"
+   },
+   {
+    "kutipan": "XGBoost (abbreviated as XGB): It uses the entire dataset (P and N ) to train an ensemble classifier.",
+    "halaman": 9,
+    "bagian": "4.1. Data Preparation and Experiment Settings"
+   },
+   {
+    "kutipan": "EasyEnsemble+SMOTE+XGBoost (abbreviated as Easy-SMT)",
+    "halaman": 9,
+    "bagian": "4.1. Data Preparation and Experiment Settings"
+   },
+   {
+    "kutipan": "CNN-D: four CNN layers with random under-sampling.",
+    "halaman": 10,
+    "bagian": "4.1. Data Preparation and Experiment Settings"
+   },
+   {
+    "kutipan": "DeepConvLSTM-D: four CNN layers stacked with two LSTM layers, as well as random under-sampling policy.",
+    "halaman": 10,
+    "bagian": "4.1. Data Preparation and Experiment Settings"
+   },
+   {
+    "kutipan": "LRCL-O: two CNN layers and two inner LSTM layers stacked with two outer LSTM layers, as well as SMOTE-based over-sampling policy.",
+    "halaman": 10,
+    "bagian": "4.1. Data Preparation and Experiment Settings"
+   },
+   {
+    "kutipan": "To better understand the feature representation learning of different LRCL-based deep learning models, the t-SNE cluster maps are presented in Figure 6.",
+    "halaman": 11,
+    "bagian": "4.2. Results and Evaluations"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "The wLRC-D outperforms other baseline methods in average precision, recall and F1 based on window lengths of 24, 48 and 100 (wLRCL-D 98.42%, 98.46%, 98.46%; LRCL-D 95.51%, 97.30%, 97.29%); sampling methods increase the classification performance compared to the baseline classifiers without sampling policies; random under-sampling policy has more positive effects than SMOTE-based over-sampling policy on LRCL classifiers; wLRCL-D is more robust and stable to learn the segments' features with different lengths than LRCL-D.",
+  "bukti": [
+   {
+    "kutipan": "As Table 3 shows, the wLRC-D outperforms other baseline methods in average precision, recall and F1 evaluation metrics based on window lengths of 24, 48 and 100.",
+    "halaman": 10,
+    "bagian": "4.2. Results and Evaluations"
+   },
+   {
+    "kutipan": "LRCL-D 95.51% 97.30% 97.29% wLRCL-D 98.42% 98.46% 98.46%",
+    "halaman": 11,
+    "bagian": "Table 3"
+   },
+   {
+    "kutipan": "it can be found that sampling methods (whether under-sampling or over-sampling) increase the classification performance compared to the baseline classifiers without sampling policies.",
+    "halaman": 10,
+    "bagian": "4.2. Results and Evaluations"
+   },
+   {
+    "kutipan": "Then, random under-sampling policy has more positive effects than SMOTE-based over-sampling policy on LRCL classifiers by comparing it with LRCL-D and LRCL-O.",
+    "halaman": 10,
+    "bagian": "4.2. Results and Evaluations"
+   },
+   {
+    "kutipan": "which means that wLRCL-D is more robust and stable to learn the segments' features with different lengths than LRCL-D.",
+    "halaman": 11,
+    "bagian": "4.2. Results and Evaluations"
+   }
+  ],
+  "catatan": "Nilai LRCL-D dan wLRCL-D dikutip dari baris Tabel 3 halaman 11."
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "wLCRL-D outperforms other baseline classifiers in precision, recall and F1 scores, and is efficient and robust feature learning in addition to the imbalanced fault diagnostic approach based on the deep learning method.",
+  "bukti": [
+   {
+    "kutipan": "The achieved results show that wLCRL-D outperforms other baseline classifiers in precision, recall and F1 scores. The experiments suggest that wLCRL-D is efficient and robust feature learning in addition to the imbalanced fault diagnostic approach based on the deep learning method.",
+    "halaman": 13,
+    "bagian": "5. Conclusions"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Study a more adaptive cost-sensitive weight mechanism based on the deep network's loss function to adjust to different imbalance ratios.",
+  "bukti": [
+   {
+    "kutipan": "In future work, a more adaptive cost-sensitive weight mechanism can be studied based on the loss function of deep neural networks to adjust different imbalance ratios of data.",
+    "halaman": 13,
+    "bagian": "5. Conclusions"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "The problem is formulated as an imbalanced fault classification problem, focusing only on the prediction of the failure mode without the consideration of the failure start and end time.",
+  "bukti": [
+   {
+    "kutipan": "In our case, we formulate it as a imbalanced fault classification problem and only focus on the prediction of the failure mode without the consideration of the failure start and end time.",
+    "halaman": 9,
+    "bagian": "4.1. Data Preparation and Experiment Settings"
+   }
+  ],
+  "catatan": "Pernyataan ruang lingkup; tidak ada bagian keterbatasan eksplisit; perlu dicek penilai."
+ }
+]

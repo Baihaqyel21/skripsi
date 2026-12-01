@@ -1,0 +1,204 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "Software maintenance is a difficult process if code smells exist in the code; detecting code smell manually is very difficult.",
+  "bukti": [
+   {
+    "kutipan": "Software maintenance is a difficult process if code smells exist in the code.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Detecting code smell is a very difficult by manually.",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   }
+  ],
+  "catatan": "Kekurangan pendekatan rule based dicatat pada Research gap."
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "Detecting code smell accurately using an advanced Genetic Algorithm based on Euclidean distance.",
+  "bukti": [
+   {
+    "kutipan": "The objective of our work is detecting code smell accurately using advanced Genetic Algorithm based on Euclidean distance.",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pertanyaan penelitian eksplisit."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "A metric based code smell detection approach by Genetic Algorithm with particle swarm optimization based on Euclidean data distance; a new algorithm based on particle swarm optimization.",
+  "bukti": [
+   {
+    "kutipan": "This paper presents a metric based code smell detection approach by Genetic Algorithm with particle swarm optimization based on Euclidean data distance.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "In this paper, we proposed a new algorithm which is based on particle swarm optimization.",
+    "halaman": 4,
+    "bagian": "VI. Conclusion and Future Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "The early code smell detection technique manually inspects the code to identify the code smells; PMD is an Eclipse plug-in tool which can find three kinds of code smells, and the JDeodorant plug-in can find five types of code smells; the Metric based detection technique is introduced by Marinescu.",
+  "bukti": [
+   {
+    "kutipan": "The early code smell detection technique is manually inspects the code to identify the code smells.",
+    "halaman": 1,
+    "bagian": "II.B Code smell detection technique"
+   },
+   {
+    "kutipan": "For example, PMD is an Eclipse plug-in tool, which is find three kind of code smells and JDeodorant plug-in can find five types of code smells.",
+    "halaman": 1,
+    "bagian": "II.B Code smell detection technique"
+   },
+   {
+    "kutipan": "The Metric based detection technique is introduced by Marinescu [2].",
+    "halaman": 1,
+    "bagian": "II.B Code smell detection technique"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "The time consuming for detection of code smell is very high; many code smell approaches are rule based, and rule based approaches are based on trial and error method.",
+  "bukti": [
+   {
+    "kutipan": "The time consuming for detection of code smell is very high.",
+    "halaman": 1,
+    "bagian": "II.B Code smell detection technique"
+   },
+   {
+    "kutipan": "Many code smell approaches are rule based. The rule based approaches are based on trial and error method.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "Each element has a class of initial model, a class of base example and the code smell detected from the base example; the PSO algorithm selects a particle according to the selection process; based on the Euclidean distance, the gbest are selected for single pair crossover and mutation; a set of quality metrics and code smell from the base example is the input and the code smell from the initial model is the output of the algorithm.",
+  "bukti": [
+   {
+    "kutipan": "It has class of initial model, class of base example and code smell which is detected from base example.",
+    "halaman": 2,
+    "bagian": "III.A Genetic Algorithm"
+   },
+   {
+    "kutipan": "The PSO algorithm [5] selects a particle according to the selection process.",
+    "halaman": 2,
+    "bagian": "IV.A Genetic Algorithm with Particle Swarm Optimization"
+   },
+   {
+    "kutipan": "Based on the Euclidean distance, the gbest are selected for single pair crossover and mutation.",
+    "halaman": 3,
+    "bagian": "IV.B Euclidean Distance"
+   },
+   {
+    "kutipan": "Set of quality metrics and code smell from base example is an input and code smell from initial model is an output of this algorithm.",
+    "halaman": 4,
+    "bagian": "IV.F Improvised Genetic Algorithm"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "Three open source projects (JFreeChart v1.0.9, Log4J v1.2.1 and Xerces-J) for identifying the eight types of code smells; eight metrics are considered to implement the Advanced Genetic Algorithm.",
+  "bukti": [
+   {
+    "kutipan": "Our approach is evaluated on the three open source projects like JFreeChart v1.0.9, Log4J v1.2.1 and Xerces-J for identifying the eight types of code smells",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "In this work, eight metrics are considered to implement the Advanced Genetic Algorithm.",
+    "halaman": 2,
+    "bagian": "III.B Software Metrics"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "The approach is compared with Parallel Evolutionary Algorithm, Genetic Algorithm and Random Search approach.",
+  "bukti": [
+   {
+    "kutipan": "Finally this approach compared with Parallel Evolutionary Algorithm, Genetic Algorithm and Random Search approach.",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   }
+  ],
+  "catatan": "Prosedur evaluasi hanya disebut; hasil perbandingan tidak dilaporkan di artikel. Kalimat \"Our approach is evaluated on the three open source projects ...\" dicatat pada Dataset."
+ },
+ {
+  "aspek": "Main finding",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada hasil pengujian yang dilaporkan; hanya contoh perhitungan fitness (0.69) dan klaim akurasi di simpulan."
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "Comparing with genetic algorithm, this algorithm detects code smell accurately; the main advantage is that code smell can be found using a set of metrics in open source project.",
+  "bukti": [
+   {
+    "kutipan": "Comparing with genetic algorithm, this algorithm detects code smell accurately. The main advantage of this algorithm is we can find code smell using set of metrics in open source project.",
+    "halaman": 4,
+    "bagian": "VI. Conclusion and Future Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Automatically correct code smells using refactoring.",
+  "bukti": [
+   {
+    "kutipan": "In future, automatically correct code smells using refactoring.",
+    "halaman": 4,
+    "bagian": "VI. Conclusion and Future Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "The work is focusing on detection of code smells only.",
+  "bukti": [
+   {
+    "kutipan": "We are focusing detection of code smells only.",
+    "halaman": 4,
+    "bagian": "VI. Conclusion and Future Work"
+   }
+  ],
+  "catatan": "Pernyataan cakupan; perlu dicek penilai apakah dianggap keterbatasan."
+ }
+]

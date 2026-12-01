@@ -1,0 +1,295 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "Software readability and comprehension are important factors in software maintenance and major software cost factors.",
+  "bukti": [
+   {
+    "kutipan": "Software readability and comprehension are important factors in software maintenance.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "SOFTWARE readability and comprehension are major software cost factors.",
+    "halaman": 1,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": "Pernyataan \"we investigate the role of ...\" dicatat pada Research objective."
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To investigate the role of method chains and code comments in software readability and comprehension.",
+  "bukti": [
+   {
+    "kutipan": "In the present study, we investigate the role of method chains and code comments in software readability and comprehension.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "tersedia",
+  "informasi": "RQ1: How does the amount and quality of source code comments affect software readability and comprehension? RQ2: How does method chaining affect software readability and comprehension?",
+  "bukti": [
+   {
+    "kutipan": "RQ1: How does the amount and quality of source code comments affect software readability and comprehension?",
+    "halaman": 3,
+    "bagian": "3 Research Questions"
+   },
+   {
+    "kutipan": "RQ2: How does method chaining affect software readability and comprehension?",
+    "halaman": 3,
+    "bagian": "3 Research Questions"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Penulis tidak menyatakan kontribusi secara eksplisit; pernyataan di bagian simpulan berupa temuan/simpulan."
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "Buse and Weimer proposed a measure for software readability based on the ratings of perceived readability of 120 students on 100 small code snippets in Java; a predictor was built using 25 features of those snippets; another model used Buse and Weimer's dataset with 3 variables only: Halstead's Volume, lines of code and token entropy.",
+  "bukti": [
+   {
+    "kutipan": "Buse and Weimer proposed a measure for software readability based on the ratings of perceived readability of 120 students on 100 small code snippets in Java",
+    "halaman": 2,
+    "bagian": "2.1 Software Readability and Comprehension"
+   },
+   {
+    "kutipan": "A predictor was built using 25 features of those snippets",
+    "halaman": 2,
+    "bagian": "2.1 Software Readability and Comprehension"
+   },
+   {
+    "kutipan": "and Weimer's dataset using 3 variables only; Halstead's Volume, lines of code, and token entropy.",
+    "halaman": 3,
+    "bagian": "2.1 Software Readability and Comprehension"
+   }
+  ],
+  "catatan": "Kalimat Posnett et al. terpotong halaman 2-3; bukti dicatat pada bagian halaman 3."
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "The actual factors that make software easier to comprehend are not well understood; there is only little research on measuring software readability; there are few empirical studies on the effects of source code comments on program comprehension, and most of these studies are more than 20 years old.",
+  "bukti": [
+   {
+    "kutipan": "The actual factors that make software easier to comprehend are, however, not well understood.",
+    "halaman": 1,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "There is only little research on measuring software readability",
+    "halaman": 2,
+    "bagian": "2.1 Software Readability and Comprehension"
+   },
+   {
+    "kutipan": "There are, however, few empirical studies on the effects of source code comments on program comprehension. Furthermore, most of these studies are more than 20 years old.",
+    "halaman": 3,
+    "bagian": "2.3 Comments"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "Experiment investigating two factors (method chains and source code comments) with two and three treatments, respectively, in a 2x3 factorial design with blocking; subjects were randomly assigned to one of six predefined snippet sequences; administered as an on-line questionnaire instrumented using LimeService.",
+  "bukti": [
+   {
+    "kutipan": "Our experiment investigates two factors (method chains and source code comments), with two and three treatments, respectively.",
+    "halaman": 6,
+    "bagian": "4.5 Design"
+   },
+   {
+    "kutipan": "We used a 2x3 factorial design with blocking. To mitigate ordering effects subjects were randomly assigned to one of six predefined snippet sequences.",
+    "halaman": 6,
+    "bagian": "4.5 Design"
+   },
+   {
+    "kutipan": "The experiment was administered as an on-line questionnaire and instrumented using LimeService",
+    "halaman": 6,
+    "bagian": "5 Experiment Execution"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "First and second year Computer Science students from Heidelberg University (the remaining 104 subjects provided 520 datapoints); code snippets from public Java projects adapted to the experiment context, with 6 variants per snippet and 30 different snippets altogether.",
+  "bukti": [
+   {
+    "kutipan": "The subjects were first and second year Computer Science students from Heidelberg University.",
+    "halaman": 3,
+    "bagian": "4.1 Subjects"
+   },
+   {
+    "kutipan": "We therefore mined public Java projects for actual examples that we then adapted in the following way to suit the experiment context:",
+    "halaman": 4,
+    "bagian": "4.2.1 Code Snippets"
+   },
+   {
+    "kutipan": "we had 6 variants per snippet and thus 30 different snippets altogether.",
+    "halaman": 5,
+    "bagian": "4.2.1 Code Snippets"
+   },
+   {
+    "kutipan": "The remaining 104 subjects provided 520 datapoints in total;",
+    "halaman": 6,
+    "bagian": "6 Results"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "A scoring scheme for assessing correctness (0-3 points per gap), with all gaps assessed independently; a pilot study, after which one snippet was removed; differences in perceived readability tested using Chi-Square tests; an ANCOVA analysis for Acc with general and task-specific experience levels; Spearman rank correlations.",
+  "bukti": [
+   {
+    "kutipan": "The researchers developed a scoring scheme for assessing correctness (0-3 points per gap) and assessed all gaps independently of each other.",
+    "halaman": 5,
+    "bagian": "4.4 Dependent and Independent Variables"
+   },
+   {
+    "kutipan": "After a pilot study, we removed one snippet",
+    "halaman": 6,
+    "bagian": "4.6 Piloting"
+   },
+   {
+    "kutipan": "Differences in perceived readability between groups of subjects or snippets/snippet variants were tested using Chi-Square tests",
+    "halaman": 7,
+    "bagian": "7 Analysis and Discussion"
+   },
+   {
+    "kutipan": "An ANCOVA analysis for Acc with overall general and task-specific experience levels",
+    "halaman": 9,
+    "bagian": "7.1 Method Chains: All Snippets"
+   },
+   {
+    "kutipan": "shows the Spearman rank correlations",
+    "halaman": 8,
+    "bagian": "7 Analysis and Discussion"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "Perceived readability shows statistically significant differences between comment variants but not between method chain variants; code snippets with good comments (GC) are perceived as the most readable and variants without comments (NC) as the least readable; comprehension shows no significant differences between method chain or comment variants; student groups with low and high experience show significant differences in perceived readability and performance on the cloze tests; no significant relationships between perceived readability and the other measures, nor between size and perceived readability, reading time and comprehension.",
+  "bukti": [
+   {
+    "kutipan": "Regarding perceived readability, our results show statistically significant differences between comment variants, but not between method chain variants. Regarding comprehension, there are no significant differences between method chain or comment variants.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Student groups with low and high experience, respectively, show significant differences in perceived readability and performance on the cloze tests. Our results do not show any significant relationships between perceived readability and the other measures taken in the present study.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Code snippets with good comments (GC) are perceived as the most readable and the variants without comments (NC) are perceived as the least readable.",
+    "halaman": 7,
+    "bagian": "7 Analysis and Discussion"
+   },
+   {
+    "kutipan": "We also did not find any statistically significant relationships between size and perceived readability, reading time and comprehension.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": "Nilai uji statistik (mis. chi-square 16.1, a = 0.003) ada di halaman 7 tetapi teks ekstraksinya rusak, sehingga tidak dikutip."
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "Code comments on statement level affect the perceived readability of software but not comprehension; the claim that method chaining leads to more compact and more readable code could not be corroborated; perceived readability might be insufficient as the sole measure of software readability or comprehension.",
+  "bukti": [
+   {
+    "kutipan": "In the present study, we have shown that code comments on statement level affect the perceived readability of software, but not comprehension measured in terms of accuracy of answers to cloze questions.",
+    "halaman": 11,
+    "bagian": "10 Conclusions and Future Work"
+   },
+   {
+    "kutipan": "Method chaining is often claimed to lead to more compact and more readable code. This could not be corroborated by our study.",
+    "halaman": 11,
+    "bagian": "10 Conclusions and Future Work"
+   },
+   {
+    "kutipan": "Perceived readability might therefore be insufficient as the sole measure of software readability or comprehension.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "The role of comments for code quality should be studied in more detail; further studies are necessary to provide empirical evidence for or against method chaining; whether perceived readability is sufficient as a sole indicator or predictor of software quality should be studied in more detail.",
+  "bukti": [
+   {
+    "kutipan": "This suggests that the role of comments for code quality should be studied in more detail.",
+    "halaman": 11,
+    "bagian": "10 Conclusions and Future Work"
+   },
+   {
+    "kutipan": "Further studies are necessary to provide empirical evidence for or against method chaining as an object-oriented programming style.",
+    "halaman": 11,
+    "bagian": "10 Conclusions and Future Work"
+   },
+   {
+    "kutipan": "It could also mean that perceived readability might not be sufficient as a sole indicator or predictor of software quality. This should be studied in more detail.",
+    "halaman": 11,
+    "bagian": "10 Conclusions and Future Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "The subjects were undergraduate students and only few rated themselves with high experience, so results might be different for professionals; the snippets do not contain complex programming language features, which limits generalizability; reading and answer time were not restricted; cheating by students could not be controlled; results might have been affected by bias.",
+  "bukti": [
+   {
+    "kutipan": "fact that the subjects were undergraduate students and only few rated themselves with high experience. Results might be different for professionals.",
+    "halaman": 11,
+    "bagian": "8.2 External Validity"
+   },
+   {
+    "kutipan": "The snippets used in the study do not contain complex programming language features. This limits generalizability to code with common data structures and control logic.",
+    "halaman": 11,
+    "bagian": "8.2 External Validity"
+   },
+   {
+    "kutipan": "In our experiment, reading and answer time were not restricted.",
+    "halaman": 11,
+    "bagian": "8.2 External Validity"
+   },
+   {
+    "kutipan": "We could not control cheating by our students.",
+    "halaman": 10,
+    "bagian": "8.1 Internal Validity"
+   },
+   {
+    "kutipan": "A problem, that might have affected our results is bias.",
+    "halaman": 10,
+    "bagian": "8.1 Internal Validity"
+   }
+  ],
+  "catatan": ""
+ }
+]

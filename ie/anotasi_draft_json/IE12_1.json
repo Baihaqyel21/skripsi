@@ -1,0 +1,270 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "Given differences in training and stability between the two groups (users and developers), the effects of communication tone on responding may differ across them; comparing how communication tone affects responding appears important, as both groups may require different communication strategies to promote active participation.",
+  "bukti": [
+   {
+    "kutipan": "Given their differences in training and stability, the effects of communication tone on responding may differ across these two groups.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Comparing how communication tone affects responding appears important as both groups may require different communication strategies to promote active participation.",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To compare the prevalence and characteristics of different tones in the R-help user and R-devel developer mailing lists over a ten-year period, as well as their relation to replies.",
+  "bukti": [
+   {
+    "kutipan": "We thus compared the prevalence and characteristics of different tones in the R-help user and R-devel developer mailing lists over a ten-year period as well as their relation to replies.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "tersedia",
+  "informasi": "What is the prevalence of posts with negative and positive tones in the mailing lists? Do negative and positive posts differ in length and thread depth from neutral posts? Do replies differ based on the tone expressed in the initial post? Do results differ across users and developers?",
+  "bukti": [
+   {
+    "kutipan": "What is the prevalence of posts with negative and positive tones in the mailing lists?",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "Do negative and positive posts differ in length and thread depth from neutral posts?",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "Do replies differ based on the tone expressed in the initial post?",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "Do results differ across users and developers?",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pernyataan kontribusi eksplisit; data dan skrip dibagikan di OSF (hal. 1) dan implikasi praktik ada di bagian VI."
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "Researchers developed tools to identify sentiment and emotions in text-based communication, such as SentiStrength-SE, Senti4SD and EmoTxt; EmoTxt and Senti4SD return specific emotions.",
+  "bukti": [
+   {
+    "kutipan": "In recent years, researchers have developed tools to identify sentiment and emotions in text-based communication, such as SentiStrength-SE, Senti4SD, and EmoTxt",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "In contrast, researchers designed EmoTxt and Senti4SD to return a specific emotion (e.g., anger, surprise, joy)",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "The main limitation of these tools is that they typically perform best on the data sets on which they were trained; apart from an early exploratory study, no researcher has validated the use of these tools with mailing lists.",
+  "bukti": [
+   {
+    "kutipan": "The main limitation of these tools is that they typically perform best on the data sets on which they were trained",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "Apart from an early exploratory study [7], no researcher has validated the use of any of the previously mentioned tools with mailing lists.",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "SentiStrength-SE was used to extract the tone of each message: a post was neutral if the scale output ranged from -1 to +1, positive if the score was 2 or more, and negative if the score was -2 or less; differences across tones were tested with Kruskal-Wallis tests.",
+  "bukti": [
+   {
+    "kutipan": "We used SentiStrength-SE to extract the tone expressed by the content of each of the messages.",
+    "halaman": 1,
+    "bagian": "II.B Detecting Communication Tone"
+   },
+   {
+    "kutipan": "we considered a post as neutral if the scale output ranged from -1 to +1, as positive if the score was 2 or more, and as negative if the score was -2 or less.",
+    "halaman": 1,
+    "bagian": "II.B Detecting Communication Tone"
+   },
+   {
+    "kutipan": "Our Kruskal-Wallis tests indicated that the difference across tones was statistically significant for both lists",
+    "halaman": 2,
+    "bagian": "IV.B Do Negative and Positive Posts Differ?"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "All emails from 2008 to 2017 on the R-help (235,309 emails, 78,970 threads) and R-devel (25,771 emails, 7,354 threads) mailing lists; data and scripts available on the Open Science Framework.",
+  "bukti": [
+   {
+    "kutipan": "We downloaded all emails published from 2008 to 2017 on the R-help and R-devel mailing lists",
+    "halaman": 1,
+    "bagian": "II.A The Data"
+   },
+   {
+    "kutipan": "the R-help data set contained 235,309 email messages divided into 78,970 threads, while the R-devel data set had 25,771 emails divided into 7,354 threads.",
+    "halaman": 1,
+    "bagian": "II.A The Data"
+   },
+   {
+    "kutipan": "Our data and scripts are available on the Open Science Framework [11].",
+    "halaman": 1,
+    "bagian": "II.A The Data"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "A qualitative review of 100 randomly-selected posts (50 negative and 50 positive) from R-help to identify potential sources of misclassifications; following calibration, only 9 misclassifications remained in the randomly-selected posts.",
+  "bukti": [
+   {
+    "kutipan": "we first conducted a qualitative review of 100 randomly-selected posts (50 negative and 50 positive) from R-help to identify potential sources of misclassifications.",
+    "halaman": 1,
+    "bagian": "III. Calibrating SentiStrength-SE"
+   },
+   {
+    "kutipan": "Following calibration, only 9 misclassifications remained in our randomly-selected posts, which is consistent with prior research on SentiStrength-SE",
+    "halaman": 2,
+    "bagian": "III. Calibrating SentiStrength-SE"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "In R-help, 95% of posts presented neutral tones, and only 2.3% and 3.1% expressed negative and positive tones; in R-devel, neutral posts represented 92% of messages, with negative and positive posts each representing 4%; negative and positive posts tended to be longer than neutral posts; negative posts were more likely to receive no replies; the replies were overwhelmingly neutral and, when emotional tones were displayed in replies, they most likely matched the tone from the initial post; developers showed marginally more positive and negative tones.",
+  "bukti": [
+   {
+    "kutipan": "In R-help, 95% of posts presented neutral tones. Only 2.3% and 3.1% of posts expressed negative and positive tones, respectively. In R-devel, neutral posts represented 92% of messages, with negative and positive posts each representing 4% of messages.",
+    "halaman": 2,
+    "bagian": "IV.A What is the Communication Tone in R-help and R-devel?"
+   },
+   {
+    "kutipan": "In other words, negative and positive posts tended to be longer than neutral posts.",
+    "halaman": 2,
+    "bagian": "IV.B Do Negative and Positive Posts Differ?"
+   },
+   {
+    "kutipan": "the largest difference was due to the negative posts being the more likely to receive no replies when compared to those that had neutral or positive tones.",
+    "halaman": 2,
+    "bagian": "IV.C Do Replies Differ Across Tones?"
+   },
+   {
+    "kutipan": "Regardless of the tone expressed in the initial post, the replies were overwhelmingly neutral. When emotional tones were displayed in replies, they were most likely to match the tone from the initial post.",
+    "halaman": 2,
+    "bagian": "IV.C Do Replies Differ Across Tones?"
+   },
+   {
+    "kutipan": "developers showed marginally more positive and negative tones",
+    "halaman": 2,
+    "bagian": "IV.D Do Results Differ Across Users and Developers?"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "Different tones may produce small differences in responding across users and developers; developers may be less influenced by tone when choosing to reply to messages; users and developers in open source communities should encourage neutral/positive tones in emails, through guidelines or active moderation.",
+  "bukti": [
+   {
+    "kutipan": "Overall, our results suggest that different tones may produce small differences in responding across users and developers.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "This discrepancy suggests that developers may be less influenced by tone when choosing to reply to messages.",
+    "halaman": 2,
+    "bagian": "IV.D Do Results Differ Across Users and Developers?"
+   },
+   {
+    "kutipan": "As such, it makes sense for users and developers in open source communities to encourage neutral/positive tones in emails, either through guidelines or active moderation.",
+    "halaman": 3,
+    "bagian": "VI. Implications for Practice"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Comparing the results of multiple sentiment detection tools; replication of the study with a wider range of projects and with different types of online communities.",
+  "bukti": [
+   {
+    "kutipan": "comparing the results of multiple sentiment detection tools would be relevant in future research.",
+    "halaman": 2,
+    "bagian": "V. Threats to Validity"
+   },
+   {
+    "kutipan": "That said, the replication of our study with a wider range of projects and with different types of online communities [13] is key to examining the generality of our findings.",
+    "halaman": 3,
+    "bagian": "VI. Implications for Practice"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "The design of the study was not experimental, which prevents determining the exact mechanisms responsible for the observed differences; parsing procedures remained imperfect despite the effort at removing signatures and previously quoted text; a single tool was used to detect emotions; the study was conducted with only two R mailing lists.",
+  "bukti": [
+   {
+    "kutipan": "First, the design of our study was not experimental, which prevents us from determining the exact mechanisms responsible for the observed differences.",
+    "halaman": 2,
+    "bagian": "V. Threats to Validity"
+   },
+   {
+    "kutipan": "Moreover, our parsing procedures remained imperfect despite our effort at removing signatures and previously quoted text.",
+    "halaman": 2,
+    "bagian": "V. Threats to Validity"
+   },
+   {
+    "kutipan": "A threat to conclusion validity is that we used a single tool to detect emotions.",
+    "halaman": 2,
+    "bagian": "V. Threats to Validity"
+   },
+   {
+    "kutipan": "A final issue that merits further consideration is that we only conducted our study with two R mailing lists.",
+    "halaman": 2,
+    "bagian": "V. Threats to Validity"
+   }
+  ],
+  "catatan": ""
+ }
+]

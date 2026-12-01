@@ -1,0 +1,341 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "The within-project defect prediction (WPDP) approach relies on available historical defect data in the project, which is often not the case in practical scenarios; due to the dataset shift problem between cross-project software defect data, an ideal performance cannot be achieved through the direct adoption of machine learning classifiers; it is still unclear what data filter strategy is most effective in CPDP.",
+  "bukti": [
+   {
+    "kutipan": "Unfortunately, the within-project defect prediction (WPDP) approach relies on available historical defect data in the project, which is often not the case in practical scenarios",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "However, due to the dataset shift problem between cross-project software defect data [5], an ideal performance cannot be achieved through the direct adoption of machine learning classifier",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "However, it is still unclear what data filter strategy is most effective, both generally and specifically, in CPDP.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To provide an extensive comparison of well-known data filters and a novel filter devised in the paper.",
+  "bukti": [
+   {
+    "kutipan": "The objective of this paper is to provide an extensive comparison of well-known data filters and a novel filter devised in this paper.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "tersedia",
+  "informasi": "Question 1: Which filter strategy could lead to the best CPDP performance in our context? Question 2: How effective are data filters in order to produce better predictors than use all available data? Question 3: How does CPDP using suitable data filter perform in comparison to the conventional WPDP?",
+  "bukti": [
+   {
+    "kutipan": "Question 1: Which filter strategy could lead to the best CPDP performance in our context?",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "Question 2: How effective are data filters in order to produce better predictors than use all available data?",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "Question 3: How does CPDP using suitable data filter perform in comparison to the conventional WPDP?",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "Primary: the empirical analysis of five representative data filters in CPDP, the first report of evaluating data filters on CPDP; secondary: HSBF strategy, a novel data filter approach for CPDP.",
+  "bukti": [
+   {
+    "kutipan": "The primary contribution of this paper is the empirical analysis of five representative data filters in CPDP. An important secondary contribution is HSBF strategy, a novel data filter approach for CPDP, is the best suited to CPDP.",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "To the best of our knowledge, this is the first report of evaluating data filters on CPCP.",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   }
+  ],
+  "catatan": "Singkatan 'CPCP' sesuai teks asli."
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "The TGF provides a selection strategy for the training data based on the K-nearest neighbor algorithm; another strategy, for each source module, finds its nearest target modules; the DCBF strategy selects the k closest source software projects through the K-nearest neighbor algorithm; the LCBF splits the data to obtain clusters with similar data and trains a local prediction model for each cluster; the feature compensation approach, TCA+ approach and simplified metric-set approach.",
+  "bukti": [
+   {
+    "kutipan": "The TGF provides a selection strategy for the training data based on the K-nearest neighbor algorithm.",
+    "halaman": 2,
+    "bagian": "II.B.1 TGF Strategy"
+   },
+   {
+    "kutipan": "but for each source module finding its nearest target modules.",
+    "halaman": 2,
+    "bagian": "II.B.2 SGF Strategy"
+   },
+   {
+    "kutipan": "Concretely, the DCBF strategy selects the k closest source software projects through the K-nearest neighbor algorithm and then takes them as the training data.",
+    "halaman": 3,
+    "bagian": "II.B.3 DCBF Strategy"
+   },
+   {
+    "kutipan": "The idea of the LCBF is to split the data in order to obtain clusters with similar data and train a local prediction model for each cluster.",
+    "halaman": 3,
+    "bagian": "II.B.4 LCBF Strategy"
+   },
+   {
+    "kutipan": "such as feature compensation approach [38], TCA+ approach [39] and simplified metric-set approach [23].",
+    "halaman": 10,
+    "bagian": "VI.B Cross-Project Defect Prediction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "There are no exhaustive comparisons between the performances of the data filtering strategies; the run time of the four filters is exponential and does not scale with large data sets; few prior studies offer explicit guidelines on how to select suitable training data from a large number of public software repositories; the quality of the results still cannot compete with WPDP.",
+  "bukti": [
+   {
+    "kutipan": "All of these strategies seem to be adequate to deal with the data filtering, but there are no exhaustive comparisons between their performances.",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "The deficiency of the above four filters is that the run time is exponential and does not scale with large data sets. What is more, few prior studies can offer very explicit guidelines on how to select suitable training data from a large number of public software repositories.",
+    "halaman": 3,
+    "bagian": "II.C Proposed Approach: HSBF Strategy"
+   },
+   {
+    "kutipan": "However, the latest research claims that the quality of the results still cannot compete with WPDP.",
+    "halaman": 10,
+    "bagian": "VI.B Cross-Project Defect Prediction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "A large-scale empirical comparison of five data filters over 44 versions of 14 software projects data sets from the PROMISE repository, including the HSBF strategy based on hierarchical data selection from software project level to software module level; each project is chosen as a target project and all of the rest are taken as multi-source projects; NB and SVM as the underlying machine learning classifiers; stratified ten-fold cross validation for WPDP.",
+  "bukti": [
+   {
+    "kutipan": "In this paper, we have reported on a large-scale empirical comparison of five data filters over 44 versions of 14 software projects data sets from the PROMISE repository.",
+    "halaman": 10,
+    "bagian": "VII. Conclusions"
+   },
+   {
+    "kutipan": "The HSBF strategy is based on the idea of hierarchical data selection from software project level to software module level.",
+    "halaman": 4,
+    "bagian": "II.C Proposed Approach: HSBF Strategy"
+   },
+   {
+    "kutipan": "When CPDP experiment is conducted, each project in Table 2 is chosen as a target project and all of the rest corresponding software version data are taken as multi-source projects.",
+    "halaman": 5,
+    "bagian": "III.D.1 Setup of CPDP"
+   },
+   {
+    "kutipan": "For WPDP, we use stratified ten-fold cross validation",
+    "halaman": 6,
+    "bagian": "III.D.2 Setup of WPDP"
+   },
+   {
+    "kutipan": "we chose NB and SVM as the underlying machine learning classifiers for both CCDP and WPDP",
+    "halaman": 5,
+    "bagian": "III.C Prediction Models"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "44 releases of 14 open-source projects from the public PROMISE repository, originally collected by Jureczko and Madeyski with the Ckjm and BugInfo tools; the proprietary projects and all versions with less than 100 classes were discarded; each instance represents a class of the release with 20 independent static code attributes and the dependent attribute labeled.",
+  "bukti": [
+   {
+    "kutipan": "In this study, 44 releases of 14 open-source projects are used for validation, which is available from the public PROMISE repository",
+    "halaman": 5,
+    "bagian": "III.B Benchmark Datasets"
+   },
+   {
+    "kutipan": "The original datasets were collected by Jureczko and Madeyski with the Ckjm and BugInfo tools",
+    "halaman": 5,
+    "bagian": "III.B Benchmark Datasets"
+   },
+   {
+    "kutipan": "we discarded the proprietary projects and all versions with less than 100 classes for the experiments.",
+    "halaman": 5,
+    "bagian": "III.B Benchmark Datasets"
+   },
+   {
+    "kutipan": "each instance represents a class of the release and consists of two parts: 20 independent static code attributes and the dependent attribute labeled",
+    "halaman": 5,
+    "bagian": "III.B Benchmark Datasets"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "Common performance metrics PD, PF and AUC, with AUC as the primary accuracy indicator; measures such as accuracy and precision were avoided since the datasets are unbalanced in terms of defects; the Data Filtering Rate (DFR), the ratio of the number of software modules using a data filter to the total number of multi-source project modules.",
+  "bukti": [
+   {
+    "kutipan": "We now define common performance metrics which are used to evaluate classifiers: PD, PF and AUC.",
+    "halaman": 4,
+    "bagian": "III.A Evaluation Metrics"
+   },
+   {
+    "kutipan": "In this paper, we use AUC as the primary accuracy indicator for comparative results",
+    "halaman": 5,
+    "bagian": "III.A Evaluation Metrics"
+   },
+   {
+    "kutipan": "Since our datasets are unbalanced in terms of defects, following the recommendations in [8] and [21], we avoided the use of measures, such as accuracy and precision.",
+    "halaman": 4,
+    "bagian": "III.A Evaluation Metrics"
+   },
+   {
+    "kutipan": "the value of Data Filtering Rate (DFR) is defined to demonstrate the ratio of the number of software modules using a data filter to the total number of all multi-source project modules.",
+    "halaman": 7,
+    "bagian": "IV.B RQ2"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "The data filter strategy improves the performance of cross-project defect prediction significantly, and the hierarchical select-based filter performs significantly better; with the NB classifier HSBF has the best performance, while with the SVM classifier LCBF wins the best performance, followed by HSBF; the average DFR value of HSBF is only 7%; a CPDP model superior to the baseline WPDP can be obtained by adopting DCBF and HSBF.",
+  "bukti": [
+   {
+    "kutipan": "The results demonstrate that the data filter strategy improves the performance of cross-project defect prediction significantly, and the hierarchical select-based filter proposed performs significantly better.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "When the CPDP model is built by using NB classifier, HSPF has the best performance, followed by TGF, SGF, DCBF and LCBF. However, when the CPDP model is built by using SVM classifier, LCBF shows conversely and wins the best performance, followed by HSBF, DCBF, TGF and SGF in that order.",
+    "halaman": 7,
+    "bagian": "IV.A RQ1"
+   },
+   {
+    "kutipan": "In Table 5, the average DFR value of HSBF, TGF, SGF and DCBF, are lower than 20%, especially HSBF whose DFR value is only 7% on average.",
+    "halaman": 7,
+    "bagian": "IV.B RQ2"
+   },
+   {
+    "kutipan": "Therefore, we can obtain CPDP model superior to the baseline WPDP by adopting DCBF and HSBF.",
+    "halaman": 8,
+    "bagian": "IV.C RQ3"
+   }
+  ],
+  "catatan": "Nilai AUC per filter ada di Tabel 4-7 yang isinya tidak terekstraksi sebagai teks. Kutipan kedua menulis 'HSPF' sesuai teks asli (salah ketik untuk HSBF)."
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "The HSBF strategy generally provides better performances, although when a project just starts it is still suggested to use TGF due to relatively few target project software modules; simple classifiers suffice to model the relationship between static code attributes and software defect; when an appropriate data filter is used, CPDP can obtain a prediction model superior to WPDP; it is suggested to adopt HSBF+NB to achieve CPDP in practice.",
+  "bukti": [
+   {
+    "kutipan": "The empirical results demonstrate that among the different data filter algorithms, our HSBF strategy generally provides better performances.",
+    "halaman": 10,
+    "bagian": "VII. Conclusions"
+   },
+   {
+    "kutipan": "However, when a project just starts, it is still suggested to use TGF to realize the data selection due to relatively few target project software modules.",
+    "halaman": 10,
+    "bagian": "VII. Conclusions"
+   },
+   {
+    "kutipan": "In other words, simple classifiers suffice to model the relationship between static code attributes and software defect.",
+    "halaman": 10,
+    "bagian": "VII. Conclusions"
+   },
+   {
+    "kutipan": "Moreover, it also has been observed that when appropriate data filter is used, CPDP can obtain the prediction model superior to WPDP",
+    "halaman": 10,
+    "bagian": "VII. Conclusions"
+   },
+   {
+    "kutipan": "it is suggested to adopt the approach of HSBF+NB to achieve CPDP in practice.",
+    "halaman": 9,
+    "bagian": "IV.C RQ3"
+   }
+  ],
+  "catatan": "Simpulan menyarankan TGF untuk proyek baru, sedangkan jawaban RQ1 (hal. 7) menyarankan SGF; keduanya tertulis di artikel."
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Apply the approach to more datasets to validate the findings; consider other classifiers instead of NB or SVM as a base classifier; explore the organization and sharing related technologies of multi-source projects toward a unified software defect data shared library; explore other values of HSBF.",
+  "bukti": [
+   {
+    "kutipan": "First, we may apply our approach to more datasets to validate the findings. Second, we may consider other classifiers instead of NB or SVM as a base classifier for the model building. Third, we will further explore the organization and sharing related technologies of multi-source projects to offer bases for the future construction of unified software defect data shared library.",
+    "halaman": 10,
+    "bagian": "VII. Conclusions"
+   },
+   {
+    "kutipan": "In future research, we will explore other values of HSBF.",
+    "halaman": 6,
+    "bagian": "III.D.1 Setup of CPDP"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "There is a project selection bias; the five strategies are by no means complete; only results for two algorithms (NB and SVM) are published; mostly all the selected projects are open-source projects and might not be representatives of closed-source projects; all of the experimental projects data use OO metrics, so the results might not be generalizable for other types of software metrics.",
+  "bukti": [
+   {
+    "kutipan": "there is a project selection bias.",
+    "halaman": 9,
+    "bagian": "V. Threats to Validity"
+   },
+   {
+    "kutipan": "However, these five strategies are by no means complete.",
+    "halaman": 9,
+    "bagian": "V. Threats to Validity"
+   },
+   {
+    "kutipan": "In this paper, only results for the most widely used two algorithms (NB and SVM) in software defect prediction are published.",
+    "halaman": 9,
+    "bagian": "V. Threats to Validity"
+   },
+   {
+    "kutipan": "Mostly all the selected projects examined in this paper are open-source projects, and hence they might not be representatives of closed-source projects.",
+    "halaman": 9,
+    "bagian": "V. Threats to Validity"
+   },
+   {
+    "kutipan": "Another construct validity issue is that all of the experimental projects data use OO metrics.",
+    "halaman": 9,
+    "bagian": "V. Threats to Validity"
+   },
+   {
+    "kutipan": "It is possible that the results might not be generalizable for other types of software metrics.",
+    "halaman": 9,
+    "bagian": "V. Threats to Validity"
+   }
+  ],
+  "catatan": ""
+ }
+]

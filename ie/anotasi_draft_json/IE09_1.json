@@ -1,0 +1,335 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "The integration of new or existing software components into established architectures and the ability to deal with heterogeneity are key requirements for middleware and development frameworks for robotic systems; modularity involves complication, as interaction between modules has to overcome process boundaries.",
+  "bukti": [
+   {
+    "kutipan": "The integration of new or existing software components into established architectures and the ability to deal with heterogeneity are key requirements for middleware and development frameworks for robotic systems.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Nevertheless, modularity also involves complication to some degree: Interaction between modules has to overcome process boundaries.",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To present SPICA, a software development framework for communication infrastructures of autonomous mobile robots, focusing on the specification and generation of communication infrastructures needed for module integration.",
+  "bukti": [
+   {
+    "kutipan": "This paper presents SPICA, a software development framework for communication infrastructures of autonomous mobile robots.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "The focus of SPICA is on the specification and generation of communication infrastructures needed for module integration.",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pertanyaan penelitian eksplisit."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "Abstract modeling languages addressing three different domains, and AASTra, a generic translation tool for model-driven development; SPICA provides tools that generate platform-specific implementations in Java, C++, and C# from abstract platform-independent models.",
+  "bukti": [
+   {
+    "kutipan": "We proposed abstract modeling languages addressing three different domains.",
+    "halaman": 9,
+    "bagian": "6. Conclusions and Future Work"
+   },
+   {
+    "kutipan": "For this purpose we introduced AASTra, a generic translation tool for model-driven development.",
+    "halaman": 9,
+    "bagian": "6. Conclusions and Future Work"
+   },
+   {
+    "kutipan": "SPICA provides tools that are able to generate platform-specific implementations in Java, C++, and C# from abstract platform-independent models.",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "MARIE, a middleware framework for robots whose main building block is the Mediator Interoperability Layer (MIL), written in C++ for UNIX environments; CLARAty, a generic object-oriented framework that decomposes the software architecture into a decision and an execution layer; Miro, with a layered software design based on the ACE/TAO CORBA framework; Microsoft Robotic Studio, a development environment for robots that builds on WebService infrastructures; CoSMIC, which follows the paradigm of MDD with domain-specific modeling languages and generative tools, based on the ACE/TAO CORBA framework; OROCOS, a general-purpose, real-time-oriented, modular framework for robot control.",
+  "bukti": [
+   {
+    "kutipan": "The Mobile and Autonomous Robotics Integration Environment (MARIE) [7] is a middleware framework for robots that targets development of new and integration of existing software components.",
+    "halaman": 2,
+    "bagian": "2. Related Work"
+   },
+   {
+    "kutipan": "The main building block of MARIE is the Mediator Interoperability Layer (MIL)",
+    "halaman": 2,
+    "bagian": "2. Related Work"
+   },
+   {
+    "kutipan": "MARIE itself is written in C++ for UNIX environments.",
+    "halaman": 2,
+    "bagian": "2. Related Work"
+   },
+   {
+    "kutipan": "CLARAty (Coupled Layer Architecture for Robotic Autonomy) [23, 13] is a framework for robotic systems with a focus on reusability and integration of existing algorithms and components.",
+    "halaman": 2,
+    "bagian": "2. Related Work"
+   },
+   {
+    "kutipan": "It is a generic object-oriented framework that decomposes the software architecture into a decision and an execution layer.",
+    "halaman": 2,
+    "bagian": "2. Related Work"
+   },
+   {
+    "kutipan": "Miro (Middleware for Robots) [22] also features a layered software design based on the ACE/TAO CORBA framework",
+    "halaman": 2,
+    "bagian": "2. Related Work"
+   },
+   {
+    "kutipan": "It is a collection of domain-specific modeling languages and generative tools supporting development, configuration, deployment, and validation of distributed component-based real-time systems.",
+    "halaman": 2,
+    "bagian": "2. Related Work"
+   },
+   {
+    "kutipan": "Microsoft Robotic Studio [10] is a development environment for robots featuring a runtime environment supporting different robot platforms and a simulation environment.",
+    "halaman": 2,
+    "bagian": "2. Related Work"
+   },
+   {
+    "kutipan": "It builds on WebService infrastructures.",
+    "halaman": 2,
+    "bagian": "2. Related Work"
+   },
+   {
+    "kutipan": "CoSMIC (Component Synthesis using Model-Integrated Computing) [8, 3] follows the paradigm of MDD.",
+    "halaman": 2,
+    "bagian": "2. Related Work"
+   },
+   {
+    "kutipan": "Applications created with CoSMIC are based on the ACE/TAO CORBA framework.",
+    "halaman": 2,
+    "bagian": "2. Related Work"
+   },
+   {
+    "kutipan": "The OROCOS (Open Robot Control Software) [4, 5] project provides a general-purpose, real-time-oriented, modular framework for robot control.",
+    "halaman": 2,
+    "bagian": "2. Related Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "Most are based on CORBA or SOAP; these implementations are heavyweight and introduce additional complexity, a great disadvantage in applications where communication speed is vital; they lack the ability to interface between processes written in different programming languages and running on different platforms; to integrate own or third party components, new wrappers have to be provided.",
+  "bukti": [
+   {
+    "kutipan": "Most are based on CORBA or SOAP.",
+    "halaman": 2,
+    "bagian": "2. Related Work"
+   },
+   {
+    "kutipan": "These implementations are heavyweight and introduce additional complexity which is a great disadvantage in applications where communication speed is vital.",
+    "halaman": 2,
+    "bagian": "2. Related Work"
+   },
+   {
+    "kutipan": "They lack the important ability to interface between processes written in different programming languages and running on different platforms.",
+    "halaman": 2,
+    "bagian": "2. Related Work"
+   },
+   {
+    "kutipan": "To integrate own or third party components, however, new wrappers have to be provided.",
+    "halaman": 2,
+    "bagian": "2. Related Work"
+   }
+  ],
+  "catatan": "Kalimat \"new wrappers have to be provided\" merujuk pada MARIE (dibahas pada kalimat sebelumnya di hlm 2)."
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "The conceptual design is specified in the Platform Independent Model (PIM) and then transformed to one or more Platform-Specific Models (PSM); the AAS is defined using three domain-specific modeling languages: the Data Flow Description Language (DFDL), Message Description Language (MDL), and Protocol Description Language (PDL); the AAS Transformator (AASTra) performs integrity checks and model transformations from the AAS down to the concrete implementation, with ANTLR and StringTemplate; the applicability is illustrated with an elaborate example of a soccer robot architecture.",
+  "bukti": [
+   {
+    "kutipan": "The conceptual design realizing the functional requirements is specified in the Platform Independent Model (PIM).",
+    "halaman": 3,
+    "bagian": "3. The SPICA Approach"
+   },
+   {
+    "kutipan": "It is then transformed to one or more Platform-Specific Models (PSM) which provide the base for the actual implementation.",
+    "halaman": 3,
+    "bagian": "3. The SPICA Approach"
+   },
+   {
+    "kutipan": "The AAS Transformator (AASTra) is the central part of SPICA. It performs integrity checks and model transformations from the AAS down to the concrete implementation.",
+    "halaman": 3,
+    "bagian": "3. The SPICA Approach"
+   },
+   {
+    "kutipan": "The AAS is defined using three domain-specific modeling languages: the Data Flow Description Language (DFDL), Message Description Language (MDL), and Protocol Description Language (PDL).",
+    "halaman": 3,
+    "bagian": "3. The SPICA Approach"
+   },
+   {
+    "kutipan": "We illustrate the applicability of our approach with an elaborate example describing the design of a soccer robot architecture that has proven its strength during RoboCup 2006.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "The AAS specification is parsed and interpreted with the help of ANTLR [1], an advanced parser generator.",
+    "halaman": 3,
+    "bagian": "3. The SPICA Approach"
+   },
+   {
+    "kutipan": "For this purpose, AASTra incorporates StringTemplate [20], a powerful template engine.",
+    "halaman": 3,
+    "bagian": "3. The SPICA Approach"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "The software architecture of the Carpe Noctem autonomous soccer robot team (University of Kassel and University of Ulm) that participated in the RoboCup 2006 World Championships, with six modules (Vision, Base, Motion, Communication, Control Client/Viewer, Joystick) and a logical GROUP module.",
+  "bukti": [
+   {
+    "kutipan": "We have developed a software architecture for a team of autonomous soccer robots [6] that participated in the RoboCup [15] World Championships 2006 which took place in Bremen, Germany.",
+    "halaman": 6,
+    "bagian": "5 Example"
+   },
+   {
+    "kutipan": "The architecture mainly consists of six modules and a logical GROUP module.",
+    "halaman": 6,
+    "bagian": "5.1.1 Modules"
+   },
+   {
+    "kutipan": "Our participation was a joint effort of two universities that formed a mixed team: the University of Kassel and the University of Ulm, both from Germany.",
+    "halaman": 6,
+    "bagian": "5 Example"
+   },
+   {
+    "kutipan": "Vision, Base, Motion, and Communication modules are located on the robot, Control Client /Viewer and Joystick can be executed on arbitrary systems.",
+    "halaman": 6,
+    "bagian": "5.1.1 Modules"
+   },
+   {
+    "kutipan": "The Carpe Noctem robots fighting against the robot of another team.",
+    "halaman": 6,
+    "bagian": "5 Example"
+   }
+  ],
+  "catatan": "Objek berupa sistem contoh, bukan dataset."
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "The required communication infrastructure of the robot software architecture was developed using SPICA.",
+  "bukti": [
+   {
+    "kutipan": "The required communication infrastructure of the robot software architecture was developed using SPICA.",
+    "halaman": 6,
+    "bagian": "5 Example"
+   }
+  ],
+  "catatan": "Rincian pengujian tidak dilaporkan; validasi berupa penerapan contoh."
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "SPICA was used to develop a modular software architecture for autonomous soccer robots; experiences revealed that SPICA is advantageous for prototyping as well as for building high performance systems.",
+  "bukti": [
+   {
+    "kutipan": "Our experiences have revealed that SPICA is advantageous for prototyping as well as for building high performance systems.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "We developed a modular software architecture for autonomous soccer robots using SPICA.",
+    "halaman": 9,
+    "bagian": "6. Conclusions and Future Work"
+   }
+  ],
+  "catatan": "Tidak ada hasil kuantitatif."
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "The model-driven development paradigm followed by SPICA proved to be very powerful: communication interfaces, module skeletons, and messages structures can be generated automatically; the efficiency of the architecture is improved by generating lean native implementations.",
+  "bukti": [
+   {
+    "kutipan": "The model-driven development paradigm followed by SPICA proved to be very powerful; communication interfaces, module skeletons, and messages structures can be generated automatically.",
+    "halaman": 9,
+    "bagian": "6. Conclusions and Future Work"
+   },
+   {
+    "kutipan": "The efficiency of the architecture is improved by generating lean native implementations.",
+    "halaman": 9,
+    "bagian": "6. Conclusions and Future Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Investigate the requirements of the DFDL and PDL with regard to new communication schemes; more flexible primitives for data management; an extension to PDL with modeling support for cryptographic protocols; graphical modeling tools for the languages and the AASTra target template library, adding UML 2.0 support; research in modeling functional aspects of robot architectures (data handling, sensor data fusion, and behavioral control).",
+  "bukti": [
+   {
+    "kutipan": "In order to improve and enhance SPICA, we will investigate the requirements of the DFDL and PDL with regard to new communication schemes. Besides, more flexible primitives for data management are planned.",
+    "halaman": 9,
+    "bagian": "6. Conclusions and Future Work"
+   },
+   {
+    "kutipan": "The most important extension to PDL will be modeling support for cryptographic protocols.",
+    "halaman": 9,
+    "bagian": "6. Conclusions and Future Work"
+   },
+   {
+    "kutipan": "Research will be conducted in modeling functional aspects of robot architectures as well. This includes fundamentals in data handling, sensor data fusion, and behavioral control.",
+    "halaman": 9,
+    "bagian": "6. Conclusions and Future Work"
+   },
+   {
+    "kutipan": "Graphical modeling tools for the languages and for the AASTra target template library are currently being developed, adding UML 2.0 support.",
+    "halaman": 9,
+    "bagian": "6. Conclusions and Future Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "The approach is very basic and very insecure, and a complete specification would go beyond the paper's scope; at the moment, it is prepared in a text format.",
+  "bukti": [
+   {
+    "kutipan": "This approach is very basic and very insecure. A complete specification would, however, go beyond this paper's scope.",
+    "halaman": 9,
+    "bagian": "5.1.3 Protocol Definition"
+   },
+   {
+    "kutipan": "At the moment, it is prepared in a text format but we are currently working on a graphical composer incorporating UML 2.0",
+    "halaman": 3,
+    "bagian": "3. The SPICA Approach"
+   }
+  ],
+  "catatan": ""
+ }
+]

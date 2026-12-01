@@ -1,0 +1,309 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "During the course, the instructor was made aware that a set of solutions had been circulated to the students and was asked to assess the impact this had on the assessment regime, in a logical and structured way that could be presented to non-specialists.",
+  "bukti": [
+   {
+    "kutipan": "During the course the instructor was made aware that a set of solutions had been circulated to the students, and was asked to assess the impact that this had on the assessment regime.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Providing an answer to this question in a logical and structured way, so that a case can be presented to non-specialists in the area, is the subject of the remainder of this paper.",
+    "halaman": 1,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To determine to what degree the shared code impacted the students' submitted assessments, by examining and implementing approaches to calculating similarity between Verilog programs.",
+  "bukti": [
+   {
+    "kutipan": "Our overall goal was to determine to what degree the shared code impacted the assessments submitted by the students.",
+    "halaman": 3,
+    "bagian": "3.2 Selecting a similarity measure"
+   },
+   {
+    "kutipan": "In order to answer this question, we examined and implemented a number of approaches to calculating similarity between Verilog programs",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pertanyaan penelitian eksplisit (hanya pertanyaan dari pihak universitas tentang dampak kode yang beredar)."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "A study, for the first time, of multiple versions of 11 assignments in Verilog submitted by 115 students and automatically assessed; synoptic visualisation graphs showing the nature and evolution of networks of collaboration in the assignments; the source code of the cleaning and tokenisation software and of the data analysis software (written in Python) made available to the computer science education community.",
+  "bukti": [
+   {
+    "kutipan": "we study for the first time multiple versions of 11 assignments in Verilog submitted by 115 students and automatically assessed.",
+    "halaman": 6,
+    "bagian": "5 Conclusion"
+   },
+   {
+    "kutipan": "We make available the source code of our cleaning and tokenisation software to the computer science education community",
+    "halaman": 6,
+    "bagian": "5 Conclusion"
+   },
+   {
+    "kutipan": "We have developed a number of synoptic visualisation graphs which show the nature and evolution of networks of collaboration in the assignments.",
+    "halaman": 6,
+    "bagian": "5 Conclusion"
+   },
+   {
+    "kutipan": "We also make available to the computer science education community3 source code of our data analysis software, written in Python",
+    "halaman": 6,
+    "bagian": "5 Conclusion"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "The importance of tokenisation in the most popular tools was emphasised; Johnson et al. studied programs written in VHDL, where measures of similarity were used to guide manual inspections of code, using a compression ratio to determine code similarity; other studies used re-submission rates and other measures from the field of data and learning analytics.",
+  "bukti": [
+   {
+    "kutipan": "emphasised the importance of tokenisation in the most popular tools.",
+    "halaman": 2,
+    "bagian": "2 Background and Related Work"
+   },
+   {
+    "kutipan": "where measures of similarity were used to guide manual inspections of code. They use a compression ratio to determine code similarity.",
+    "halaman": 2,
+    "bagian": "2 Background and Related Work"
+   },
+   {
+    "kutipan": "Among the most notable are studies of re-submission rates [2, 15] and the use of other measures from the field of data and learning analytics [8, 17].",
+    "halaman": 2,
+    "bagian": "2 Background and Related Work"
+   },
+   {
+    "kutipan": "One exception is a study of programs written in VHDL (a HDL that is somewhat similar to Verilog) by Johnson et al. [4].",
+    "halaman": 2,
+    "bagian": "2 Background and Related Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "There have been relatively few studies of courses involving HDLs, and fewer that look at similarity measures in this area; hardware description languages are relatively little studied from the computer science education perspective; there is a shortage of standardised data-sets in the area.",
+  "bukti": [
+   {
+    "kutipan": "There have been relatively few studies of courses involving HDLs, and fewer that look at similarity measures in this area.",
+    "halaman": 2,
+    "bagian": "2 Background and Related Work"
+   },
+   {
+    "kutipan": "They also highlighted the shortage of standardised data-sets in the area.",
+    "halaman": 2,
+    "bagian": "2 Background and Related Work"
+   },
+   {
+    "kutipan": "hardware description languages are relatively little studied from the computer science education perspective.",
+    "halaman": 6,
+    "bagian": "5 Conclusion"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "The analysis was performed historically, after the course had been completed, using anonymised data: each submission was prepared in three versions corresponding to three levels of possible code changes, and three measures of similarity were chosen (the Jaccard similarity index, the Tversky measure, and the Ratcliff-Obershelp algorithm), previously calibrated using empirical measurements; a threshold value of 100% similarity using the tokenised code was used to partition the submissions for each assignment into cliques.",
+  "bukti": [
+   {
+    "kutipan": "For each such submission we prepared three versions, corresponding to three levels of possible code changes:",
+    "halaman": 2,
+    "bagian": "3.1 Processing the data"
+   },
+   {
+    "kutipan": "we chose three different measures of similarly for examination:",
+    "halaman": 3,
+    "bagian": "3.2 Selecting a similarity measure"
+   },
+   {
+    "kutipan": "After some experimentation, we settled on a threshold value of 100% similarity, using the tokenised code.",
+    "halaman": 3,
+    "bagian": "4 Analysing the Data"
+   },
+   {
+    "kutipan": "The analysis described in this paper was performed historically, that is after the course had been completed, using anonymised data",
+    "halaman": 6,
+    "bagian": "5 Conclusion"
+   },
+   {
+    "kutipan": "given two programs represented by sets of lines X and Y , their Jaccard similarity index is defined as",
+    "halaman": 3,
+    "bagian": "3.2 Selecting a similarity measure"
+   },
+   {
+    "kutipan": "We examined the Tversky measure to allow for situations where one submission subsumed another to a great degree",
+    "halaman": 3,
+    "bagian": "3.2 Selecting a similarity measure"
+   },
+   {
+    "kutipan": "Finally, we chose the Ratcliff-Obershelp algorithm from among the many possible sequence-based algorithms as it was similar in structure to the other two set-based measures.",
+    "halaman": 3,
+    "bagian": "3.2 Selecting a similarity measure"
+   },
+   {
+    "kutipan": "both of which we had previously calibrated using the empirical measurements of Section 3.2.",
+    "halaman": 3,
+    "bagian": "4 Analysing the Data"
+   },
+   {
+    "kutipan": "used this to partition the submissions for each assignment into cliques, where two submissions were in the same clique if they had 100% similarity in tokenised code",
+    "halaman": 5,
+    "bagian": "4 Analysing the Data"
+   }
+  ],
+  "catatan": "Kata 'similarly' pada kutipan kedua sesuai teks asli."
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "Each student's final submission for each assignment from a class of 115 students who completed up to 11 projects each (the assessment system processed and stored 156,655 lines of Verilog code, totalling 3.5 Megabytes of data), and a set of solutions to the assignments prepared by the course instructor that were not available to the students.",
+  "bukti": [
+   {
+    "kutipan": "applied to a class of 115 students who completed up to 11 projects each.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "assessment system processed and stored 156,655 lines of Verilog code, totalling 3.5 Megabytes of data.",
+    "halaman": 2,
+    "bagian": "3 Calibrating a Similarity Measure"
+   },
+   {
+    "kutipan": "For each assignment we selected each student's final submission for analysis.",
+    "halaman": 2,
+    "bagian": "3.1 Processing the data"
+   },
+   {
+    "kutipan": "the course instructor had prepared a set of solutions to the assignments that were not available to the students.",
+    "halaman": 3,
+    "bagian": "3.3 Calibrating the similarity measures"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "The instructor solutions, distinct from the student code, provided an independent basis for comparison with the student submissions; a quick manual inspection, using vimdiff to examine representatives of the cliques, showed that cliques with 88% and 83% difference from the main clique were actually quite similar to it.",
+  "bukti": [
+   {
+    "kutipan": "Since these solutions were thus distinct from the student code, they provided an independent basis for comparison with the student submissions.",
+    "halaman": 3,
+    "bagian": "3.3 Calibrating the similarity measures"
+   },
+   {
+    "kutipan": "a quick manual inspection showed that the cliques with 88% and 83% difference from the main clique were actually quite similar to it",
+    "halaman": 6,
+    "bagian": "4 Analysing the Data"
+   },
+   {
+    "kutipan": "Figure 5 shows an example of using vimdiff to examine representatives of the cliques",
+    "halaman": 6,
+    "bagian": "4 Analysing the Data"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "In most cases no submitted projects have high similarity values with the instructor code; the typical pattern for code sharing is for relatively few (two or three) solutions to be shared among a large group of students; in seven of the assignments the circulated code was in the largest clique; a pattern of code sharing existed independently of the circulated code, but the circulated code acted as a focus for code sharing in the later assignments.",
+  "bukti": [
+   {
+    "kutipan": "indicating that in most cases no submitted projects have high similarity values with the instructor code.",
+    "halaman": 3,
+    "bagian": "3.3 Calibrating the similarity measures"
+   },
+   {
+    "kutipan": "This suggests that the typical pattern for code sharing is for relatively few (two or three) solutions to be shared among a large group of students.",
+    "halaman": 5,
+    "bagian": "4 Analysing the Data"
+   },
+   {
+    "kutipan": "In seven of the assignments the circulated code was in the largest clique, in two (Circuit 1 and Compare) it was the second-largest clique, and in one case Circuit 2 it was the fifth largest clique.",
+    "halaman": 5,
+    "bagian": "4 Analysing the Data"
+   },
+   {
+    "kutipan": "it does seem that a pattern of code sharing existed independently of the circulated code, but that this circulated code acted as a focus for code sharing in the later assignments.",
+    "halaman": 5,
+    "bagian": "4 Analysing the Data"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "The importance of cleaning and tokenisation in calibration of metrics and analysis of Verilog hardware description language assignments was shown; the approach and techniques would also be beneficial for other traditional programming courses, and for both manual and automatically assessed work.",
+  "bukti": [
+   {
+    "kutipan": "we have shown the importance of cleaning and tokenisation in calibration of metrics and analysis of Verilog hardware description language assignments.",
+    "halaman": 6,
+    "bagian": "5 Conclusion"
+   },
+   {
+    "kutipan": "We believe that the use of the approach and techniques described in this paper would not be restricted to hardware description languages but would also be beneficial for other traditional programming courses, and for both manual and automatically assessed work.",
+    "halaman": 6,
+    "bagian": "5 Conclusion"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada saran penelitian lanjutan eksplisit. Hal. 6 hanya menyatakan keyakinan bahwa grafik visualisasi real-time dapat membantu intervensi; perlu dicek penilai."
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "There is no data for previous years to compare to, so it is still not obvious if the circulated code had an effect on the assignments; it is not possible to infer causal information from such coarse-grained data; it was difficult to justify the selection of any one threshold value; the analysis could not be used to enhance the learning outcomes.",
+  "bukti": [
+   {
+    "kutipan": "since we do not have data for previous years to compare this to, it is still not obvious if the circulated code had an effect on the assignments",
+    "halaman": 3,
+    "bagian": "4 Analysing the Data"
+   },
+   {
+    "kutipan": "While it is not possible to infer causal information from such coarse-grained data",
+    "halaman": 5,
+    "bagian": "4 Analysing the Data"
+   },
+   {
+    "kutipan": "it became clear that it was difficult to justify the selection of any one threshold value.",
+    "halaman": 3,
+    "bagian": "4 Analysing the Data"
+   },
+   {
+    "kutipan": "and thus could not be used to enhance the learning outcomes.",
+    "halaman": 6,
+    "bagian": "5 Conclusion"
+   }
+  ],
+  "catatan": ""
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "Due to the shortage of production technology, the development of mobile user interface has problems such as low efficiency and high cost; how to closely link requirements analysis documents, charts and codes to improve software reuse and promote user interface development efficiency has important research significance.",
+  "bukti": [
+   {
+    "kutipan": "Due to the shortage of production technology, the development of mobile user interface has some problems such as low efficiency and high cost.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "how to closely link requirements analysis documents, charts and codes to improve software reuse and promote user interface development efficiency has important research significance.",
+    "halaman": 2,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To improve the development efficiency of mobile user interface by modeling the PIM layer of the MVP design pattern using IFML and UML under the MDA framework.",
+  "bukti": [
+   {
+    "kutipan": "In order to improve the development efficiency of mobile user interface, the PIM layer of MVP design pattern is modeled using IFML and UML under MDA framework.",
+    "halaman": 2,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pertanyaan penelitian eksplisit."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "A method of modeling PIM using IFML and UML by introducing the MVP design pattern in a model-driven framework; the method improves the granularity of PIM modeling in user interface development under the model-driven framework, reduces the difficulty of model design and promotes software reuse.",
+  "bukti": [
+   {
+    "kutipan": "this paper proposes a method of modeling PIM using IFML and UML by introducing MVP design pattern in a model-driven framework.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "this method improves the granularity of PIM modeling in user interface development under model-driven framework, reduces the difficulty of model design, and promotes software reuse.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "Previous work used UML to model the PIM layer of the observer pattern under MDA (Zhang Tian et al.) and the PIM layer of the MVC design pattern under MDA (Wang Jian et al.); traditional UI development represents requirements analysis and design with documents and diagrams.",
+  "bukti": [
+   {
+    "kutipan": "zhang tian et al. proposed to use UML to model the PIM layer of observer pattern under the framework of MDA to fully support reuse and improve modeling granularity at a higher level of abstraction[2]. Wang jian et al. proposed to use UML to model the PIM layer of MVC design pattern under the MDA framework, which effectively improved the efficiency of Web application development[3].",
+    "halaman": 2,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "In traditional user interface development, requirements analysis and design are often represented using documents and diagrams.",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "When user interface requirements change during development, developers often make changes to the code, making the documents and charts useless; continual changes according to actual customer needs increase the workload and are not conducive to user interface maintenance and reuse.",
+  "bukti": [
+   {
+    "kutipan": "When user interface requirements change during development, developers often make changes to the code, making these documents and",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "charts useless. Sometimes it may be continually changed according to actual customer needs, which increases the workload and is not conducive to user interface maintenance and reuse.",
+    "halaman": 2,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": "Kalimat terpotong halaman 1-2; kesenjangan berupa kelemahan metode tradisional, bukan kekurangan studi terdahulu yang spesifik."
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "IFML is used to model the View layer and Presenter layer in the MVP pattern, and UML to model the Model layer; to illustrate the modeling method, an example is used to design a mobile application user interface based on MVP.",
+  "bukti": [
+   {
+    "kutipan": "We use IFML to model the View layer and Presenter layer in MVP pattern, and use UML to model the Model layer.",
+    "halaman": 4,
+    "bagian": "4. MVP Design Pattern PIM Layer Modeling Design"
+   },
+   {
+    "kutipan": "To illustrate the specific modeling method, we combine an example and use the modeling method of Section 3 to design a mobile application user interface based on MVP.",
+    "halaman": 4,
+    "bagian": "5. Examples"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "An example describing the logic of a news search.",
+  "bukti": [
+   {
+    "kutipan": "This example describes the logic of a news search, as described below:",
+    "halaman": 4,
+    "bagian": "5. Examples"
+   }
+  ],
+  "catatan": "Tidak ada dataset; objek yang dipakai hanya contoh ilustrasi."
+ },
+ {
+  "aspek": "Validation",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Hanya contoh ilustrasi pemodelan; tidak ada prosedur pengujian atau evaluasi."
+ },
+ {
+  "aspek": "Main finding",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada hasil analisis atau pengujian yang dilaporkan; klaim manfaat dicatat pada Main conclusion."
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "Combining the advantages of the MVP design mode and MDA, the PIM modeling granularity and the reusability of the software model are improved, and the problem of low efficiency and high overhead of traditional user interface development is solved.",
+  "bukti": [
+   {
+    "kutipan": "Combining the advantages of both MVP design mode and MDA, the PIM modeling granularity and the reusability of the software model are improved, and the problem of low efficiency and high overhead of traditional user interface development is solved.",
+    "halaman": 5,
+    "bagian": "6. Conclusion"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Design the model transformation rules from MVP PIM to the specific implementation platform and the final generation of the code.",
+  "bukti": [
+   {
+    "kutipan": "The next step is to design the model transformation rules from MVP PIM to the specific implementation platform and the final generation of the code.",
+    "halaman": 5,
+    "bagian": "6. Conclusion"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Limitation",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Penulis tidak menyatakan keterbatasan."
+ }
+]

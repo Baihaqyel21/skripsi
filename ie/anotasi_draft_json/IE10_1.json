@@ -1,0 +1,361 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "Reliable respiration monitoring is critical to detection of conditions such as respiratory depression and airway obstruction in post-surgical patients, obstructive sleep apnea, and sudden infant death syndrome (SIDS); the paper explores the ability to detect and monitor breathing using the changes in received signal strength (RSS) measured on many links in a deployed wireless network.",
+  "bukti": [
+   {
+    "kutipan": "In this paper, we explore the ability to detect and monitor breathing using the changes in received signal strength (RSS) measured on many links in a deployed wireless network.",
+    "halaman": 1,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "Reliable respiration monitoring is critical to detection of these conditions",
+    "halaman": 1,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "post-surgical patients can die from respiratory depression and airway obstruction",
+    "halaman": 1,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "Breathing monitoring also has application in diagnosis and treatment for obstructive sleep apnea",
+    "halaman": 1,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "Finally, breathing monitoring may have application in detecting sudden infant death syndrome (SIDS)",
+    "halaman": 1,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To show experimentally that standard wireless networks which measure received signal strength (RSS) can be used to reliably detect human breathing and estimate the breathing rate (\"BreathTaking\").",
+  "bukti": [
+   {
+    "kutipan": "This paper shows experimentally that standard wireless networks which measure received signal strength (RSS) can be used to reliably detect human breathing and estimate the breathing rate, an application we call \"BreathTaking\".",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "tersedia",
+  "informasi": "1) What is the benefit of using data from multiple links simultaneously, as opposed to from one link? 2) How accurately can breathing rate be estimated? 3) How long of a measurement duration is required? 4) What is the effect of the directionality of the antennas? 5) How many devices are required for accurate monitoring? 6) Is there information in the phase of the breathing signal?",
+  "bukti": [
+   {
+    "kutipan": "What is the benefit of using data from multiple links simultaneously, as opposed to from one link?",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "How accurately can breathing rate be estimated?",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "How long of a measurement duration is required?",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "What is the effect of the directionality of the antennas?",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "How many devices are required for accurate monitoring?",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "Is there information in the phase of the breathing signal?",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": "Penulis menyebutnya 'key questions' yang dijawab secara kuantitatif."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "Methods to accurately estimate the breathing rate and reliably detect breathing of a person by considering the RSS measurements on many links simultaneously; extensive experimental evaluation of BreathTaking in an indoor setting; quantitative answers to key questions on the capability to use RSS measurements from static wireless networks to monitor breathing.",
+  "bukti": [
+   {
+    "kutipan": "First, we develop methods to accurately estimate the breathing rate and reliably detect breathing of a person in the deployment area of a wireless network by considering the RSS measurements on many links simultaneously.",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "Second, we perform extensive experimental evaluation of BreathTaking in an indoor setting.",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "Finally, we quantitatively address the following key questions that relate to the capability to use RSS measurements from static wireless networks to monitor breathing for the above-described applications:",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "The capnometer uses an infrared absorption gas analyzer to measure the carbon dioxide concentration in exhaled air, measured using tubes in the nostrils (e.g., nasal cannula) or a face mask or tracheal tube; methods using electrodes placed on the body measure the change in inductance or impedance caused by inhalation and exhalation; patients are monitored by a pulse oximeter, which measures oxygen saturation in blood; microwave Doppler radar systems and ultra-wideband (UWB) radar have been proposed.",
+  "bukti": [
+   {
+    "kutipan": "The capnometer uses an infrared absorption gas analyzer to measure the carbon dioxide concentration in exhaled air (end-tidal C02).",
+    "halaman": 9,
+    "bagian": "5 Related Work"
+   },
+   {
+    "kutipan": "The exhaled air is measured using tubes in the nostrils (e.g., nasal cannula), or from tubes connected to a face mask or tracheal tube, which are connected to the capnometer.",
+    "halaman": 9,
+    "bagian": "5 Related Work"
+   },
+   {
+    "kutipan": "These methods measure, using electrodes placed on the body, the change in inductance or impedance caused by inhalation and exhalation.",
+    "halaman": 9,
+    "bagian": "5 Related Work"
+   },
+   {
+    "kutipan": "Microwave Doppler radar systems have been proposed for breathing rate estimation [15] [16]. Ultra-wideband (UWB) radar has also been proposed for unobtrusive monitoring of patient's vital signs",
+    "halaman": 9,
+    "bagian": "5 Related Work"
+   },
+   {
+    "kutipan": "Instead, patients are monitored by a pulse oximeter, which measures oxygen saturation in blood.",
+    "halaman": 9,
+    "bagian": "5 Related Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "The mask or nasal cannula may be uncomfortable and limit the patient's movement; the pulse oximeter will detect desaturation only minutes after breathing ceases; radar devices are significantly higher in cost than off-the-shelf wireless devices.",
+  "bukti": [
+   {
+    "kutipan": "Generally, the mask or nasal cannula may be uncomfortable and limit the patient's movement.",
+    "halaman": 9,
+    "bagian": "5 Related Work"
+   },
+   {
+    "kutipan": "however, the pulse oximeter will detect this desaturation only minutes after breathing ceases",
+    "halaman": 9,
+    "bagian": "5 Related Work"
+   },
+   {
+    "kutipan": "In comparison, our proposed system uses off-the-shelf wireless devices which are significantly lower in cost than radar devices.",
+    "halaman": 9,
+    "bagian": "5 Related Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "The breathing signal is approximated to be sinusoidal and the maximum likelihood estimation (MLE) is used to estimate the breathing rate; the noise on each link is assumed i.i.d. zero-mean Gaussian; a 7th order Chebychev high-pass filter is used; the experiments are designed to test BreathTaking in a medical environment to monitor the breathing of a sleeping patient.",
+  "bukti": [
+   {
+    "kutipan": "We approximate the breathing signal to be sinusoidal and use the maximum likelihood estimation (MLE) to estimate the breathing rate.",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "We assume that the noise on link l is i.i.d. zero-mean Gaussian.",
+    "halaman": 2,
+    "bagian": "2.2 Signal Model"
+   },
+   {
+    "kutipan": "In all results in this paper, we use a 7th order Chebychev high-pass filter with maximum passband ripple of 0.1 dB and passband frequency fmin = 0.167 Hz.",
+    "halaman": 3,
+    "bagian": "2.4 DC Removal Filtering"
+   },
+   {
+    "kutipan": "Our experiments are designed to test BreathTaking for use in a medical environment to monitor the breathing of a sleeping patient.",
+    "halaman": 4,
+    "bagian": "3 Experiments"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "A network of twenty MEMSIC TelosB wireless sensors operating the IEEE 802.15.4 protocol on channel 26 (center frequency of 2480 MHz), deployed in a clinical room in the University of Utah School of Medicine; each link has its RSS measured at a sampling rate of 4.16 Hz; the person is also connected to an end-tidal CO2 monitor.",
+  "bukti": [
+   {
+    "kutipan": "We use a network of twenty MEMSIC TelosB wireless sensors operating the IEEE 802.15.4 protocol on channel 26 (a center frequency of 2480 MHz).",
+    "halaman": 4,
+    "bagian": "3.1 Network"
+   },
+   {
+    "kutipan": "We deploy the network in a clinical room in the University of Utah School of Medicine.",
+    "halaman": 4,
+    "bagian": "3.2 Environment and Setup"
+   },
+   {
+    "kutipan": "The person is also connected to a end-tidal CO2 monitor",
+    "halaman": 5,
+    "bagian": "3.3 Breathing Rate"
+   },
+   {
+    "kutipan": "Thus each link has its RSS measured at a sampling rate of 4.16 Hz.",
+    "halaman": 4,
+    "bagian": "3.1 Network"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "The performance of each detector via the probability of false alarm and the probability of missed detection; the performance of breathing rate estimation via the RMSE; in each experiment the person listens to a metronome set to a desired breathing rate and breathes at the same rate; for each subset size, 100 trials are run and the results averaged.",
+  "bukti": [
+   {
+    "kutipan": "We study the experimental performance of each detector via the probability of false alarm, PF A, and the probability of missed detection, PM.",
+    "halaman": 4,
+    "bagian": "2.7 Performance Analysis"
+   },
+   {
+    "kutipan": "We study the performance of breathing rate estimation via the RMSE of",
+    "halaman": 4,
+    "bagian": "2.7 Performance Analysis"
+   },
+   {
+    "kutipan": "In each experiment, the person listens to a metronome set to a desired breathing rate, and ensures that they breath at the same rate as the metronome.",
+    "halaman": 5,
+    "bagian": "3.3 Breathing Rate"
+   },
+   {
+    "kutipan": "For each subset size, we run 100 trials and average the results.",
+    "halaman": 8,
+    "bagian": "4.8 Fewer Sensors"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "With zero false alarms, breathing would be detected only on 0.7% of links; breathing rate can be estimated within 0.1 to 0.4 bpm error using 30 seconds of measurements; breathing detection reliably distinguishes between breathing and its absence using 15 seconds of RSS data (patch antenna experiments) and 30 seconds of data (dipole antenna experiments), without false alarm or missed detection; with thirteen sensors, the percentage of invalid estimates is 1.3% and the RMSE of valid estimates is below 0.3 bpm; high amplitude links have unusually low average RSS; the estimated phases of links affected by breathing have a bimodal distribution with the two modes separated by 180 degrees.",
+  "bukti": [
+   {
+    "kutipan": "If we set a threshold γlink = 0.72 in (8) so that we have zero false alarms, we would detect breathing only on 0.7% of links.",
+    "halaman": 5,
+    "bagian": "4.1 Single Link Breathing Monitoring"
+   },
+   {
+    "kutipan": "We find breathing rate can be estimated within 0.1 to 0.4 bpm error using 30 seconds of measurements.",
+    "halaman": 9,
+    "bagian": "6 Conclusions"
+   },
+   {
+    "kutipan": "Breathing detection is demonstrated to reliably distinguish between the breathing and its absence using 15 seconds of RSS data (in patch antenna experiments) and using 30 seconds of data (in dipole antenna experiments), without false alarm or missed detection.",
+    "halaman": 10,
+    "bagian": "6 Conclusions"
+   },
+   {
+    "kutipan": "When the number of sensors is increased to thirteen, the percentage of invalid estimates is 1.3%, and the RMSE of valid estimates is below 0.3 bpm",
+    "halaman": 8,
+    "bagian": "4.8 Fewer Sensors"
+   },
+   {
+    "kutipan": "Interestingly, the estimated phases of links which are affected by breathing distribution have a bimodal distribution with the two modes separated by 180 degrees.",
+    "halaman": 10,
+    "bagian": "6 Conclusions"
+   },
+   {
+    "kutipan": "We find that high amplitude links have unusually low average RSS.",
+    "halaman": 6,
+    "bagian": "4.3 BreathTaking Amplitude Estimation"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "Although an individual link cannot reliably detect breathing, the collective spectral content of a network of devices reliably indicates the presence and rate of breathing; links affected by breathing are the ones which receive low average RSS; antenna directionality is useful to increase robustness to external motion.",
+  "bukti": [
+   {
+    "kutipan": "We show that although an individual link cannot reliably detect breathing, the collective spectral content of a network of devices reliably indicates the presence and rate of breathing.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "affected by breathing are the ones which receive low average RSS",
+    "halaman": 10,
+    "bagian": "6 Conclusions"
+   },
+   {
+    "kutipan": "Antenna directionality is useful to increase robustness to external motion.",
+    "halaman": 10,
+    "bagian": "6 Conclusions"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Extensive evaluation on many people and in many settings for medical purposes; transceivers with other physical layer protocols and center frequencies; use with other sensors and sources of context information; changing the center frequency on links, or measuring wideband frequency response, to adaptively use data from links' frequency nulls.",
+  "bukti": [
+   {
+    "kutipan": "If BreathTaking is to be used for medical purposes, extensive evaluation on many people, and in many settings, must be performed.",
+    "halaman": 10,
+    "bagian": "6 Conclusions"
+   },
+   {
+    "kutipan": "the system may benefit from transceivers with other physical layer protocols and center frequencies. Finally, this sensor may be only one sensor used in a monitoring system, and its use with other sensors and sources of context information should be explored.",
+    "halaman": 10,
+    "bagian": "6 Conclusions"
+   },
+   {
+    "kutipan": "Future work may explore changing the center frequency on links, or measuring wideband frequency response, with the goal of adaptively using data from links' frequency nulls.",
+    "halaman": 6,
+    "bagian": "4.3 BreathTaking Amplitude Estimation"
+   },
+   {
+    "kutipan": "Such methods must be explored in future work.",
+    "halaman": 9,
+    "bagian": "4.9 Phase Estimation"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "BreathTaking does not provide a direct measure of breathing; other objects with cyclic motion with periodicity in this range might cause the same type of observation in the network RSS data; the work explored RSS-based breathing monitoring using 2.4 GHz 802.15.4 radios.",
+  "bukti": [
+   {
+    "kutipan": "Our BreathTaking does not provide a direct measure of breathing.",
+    "halaman": 1,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "Few other objects have cyclic motion with periodicity in this range, but if there were such an object in the deployment region, it might cause the same type of observation in the network RSS data.",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "In addition, this work explored RSS-based breathing monitoring using 2.4 GHz 802.15.4 radios",
+    "halaman": 10,
+    "bagian": "6 Conclusions"
+   }
+  ],
+  "catatan": ""
+ }
+]

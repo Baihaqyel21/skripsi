@@ -1,0 +1,254 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "Collaborative engineering requires that developers be able to copy the graph, make independent changes, compare them, detect conflicts, and merge non-conflicting graphs; worldwide, loosely-coupled development teams require the support of large-scale networks of users, possibly disconnected, in a decentralised fashion.",
+  "bukti": [
+   {
+    "kutipan": "Collaborative engineering requires that developers be able to copy the graph, make independent changes, compare them, detect conflicts, and merge non-conflicting graphs.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Worldwide, loosely-coupled development teams require the support of large-scale networks of users, possibly disconnected, in a decentralised fashion.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": "Keterbatasan repositori terpusat (\"current centralised and disjoint repositories ...\") dicatat pada Research gap."
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To present C-Praxis, a collaborative modeling framework that supports editing of models within a multi-project and a multi-developer context, as an efficient, reliable, flexible support tool for MDE projects.",
+  "bukti": [
+   {
+    "kutipan": "We argue that an efficient, reliable, flexible support tool is required for MDE projects, where developers collaboratively modify models throughout the entire development life cycles of different projects.",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "We present C-Praxis, a collaborative modeling framework that supports editing of models within a multi-project and a multi-developer context.",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pertanyaan penelitian eksplisit."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "A novel approach and tool, C-Praxis, for collaborative software engineering and development, based upon Telex, a middleware layer designed for collaborative application software, with an implementation using a JGraphX based graph editor and an implementation integrated into the Eclispe EMF environment.",
+  "bukti": [
+   {
+    "kutipan": "We propose a novel approach and tool for collaborative software engineering and development.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "C-Praxis is based upon Telex [1], a middleware layer designed for collaborative application software.",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "We have produced an implementation using a JGraphX 1 based graph editor, as well as an implementation that is integrated into the Eclispe EMF 2 environment.",
+    "halaman": 5,
+    "bagian": "5.1 Implementation"
+   }
+  ],
+  "catatan": "Ejaan 'Eclispe' sesuai teks asli."
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "The Last-Writer-Wins (LWW) algorithm: each update is timestamped and, when two updates are in conflict, the one with the highest timestamp is retained and the other one discarded; D-Praxis uses a last-writer-wins conflict resolution strategy based on a Lamport Clock; CVS is a centralised approach to collaboration in which a central server stores and synchronises relevant data.",
+  "bukti": [
+   {
+    "kutipan": "Another simple but inadequate approach is the Last-Writer-Wins (LWW) algorithm [6]. Here, each update is timestamped; when two updates are in conflict, the one with the highest timestamp (assumed to be newer) is retained, and the other one is discarded.",
+    "halaman": 2,
+    "bagian": "2. Challenges of Collaborative Model Editing"
+   },
+   {
+    "kutipan": "D-Praxis uses a last-writer-wins conflict resolution strategy based on a Lamport Clock [7].",
+    "halaman": 6,
+    "bagian": "6. Related Work"
+   },
+   {
+    "kutipan": "CVS [2, 4, 8] is a centralised approach to collaboration in which a central server stores and synchronises relevant data.",
+    "halaman": 6,
+    "bagian": "6. Related Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "The current centralised and disjoint repositories do not provide any global consistency guarantees, and a case involving an element referenced from another repository is not supported, which results in an inconsistent model; in LWW the choice is arbitrary and the set of updates retained is not necessarily consistent; C-Praxis was created to improve D-Praxis by adding disconnected operation and a sound distribution model; data is not associated to semantic information, so merging conflicting modifications requires careful handling by the end user.",
+  "bukti": [
+   {
+    "kutipan": "In this context, the current centralised and disjoint repositories constitute a severe limitation, as they do not provide any global consistency guarantees.",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "referenced from another repository; this case is not currently supported, which results in an inconsistent model.",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "First, in LWW, the choice is arbitrary.",
+    "halaman": 2,
+    "bagian": "2. Challenges of Collaborative Model Editing"
+   },
+   {
+    "kutipan": "The second major drawback of LWW is that the set of updates retained is not necessarily consistent.",
+    "halaman": 2,
+    "bagian": "2. Challenges of Collaborative Model Editing"
+   },
+   {
+    "kutipan": "Indeed C-Praxis is a project created out of the desire to improve D-Praxis by adding disconnected operation and by using a sound distribution model.",
+    "halaman": 6,
+    "bagian": "6. Related Work"
+   },
+   {
+    "kutipan": "Data is not associated to semantic information so merging conflicting modifications on data requires careful handling by the end user and can often be complicated.",
+    "halaman": 6,
+    "bagian": "6. Related Work"
+   }
+  ],
+  "catatan": "Kalimat \"Data is not associated to semantic information ...\" merujuk pada CVS (kalimat sebelumnya, hlm 6)."
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "A prototype designed as an application layer above Telex that is generic because it is editor independent, with a set of meta-model independent invariants.",
+  "bukti": [
+   {
+    "kutipan": "Our prototype was designed as an application layer above Telex that is generic because it is editor independent.",
+    "halaman": 5,
+    "bagian": "5.1 Implementation"
+   },
+   {
+    "kutipan": "The following set of meta-model independent invariants have been identified.",
+    "halaman": 3,
+    "bagian": "3.3 Definition of Application Invariants"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "No dataset; the scenario is based on the example presented in Section 3.1, in which the sequence of operations required to create the fruit UML class diagram is given.",
+  "bukti": [
+   {
+    "kutipan": "This scenario is based on the example presented in Section 3.1, in which the sequence of operations required to create the fruit UML class diagram is given.",
+    "halaman": 5,
+    "bagian": "5.2 Validation"
+   }
+  ],
+  "catatan": "Objek hanya skenario contoh, bukan dataset."
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "A scenario that showcases the advantages of a more flexible system of consensus and conflict resolution: two developers, Lucy and James; while James is disconnected, Lucy performs operations which add properties to the Apple class; when James reconnects to the network, the software attempts to merge both replicas into a consistent state, and the developer is given the option of considering alternative schedules, including those that include James' delete operation and ignore Lucy's modifications.",
+  "bukti": [
+   {
+    "kutipan": "In order to validate our approach, we present a scenario that showcases the advantages obtained thanks to a more flexible system of consensus and conflict resolution.",
+    "halaman": 5,
+    "bagian": "5.2 Validation"
+   },
+   {
+    "kutipan": "Consider two developers, Lucy and James.",
+    "halaman": 5,
+    "bagian": "5.2 Validation"
+   },
+   {
+    "kutipan": "While James is disconnected, Lucy performs the following operations which add properties to the Apple class",
+    "halaman": 5,
+    "bagian": "5.2 Validation"
+   },
+   {
+    "kutipan": "When James finally reconnects to the network, the software attempts to merge both replicas into a consistent state.",
+    "halaman": 6,
+    "bagian": "5.2 Validation"
+   },
+   {
+    "kutipan": "However, the developer is given the option of considering alternative schedules, including those that include James’ delete operation and ignore Lucy’s modifications.",
+    "halaman": 6,
+    "bagian": "5.2 Validation"
+   }
+  ],
+  "catatan": "Validasi berupa skenario ilustratif, tanpa pengukuran kuantitatif."
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "Several edition conflicts are detected: each modification operation on the Apple class performed by Lucy is in conflict with the deletion of the Apple class performed by James; the default result is that Lucy's modifications are taken into account while James' delete is ignored, but the developer is given the option of considering alternative schedules.",
+  "bukti": [
+   {
+    "kutipan": "Several edition conflicts are detected; indeed, as seen in Section 4.2.1 each modification operation on the Apple class performed by Lucy is in conflict with the deletion of the Apple class performed by James.",
+    "halaman": 6,
+    "bagian": "5.2 Validation"
+   },
+   {
+    "kutipan": "Hence, the default result will be that Lucy's modifications are taken into account, while James' delete is ignored. However, the developer is given the option of considering alternative schedules",
+    "halaman": 6,
+    "bagian": "5.2 Validation"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "C-Praxis allows asynchronous changes to be made on models while guaranteeing that a consensus is reached between replicas in the long run; flexibility in model inconsistency management is a key feature, offering developers the advantage of choosing from a selection of valid model states before committing one.",
+  "bukti": [
+   {
+    "kutipan": "C-Praxis is a collaborative modeling framework that allows asynchronous changes to be made on models while guaranteeing that a consensus is reached between replicas in the long run.",
+    "halaman": 6,
+    "bagian": "7. Conclusion"
+   },
+   {
+    "kutipan": "Flexibility in model inconsistency management is a key feature provided by C-Praxis; it offers developers the advantage of choosing from a selection of valid model states before committing one.",
+    "halaman": 6,
+    "bagian": "7. Conclusion"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada saran penelitian lanjutan eksplisit."
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "The article focuses on full replication, as partial replication is not functional at time of writing; D-Praxis supports partial replication of model data, which was not achieved with C-Praxis due to the design and immaturity of Telex.",
+  "bukti": [
+   {
+    "kutipan": "however, this article focuses on full replication, as partial replication is not functional at time of writing.",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "D-Praxis supports partial replication of model data, which was not achieved with C-Praxis due to the design and immaturity of Telex.",
+    "halaman": 6,
+    "bagian": "6. Related Work"
+   }
+  ],
+  "catatan": ""
+ }
+]

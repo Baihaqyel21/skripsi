@@ -1,0 +1,228 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "The development and further validation of industrial control systems (ICS) is a complicated and time and resource-consuming process; a digital twin built on a top of pure digital technology often does not fit well to the expectations; the estimation of performance and timing characteristics is challenging without using the components of the actual system.",
+  "bukti": [
+   {
+    "kutipan": "The development and further validation of industrial control systems (ICS) for big enterprises, in general, is a complicated and time and resource-consuming process.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "In practice, the following problem often occurs: a digital twin built on a top of pure digital technology does not fit well to the expectations due to incomplete formal description of the CPS or bad compromise between discrete nature of the computer model and continuous time in actual system",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "but the other crucial part of the assessment of any object is the estimation of its performance and timing characteristics. We found the problem challenging without using the components of the actual system.",
+    "halaman": 2,
+    "bagian": "2. Digital Twin as Cyber Physical System"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To discuss how the digital twin of a cyber-physical industrial system can be used to evaluate the time characteristics of the real ICS, and the questions and technical problems arising during the development and application of digital twin models.",
+  "bukti": [
+   {
+    "kutipan": "The article discusses how the digital twin of a cyber-physical industrial system can be used to evaluate the time characteristics of the real ICS system.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "In the paper, we will discuss several questions and technical problems arising during the development and application of the digital twin models.",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Penulis menyebut 'several questions' tetapi tidak merumuskan pertanyaan penelitian eksplisit."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "Some circumstances and guidelines to keep the balance between the analog and the digital parts of the twin; for the choice of the digital twin architecture and computational resources, the transmission delay time characteristic can be evaluated in the digital twin that runs the actual software components in the virtual environment.",
+  "bukti": [
+   {
+    "kutipan": "In the paper, we present some circumstances and guidelines to keep the balance between the analog and the digital parts of the twin.",
+    "halaman": 5,
+    "bagian": "4. Conclusions"
+   },
+   {
+    "kutipan": "In this work, we show that for the choice of the digital twin architecture and computational resources, the transmission delay time characteristic can be evaluated in the digital twin that runs the actual software components in the virtual environment.",
+    "halaman": 5,
+    "bagian": "4. Conclusions"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "The practical implementations of the digital twin models described in the literature are based on computer virtualization, including twins in the cloud environment; the calculation and assessment of timing characteristics are usually performed once at separate lifecycle stages: development, validation, modification.",
+  "bukti": [
+   {
+    "kutipan": "The practical implementations of the digital twin models described in the literature are based on computer virtualization, including twins in the cloud environment",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "The calculation and assessment of timing characteristics are usually performed once at separate lifecycle stages: development, validation, modification.",
+    "halaman": 3,
+    "bagian": "3. The Time Characteristic Assessment with Digital Twins"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "Pure digital models in many practical cases are not enough for precise evaluation of the real object characteristics and properties; a precise estimation of timing characteristics can be obtained only within a complete analog of the real system, and the presence of modeled or virtual components in the data processing chain leads to differences in the measured timing characteristics.",
+  "bukti": [
+   {
+    "kutipan": "The fact that pure digital models in many practical cases are not enough for precise evaluation of the real object characteristics and properties is well known",
+    "halaman": 2,
+    "bagian": "2. Digital Twin as Cyber Physical System"
+   },
+   {
+    "kutipan": "we can obtain a precise estimation of timing characteristics only within a complete analog of the real system, even using a digital twin. The presence of modeled or virtual components in the data processing chain leads to differences in the measured timing characteristics.",
+    "halaman": 3,
+    "bagian": "3. The Time Characteristic Assessment with Digital Twins"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "The ICS is considered a \"grey box\" model where input and output flows can be measured; the Network Calculus technique is used to put the bounds on the problem, representing the digital twin of the system as a sequential diagram.",
+  "bukti": [
+   {
+    "kutipan": "The ICS is considered a \"grey box\" model where we can measure input and output flows and make some assumptions about the system data processing algorithms.",
+    "halaman": 2,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "We use the Network Calculus technique to put the bounds on that problem.",
+    "halaman": 4,
+    "bagian": "3. The Time Characteristic Assessment with Digital Twins"
+   },
+   {
+    "kutipan": "In the frame of the Network Calculus, we represented the digital twin of the system from Fig. 4 as a sequential diagram shown in Fig 5.",
+    "halaman": 4,
+    "bagian": "3. The Time Characteristic Assessment with Digital Twins"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "The cumulative input network flow during the playback of the same video from YouTube on a real computer under the Ubuntu Linux operation system and on a virtual machine with Ubuntu Linux running under VirtualBox hypervisor on a real computer with MS Windows 10.",
+  "bukti": [
+   {
+    "kutipan": "shows the cumulative input network flow during the playback of the same video from YouTube (youtube.com) with the same parameters of the player.",
+    "halaman": 3,
+    "bagian": "3. The Time Characteristic Assessment with Digital Twins"
+   },
+   {
+    "kutipan": "The real computer worked under the Ubuntu Linux operation system; the virtual environment was a virtual machine with Ubuntu Linux running under VirtualBox hypervisor on a real computer with MS Windows 10.",
+    "halaman": 3,
+    "bagian": "3. The Time Characteristic Assessment with Digital Twins"
+   }
+  ],
+  "catatan": "Hanya data ilustrasi, bukan dataset evaluasi."
+ },
+ {
+  "aspek": "Validation",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada prosedur pengujian pendekatan; hanya penurunan analitis dan contoh ilustrasi aliran jaringan."
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "The cumulative flows measured on the input of the YouTube player differ; equations (11, 12) allow estimation of maximal time delay in the real system after the measurements in its digital twin, provided the parameters of service function, and for most practical cases the hypervisor service rate is significantly greater than the application software service rate; otherwise the measurements in the digital twin do not provide information about the maximal delay in the real digital system; the sequential model is sufficient for the timing parameters estimation and preliminary validation of the ICS for many use cases.",
+  "bukti": [
+   {
+    "kutipan": "However, the cumulative flows measured on the input of YouTube player differ.",
+    "halaman": 3,
+    "bagian": "3. The Time Characteristic Assessment with Digital Twins"
+   },
+   {
+    "kutipan": "The equations (11, 12) allow estimation of maximal time delay in the real system after the measurements in its digital twin, provided the parameters of service function",
+    "halaman": 5,
+    "bagian": "3. The Time Characteristic Assessment with Digital Twins"
+   },
+   {
+    "kutipan": "then the measurements in the digital twin do not provide information about the maximal delay in the real digital system.",
+    "halaman": 5,
+    "bagian": "3. The Time Characteristic Assessment with Digital Twins"
+   },
+   {
+    "kutipan": "our experience shows that the sequential model allowing analytical analysis of the results is sufficient for the timing parameters estimation and preliminary validation of the ICS for many use cases.",
+    "halaman": 5,
+    "bagian": "3. The Time Characteristic Assessment with Digital Twins"
+   },
+   {
+    "kutipan": "For most practical cases, the hypervisor service rate is significantly greater than the application software service rate",
+    "halaman": 5,
+    "bagian": "3. The Time Characteristic Assessment with Digital Twins"
+   }
+  ],
+  "catatan": "Rumus (11)-(13) ada di halaman 4-5 tetapi teks ekstraksinya rusak sehingga tidak dikutip."
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "For CPS, only digital twins that are built as CPS can be used for CPS simulation; this approach solves problems of an accurate performance validation of the actual system and verification of the components with incomplete mathematical description.",
+  "bukti": [
+   {
+    "kutipan": "In our opinion, for CPS, only digital twins that are built as CPS can be used for CPS simulation.",
+    "halaman": 5,
+    "bagian": "4. Conclusions"
+   },
+   {
+    "kutipan": "This approach solves problems of an accurate performance validation of the actual system and verification of the components with incomplete mathematical description.",
+    "halaman": 5,
+    "bagian": "4. Conclusions"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada saran penelitian lanjutan eksplisit; saran menanamkan modul diagnostik waktu (hal. 3) bersifat usulan praktik, perlu dicek penilai."
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "The general case solution is problematic and can have an acceptable solution under some circumstances; the work is restricted to the consideration of only industrial and control systems.",
+  "bukti": [
+   {
+    "kutipan": "The general case solution is problematic; however, the problem can have an acceptable solution under some",
+    "halaman": 3,
+    "bagian": "3. The Time Characteristic Assessment with Digital Twins"
+   },
+   {
+    "kutipan": "According to the paper's subject, we restrict ourselves by the consideration of only industrial and control systems.",
+    "halaman": 3,
+    "bagian": "3. The Time Characteristic Assessment with Digital Twins"
+   }
+  ],
+  "catatan": "Kata 'circumstances' adalah lanjutan kutipan pertama sesudah header halaman 3, sehingga kutipan dihentikan di 'under some'."
+ }
+]

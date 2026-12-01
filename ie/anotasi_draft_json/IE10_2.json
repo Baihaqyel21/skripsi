@@ -1,0 +1,259 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "Burst transient detection precedes RF fingerprint extraction and is generally the most critical step in the overall process; determining the minimum acceptable collected SNR that will provide consistent and accurate results is imperative.",
+  "bukti": [
+   {
+    "kutipan": "Burst transient detection precedes RF fingerprint extraction and is generally the most critical step in the overall process.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "This type of analysis is imperative for determining the minimum acceptable collected SNR that will provide consistent and accurate results.",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   }
+  ],
+  "catatan": "Kekurangan penelitian terdahulu (\"previous efforts lack ...\") dicatat pada Research gap."
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To address the extraction and exploitation of RF fingerprints to classify emissions and provide device-specific identification; the impact of transient detection error on signal classification performance is demonstrated using RF fingerprints and Multiple Discriminant Analysis (MDA) with Maximum Likelihood (ML) classification.",
+  "bukti": [
+   {
+    "kutipan": "This work addresses the extraction and exploitation of RF “fingerprints” to classify emissions and provide device-specific identification.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "The impact of transient detection error on signal classification performance is then demonstrated using RF fingerprints and Multiple Discriminant Analysis (MDA) with Maximum Likelihood (ML) classification.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": "Klaim \"This work provides a much needed sensitivity analysis\" dicatat pada Research contribution."
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pertanyaan penelitian eksplisit."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "A much needed sensitivity analysis of burst detection capability.",
+  "bukti": [
+   {
+    "kutipan": "This work provides a much needed sensitivity analysis of burst detection capability.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": "Tidak ada daftar kontribusi eksplisit; diambil dari klaim abstrak."
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "Research on detecting and/or mitigating spoofing within the Medium Access Control (MAC) layer; Received Signal Strength (RSS) for detecting and/or locating a spoofing node; transient detection using the fractal dimension measure followed by a Bayesian Step Change Detector; analysis of Bluetooth signals using Fractal-BSCD with instantaneous amplitude, showing some improvement over BSCD using a VT process with instantaneous phase.",
+  "bukti": [
+   {
+    "kutipan": "Considerable research has been conducted on detecting and/or mitigating spoofing within the Medium Access Control (MAC) layer of the Open Systems Interconnection (OSI) stack [1], [2].",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "some efforts have investigated Received Signal Strength (RSS) (a power-based metric) for detecting and/or locating a spoofing node",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "It has been demonstrated that transient detection can be accomplished using the fractal dimension measure followed by a Bayesian Step Change Detector",
+    "halaman": 1,
+    "bagian": "II.A Fractal-Bayesian Step Change Detector"
+   },
+   {
+    "kutipan": "The work in [6] analyzed Bluetooth signals using Fractal-BSCD with instantaneous amplitude and showed some improvement over BSCD using a VT process with instantaneous phase.",
+    "halaman": 2,
+    "bagian": "II.B Variance Trajectory (VT)"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "With the exception of more recent work, previous efforts lack a detailed sensitivity analysis of burst detection and fingerprint classification performance under varying channel noise conditions.",
+  "bukti": [
+   {
+    "kutipan": "With the exception of more recent work in [12] and [13], these previous efforts lack a detailed sensitivity analysis of burst detection and fingerprint classification performance under varying channel noise conditions.",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "Noise sensitivity analysis for transient detection performance conducted for three noise-signal conditions, using instantaneous amplitude responses with both Fractal-Bayesian Step Change Detection (Fractal-BSCD) and Variance Trajectory (VT) processes; the fingerprint includes variance, kurtosis and skewness statistics calculated over the preamble instantaneous amplitude, frequency and phase responses; a five-fold cross validation and Monte Carlo process, repeated in 3 dB steps for SNR ∈[−3, 30] dB.",
+  "bukti": [
+   {
+    "kutipan": "The analysis is conducted using instantaneous amplitude responses with both Fractal-Bayesian Step Change Detection (Fractal-BSCD) and Variance Trajectory (VT) processes.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "noise sensitivity analysis for transient detection performance is conducted for three noise-signal conditions",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "A five-fold cross validation and Monte Carlo process was used to ensure statistical significance.",
+    "halaman": 4,
+    "bagian": "IV. Results: Signal Classification Impact"
+   },
+   {
+    "kutipan": "This process is repeated in 3 dB steps for SNR ∈[−3, 30] dB.",
+    "halaman": 5,
+    "bagian": "IV. Results: Signal Classification Impact"
+   },
+   {
+    "kutipan": "includes variance, kurtosis and skewness statistics calculated over the preamble instantaneous amplitude, frequency and phase responses",
+    "halaman": 4,
+    "bagian": "IV. Results: Signal Classification Impact"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "Experimentally collected 802.11a OFDM signals: a total of 200 bursts collected from three different devices.",
+  "bukti": [
+   {
+    "kutipan": "The performance of each method is evaluated under varying SNR conditions using experimentally collected 802.11a OFDM signals.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "A total of 200 802.11a bursts were collected from three different devices and used to demonstrate the impact of transient estimation on MDA-ML classification performance.",
+    "halaman": 4,
+    "bagian": "IV. Results: Signal Classification Impact"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "The first 160 bursts from each device are used for MDA training and the remaining 40 bursts from each device as \"unknown\" input data; \"perfect\" results are obtained using a transient start location based on visual inspection of each collected burst.",
+  "bukti": [
+   {
+    "kutipan": "generate W per Section II.C using the first 160 bursts from each device for MDA training",
+    "halaman": 4,
+    "bagian": "IV. Results: Signal Classification Impact"
+   },
+   {
+    "kutipan": "use remaining 40 bursts from each device as \"unknown\" input data",
+    "halaman": 4,
+    "bagian": "IV. Results: Signal Classification Impact"
+   },
+   {
+    "kutipan": "In this case, \"perfect\" results are obtained using a transient start location based on visual inspection of each collected burst.",
+    "halaman": 5,
+    "bagian": "IV. Results: Signal Classification Impact"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "At higher SNRs the two methods perform similarly, with primary differences beginning at SNR ≈9 dB; at lower SNRs the VT method degrades and produces missed detections, while the Fractal-BSCD response becomes multimodal and produces a significant number of detections in the noise-only portion of the signal; in the combined channel noise and burst-to-burst variability effect, the channel noise is dominant; the VT technique marginally outperforms Perfect estimation for SNR ∈[6, 12] dB and provides considerable performance improvement compared to the Fractal-BSCD technique at lower SNRs.",
+  "bukti": [
+   {
+    "kutipan": "At higher SNRs the two methods perform similarly as the noise power varies, with primary differences beginning at SNR ≈9 dB.",
+    "halaman": 3,
+    "bagian": "III. Results: Transient Detection"
+   },
+   {
+    "kutipan": "Differences arise at lower SNRs, with the VT method degrading as before and producing missed detections.",
+    "halaman": 3,
+    "bagian": "III. Results: Transient Detection"
+   },
+   {
+    "kutipan": "The Fractal-BSCD response degrades differently than before, becoming multimodal at lower SNRs and producing a significant number of detections in the noise-only portion of the signal.",
+    "halaman": 3,
+    "bagian": "III. Results: Transient Detection"
+   },
+   {
+    "kutipan": "In this combined channel noise and burst-to-burst variability effect, the channel noise is dominant.",
+    "halaman": 4,
+    "bagian": "III. Results: Transient Detection"
+   },
+   {
+    "kutipan": "The VT technique marginally outperforms Perfect estimation for SNR ∈[6, 12] dB but provides considerable performance improvement when compared to the Fractal-BSCD technique at lower SNRs.",
+    "halaman": 5,
+    "bagian": "IV. Results: Signal Classification Impact"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "The VT technique emerges as the better alternative for all SNRs considered and yields MDA-ML classification accuracy consistent with \"perfect\" transient estimation performance; the VT method is algorithmically less complex and requires orders-of-magnitude less computation time, making it a viable approach for automatic transient detection and classification applications.",
+  "bukti": [
+   {
+    "kutipan": "The VT technique emerges as the better alternative for all SNRs considered and yields MDA-ML classification accuracy that is consistent with \"perfect\" transient estimation performance.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "In addition, the VT method is algorithmically less complex and requires orders-of-magnitude less computation time, making it a viable approach for automatic transient detection and classification applications.",
+    "halaman": 5,
+    "bagian": "V. Conclusion"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada saran penelitian lanjutan eksplisit."
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "Optimization is not addressed: a simple sliding window average and thresholding technique is used to estimate the transient start; for the non-optimum method, the threshold criterion is not always satisfied and a default transient start value is assigned (a missed detection); the number of missed detections at lower SNRs can be reduced by changing the threshold, but this also reduces estimation accuracy and precision at higher SNRs.",
+  "bukti": [
+   {
+    "kutipan": "Given optimization is not addressed under this work, a simple sliding window average and thresholding technique is used to automatically estimate the transient start",
+    "halaman": 2,
+    "bagian": "II.B Variance Trajectory (VT)"
+   },
+   {
+    "kutipan": "For the non-optimum method implemented here, the threshold criterion is not always satisfied and a default transient start value is assigned – a missed detection.",
+    "halaman": 3,
+    "bagian": "III. Results: Transient Detection"
+   },
+   {
+    "kutipan": "The number of missed detections at lower SNRs can be reduced by changing the threshold.",
+    "halaman": 3,
+    "bagian": "III. Results: Transient Detection"
+   },
+   {
+    "kutipan": "However, this also reduces estimation accuracy and precision at higher SNRs.",
+    "halaman": 3,
+    "bagian": "III. Results: Transient Detection"
+   }
+  ],
+  "catatan": ""
+ }
+]

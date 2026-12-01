@@ -1,0 +1,264 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "There are lurking security problems related to the use of ML in such a critical setting, where an incorrect ML decision can lead to loss of precious lives; ML techniques have been found vulnerable to carefully crafted adversarial perturbations, and different physical world attacks have been successfully performed on the vision system of autonomous cars.",
+  "bukti": [
+   {
+    "kutipan": "However, there are lurking security problems related to the use of ML in such a critical setting where an incorrect ML decision may not only be a nuisance but can lead to loss of precious lives.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "techniques have been recently found vulnerable to carefully crafted adversarial perturbations [10] and different physical world attacks have been successfully performed on the vision system of autonomous cars",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To highlight security issues associated with the use of ML in CAVs, review the adversarial ML literature focusing on CAVs, and present a taxonomy of possible solutions and open research issues.",
+  "bukti": [
+   {
+    "kutipan": "In this paper, we aim to highlight various security issues associated with the use of ML and we present a review of adversarial ML literature mainly focusing on CAVs.",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "In addition, we also present a taxonomy of possible solutions to restrict adversarial ML attacks and open research issues on autonomous, connected vehicles, and ML.",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pertanyaan penelitian eksplisit."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "The ML pipeline of CAVs is formulated and various security challenges are described, specifically emphasizing the challenges posed by adversarial ML; a taxonomy of various threat models, highlighting the generalization of attack surfaces; a review of existing adversarial ML attacks with emphasis on their relevance for CAVs; a review and taxonomy of robust ML approaches; various open research problems that require further investigation.",
+  "bukti": [
+   {
+    "kutipan": "We formulate the ML pipeline of CAVs and describe in detail various security challenges that arise with the increasing adoption of ML techniques in CAVs, specifically emphasizing the challenges posed by adversarial ML;",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "We present a taxonomy of various threat models and highlight the generalization of attack surfaces for general ML, autonomous, and connected vehicle applications;",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "We review existing adversarial ML attacks with a special emphasis on their relevance for CAVs;",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "We review robust ML approaches and provide a taxonomy of these approaches with a special emphasis on their relevance for CAVs; and",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "Finally, we highlight various open research problems that require further investigation.",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "A pioneering work on adversarial ML by Dalvi et al. proposed a minimum distance evasion of the linear classifier, and Lowd et al. proposed an adversarial classifier reverse engineering technique; defenses against adversarial attacks have been divided into reactive and proactive categories, or into modifying data, adding auxiliary models and modifying models; testing criteria for verifying structural features of DNN using MC/DC coverage criteria (Sun et al.), multi-granularity testing criteria named DeepGauge, and DeepTest, a tool to perform testing of DNN empowered autonomous vehicles.",
+  "bukti": [
+   {
+    "kutipan": "A pioneering work on adversarial ML was performed by Dalvi et al. [125] in 2004 where they proposed a minimum distance evasion of the linear classifier",
+    "halaman": 15,
+    "bagian": "IV.C Review of Existing Adversarial ML Attacks"
+   },
+   {
+    "kutipan": "A similar contribution was made by Lowd et al. [126] in 2005 where they proposed adversarial classifier reverse engineering technique",
+    "halaman": 15,
+    "bagian": "IV.C Review of Existing Adversarial ML Attacks"
+   },
+   {
+    "kutipan": "In the literature, defenses against adversarial attacks have been divided into two broad categories: (1) reactive detect adversarial observations (input) after deep models are trained; and (2) proactive make the deep model robust against adversarial examples before the attack.",
+    "halaman": 17,
+    "bagian": "V. Towards Developing Adversarially Robust ML Solutions"
+   },
+   {
+    "kutipan": "Alternatively, these techniques can also be broadly divided into three categories: (1) modifying data;",
+    "halaman": 17,
+    "bagian": "V. Towards Developing Adversarially Robust ML Solutions"
+   },
+   {
+    "kutipan": "(2) adding auxiliary models; and (3) modifying models.",
+    "halaman": 17,
+    "bagian": "V. Towards Developing Adversarially Robust ML Solutions"
+   },
+   {
+    "kutipan": "Sun et al. proposed four novel testing criteria for verifying structural features of DNN using MC/DC7 coverage criteria [218].",
+    "halaman": 22,
+    "bagian": "V.E Testing of ML Models and Autonomous Vehicles"
+   },
+   {
+    "kutipan": "Similarly, a set of multi-granularity testing criteria named DeepGauge is presented in [219]",
+    "halaman": 22,
+    "bagian": "V.E Testing of ML Models and Autonomous Vehicles"
+   },
+   {
+    "kutipan": "Tian et al. [223] proposed and investigated a tool named DeepTest to perform testing of DNN empowered autonomous vehicles to automatically detect erroneous behaviors of the",
+    "halaman": 22,
+    "bagian": "V.E Testing of ML Models and Autonomous Vehicles"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "A comprehensive analysis of the challenges posed by adversarial ML attacks for CAVs, aggregating insights from both the ML and CAV literature, is presented for the first time, as shown by the comparison with existing survey and review papers on the security of machine learning (ML) and connected and autonomous vehicles (CAVs).",
+  "bukti": [
+   {
+    "kutipan": "Comparison of this paper with existing survey and review papers on the security of machine learning (ML) and connected and autonomous vehicles (CAVs).",
+    "halaman": 3,
+    "bagian": "Table I"
+   },
+   {
+    "kutipan": "In this work, we present for the first time a comprehensive analysis of the challenges posed by adversarial ML attacks for CAVs aggregating insights from both the ML and CAV literature.",
+    "halaman": 24,
+    "bagian": "VII. Conclusions"
+   }
+  ],
+  "catatan": "Kesenjangan tersirat dari Tabel I (cakupan survei lain), tidak dinyatakan sebagai kalimat kesenjangan eksplisit; perlu dicek penilai."
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "A comprehensive review building upon the existing literature available on CAVs, with an in-depth overview of the various challenges associated with the application of ML in vehicular networks.",
+  "bukti": [
+   {
+    "kutipan": "In this paper, we build upon the existing literature available on CAVs and present a comprehensive review of that literature.",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "In this paper, we present an in-depth overview of the various challenges associated with the application of ML in vehicular networks.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "The literature on the security of CAVs and ML (Table I: Our Paper, 2019, 239).",
+  "bukti": [
+   {
+    "kutipan": "2019 Our Paper 239 Security of CAVs and ML",
+    "halaman": 3,
+    "bagian": "Table I"
+   }
+  ],
+  "catatan": "Kutipan dari baris Tabel I; artikel ulasan tanpa dataset eksperimen."
+ },
+ {
+  "aspek": "Validation",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Artikel ulasan; tidak ada prosedur pengujian atas ulasan itu sendiri."
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "The autonomous vehicles developed so far are not robust to unintended adversarial conditions; almost every defense has been shown to be only effective for a specific attack type and fails for stronger or unseen attacks, and most defenses address adversarial attacks for computer vision tasks; ML/DL methods cannot be naively applied to vehicular networks.",
+  "bukti": [
+   {
+    "kutipan": "The autonomous vehicles developed so far are not robust to unintended adversarial conditions",
+    "halaman": 16,
+    "bagian": "IV.D Adversarial ML attacks on CAVs"
+   },
+   {
+    "kutipan": "Almost every defense has been shown to be only effective for a specific attack type and fails for stronger or unseen attacks. Moreover, most defenses address the problem of adversarial attacks for computer vision tasks",
+    "halaman": 23,
+    "bagian": "VI.C Defensive and Secure ML"
+   },
+   {
+    "kutipan": "However, ML/DL methods cannot be naively applied to vehicular networks that possess unique characteristics",
+    "halaman": 22,
+    "bagian": "VI. Open Research Issues"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "The safety-critical nature of CAVs demands that the technology it uses should be robust to all kinds of potential security threats, be they accidental, intentional, or adversarial.",
+  "bukti": [
+   {
+    "kutipan": "The safety-critical nature of CAVs clearly demands that the technology it uses should be robust to all kinds of potential security threats—be they accidental, intentional, or adversarial.",
+    "halaman": 24,
+    "bagian": "VII. Conclusions"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Open research issues: distributed learning methods for connected vehicles; development of secure, explainable, and interpretable ML techniques; efficient and effective novel defense strategies, particularly for safety-critical applications; security-centric proxy metrics to evaluate security threats; robustifying ML models against distribution drifts.",
+  "bukti": [
+   {
+    "kutipan": "there is a need to utilize distributed learning methods for connected vehicles so that data may be scalably acquired from multiple units in the ecosystem.",
+    "halaman": 23,
+    "bagian": "VI.A Efficient Distributed Data Storage"
+   },
+   {
+    "kutipan": "Development of secure, explainable, and interpretable ML techniques for security-critical applications of CAVs is another open research issue.",
+    "halaman": 23,
+    "bagian": "VI.B Interpretable ML"
+   },
+   {
+    "kutipan": "Therefore, development of efficient and effective novel defense strategies is essentially required, particularly, for safety-critical applications",
+    "halaman": 23,
+    "bagian": "VI.C Defensive and Secure ML"
+   },
+   {
+    "kutipan": "Development of security-centric proxy metrics to evaluate security threats against systems is fundamentally important.",
+    "halaman": 23,
+    "bagian": "VI.E Security Centric Proxy Metrics"
+   },
+   {
+    "kutipan": "Therefore, robustifying ML models against the aforementioned distribution drifts is very important.",
+    "halaman": 23,
+    "bagian": "VI.G Robustifying ML Models Against Distribution Drifts"
+   }
+  ],
+  "catatan": "Subbagian Privacy Preserving ML dan Fair and Accountable ML (hal. 23) juga termasuk isu terbuka."
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "The scope of the study is restricted to the adversarial ML threat in CAVs.",
+  "bukti": [
+   {
+    "kutipan": "As the focus of this paper is on highlighting the potential vulnerabilities of using ML techniques in CAVs, the scope of our study is restricted to the adversarial ML threat in CAVs.",
+    "halaman": 13,
+    "bagian": "IV.B Threat Models for Adversarial ML Attacks on CAVs"
+   }
+  ],
+  "catatan": "Pernyataan ruang lingkup; tidak ada bagian keterbatasan eksplisit; perlu dicek penilai (diperlakukan sama seperti IE06_1 dan IE13_2)."
+ }
+]

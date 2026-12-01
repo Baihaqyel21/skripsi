@@ -1,0 +1,279 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "Present-day MDE tools offer limited support for the version control of models; traditional version control systems (VCS) are based on the copy-modify-merge approach, which is not fully exploited in MDE since current implementations lack model-orientation; since the structure of models is graph-based rather than text- or tree-based, the existing techniques are not suitable for MDE.",
+  "bukti": [
+   {
+    "kutipan": "Present-day MDE tools offer limited support for the version control of models.",
+    "halaman": 1,
+    "bagian": "1. Introduction and motivation"
+   },
+   {
+    "kutipan": "Traditional version control systems (VCS) are based on the copy-modify-merge approach which is not fully exploited in MDE since current implementations lack model-orientation.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Since the structure of models is graph-based rather than text- or tree-based, the existing techniques are not suitable for MDE.",
+    "halaman": 2,
+    "bagian": "1. Introduction and motivation"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "The formalisation of the copy-modify-merge approach in MDE, analysing how the identification of commonalities and the calculation of differences can be defined by means of category-theoretical constructions.",
+  "bukti": [
+   {
+    "kutipan": "The goal of this paper is the formalisation of the copy-modify-merge approach in MDE.",
+    "halaman": 2,
+    "bagian": "1. Introduction and motivation"
+   },
+   {
+    "kutipan": "In particular, we analyse how the identification of commonalities and the calculation of differences can be defined by means of category-theoretical constructions.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pertanyaan penelitian eksplisit."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "A formalisation of the copy-modify-merge approach in the context of MDE, in which the identification of commonalities and the calculation of differences are defined as pullback and pushout constructions; a synchronisation procedure based on this identification of commonalities and calculation of differences, described in more detail with enriched terminology; formalised rules used for conflict detection.",
+  "bukti": [
+   {
+    "kutipan": "In this paper we provide a formalisation of the copy-modify-merge approach in the context of MDE.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "In particular, we demonstrate that the identification of commonalities and the calculation of differences can be defined as pullback and pushout constructions, respectively.",
+    "halaman": 2,
+    "bagian": "1. Introduction and motivation"
+   },
+   {
+    "kutipan": "Finally, we have presented a synchronisation procedure which is based on our approach to identification of commonalities and calculation of differences.",
+    "halaman": 22,
+    "bagian": "5. Conclusion and future work"
+   },
+   {
+    "kutipan": "Thirdly, we have described the synchronisation procedure in more detail and enriched the terminology related to these details. Finally, we have formalised the rules used for conflict detection.",
+    "halaman": 2,
+    "bagian": "1. Introduction and motivation"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "Typically, the problem is addressed using a lock-modify-unlock approach; a rudimentary technique is based on persistent identifiers, such as Universally Unique Identifiers (UUID) (hard-linking), and a more recent technique for the identification of commonalities is based on metrics such as structural similarity (soft-linking); DSMDiff and EMF Compare are two model differencing tools in which the elements of the two input models are compared using measures like signature matching and structural similarity; typical approaches represent model differences as models which conform to a difference metamodel.",
+  "bukti": [
+   {
+    "kutipan": "Typically, this problem is addressed using a lock-modify-unlock approach [7], where a repository allows only one developer to work on a particular artefact at a time.",
+    "halaman": 1,
+    "bagian": "1. Introduction and motivation"
+   },
+   {
+    "kutipan": "A rudimentary technique is based on persistent identifiers, such as Universally Unique Identifiers (UUID) [18]; in this approach model elements with equal identifiers are seen as equal elements (hard-linking) [25].",
+    "halaman": 9,
+    "bagian": "3.1. Identification of commonalities"
+   },
+   {
+    "kutipan": "A more recent technique for the identification of commonalities is based on metrics such as structural similarity; in this approach, model elements that have the same features are seen as equal elements (soft-linking) [20].",
+    "halaman": 9,
+    "bagian": "3.1. Identification of commonalities"
+   },
+   {
+    "kutipan": "DSMDiff [20] and EMF Compare [15] are two model differencing tools which are based on a similar technique.",
+    "halaman": 21,
+    "bagian": "4. Related work"
+   },
+   {
+    "kutipan": "The first focuses on model mappings, where all the elements of the two input models are compared using measures like signature matching and structural similarity.",
+    "halaman": 21,
+    "bagian": "4. Related work"
+   },
+   {
+    "kutipan": "Typical approaches represent model differences as follows: – As models which conform to a difference metamodel.",
+    "halaman": 21,
+    "bagian": "4. Related work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "The proposed solutions are not formalised enough to enable automatic reasoning about model evolution; the approach to version control is not explicitly stated and concepts such as synchronisation and commit are only defined semi-formally; if the development group becomes too large or spread, dealing with locking issues may become problematic; the similarity-based approach is general, but its current implementations are too resource greedy to be used in production environments.",
+  "bukti": [
+   {
+    "kutipan": "However, the proposed solutions are not formalised enough to enable automatic reasoning about model evolution.",
+    "halaman": 2,
+    "bagian": "1. Introduction and motivation"
+   },
+   {
+    "kutipan": "Furthermore, the approach to version control (e.g. copy-modify-merge) is not explicitly stated and concepts such as synchronisation and commit are only defined semi-formally.",
+    "halaman": 2,
+    "bagian": "1. Introduction and motivation"
+   },
+   {
+    "kutipan": "However, if the development group becomes too large or spread, dealing with locking issues may become problematic.",
+    "halaman": 1,
+    "bagian": "1. Introduction and motivation"
+   },
+   {
+    "kutipan": "This approach has the benefit of being general, but its current implementations are too resource greedy to be used in production environments.",
+    "halaman": 9,
+    "bagian": "3.1. Identification of commonalities"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "A formal approach to version control, motivated and illustrated by practical examples, using the Diagram Predicate Framework (DPF), a formal diagrammatic approach to modelling based on category theory; example: two software developers, Alice and Bob, working on an information system for universities using a copy-modify-merge VCS.",
+  "bukti": [
+   {
+    "kutipan": "For our analysis we use the Diagram Predicate Framework (DPF) [30] which provides a formal diagrammatic approach to modelling based on category theory [16].",
+    "halaman": 2,
+    "bagian": "1. Introduction and motivation"
+   },
+   {
+    "kutipan": "We provide a formal approach to version control motivated and illustrated by practical examples.",
+    "halaman": 2,
+    "bagian": "1. Introduction and motivation"
+   },
+   {
+    "kutipan": "Suppose that two software developers, Alice and Bob, are working on the development of an information system for universities using a copy-modify-merge VCS.",
+    "halaman": 8,
+    "bagian": "3. Copy-modify-merge approach to version control in MDE"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "No dataset; the example is kept intentionally simple, retaining only the details which are relevant for the discussion.",
+  "bukti": [
+   {
+    "kutipan": "The following example is kept intentionally simple, retaining only the details which are relevant for our discussion.",
+    "halaman": 8,
+    "bagian": "3. Copy-modify-merge approach to version control in MDE"
+   }
+  ],
+  "catatan": "Objek hanya contoh ilustrasi, bukan dataset."
+ },
+ {
+  "aspek": "Validation",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada evaluasi; penulis menyatakan perbandingan dan studi kasus penuh baru direncanakan setelah prototipe alat selesai."
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "The properties of the pullback and pushout constructions can be used to synchronise models and detect conflicting modifications; concurrent modifications identified as conflicts are renaming an element which has been deleted, renaming an element which has been renamed, and adding arrows from/to a node which has been deleted; once a conflict is detected, the synchronisation stops at the calculation of PM.",
+  "bukti": [
+   {
+    "kutipan": "Moreover, we demonstrate how the properties of these constructions can be used to synchronise models and detect conflicting modifications.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "The following is a summary of the concurrent modifications which we identify as conflicts: – Renaming an element which has been deleted. – Renaming an element which has been renamed. – Adding arrows from/to a node which has been deleted.",
+    "halaman": 16,
+    "bagian": "3.3. Synchronisation"
+   },
+   {
+    "kutipan": "Once a conflict is detected, the synchronisation stops at the calculation of PM.",
+    "halaman": 20,
+    "bagian": "3.3. Synchronisation"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "Key aspects of the copy-modify-merge approach to version control in MDE have been analysed, formalised and illustrated; the formalisation ensures the necessary foundation for tool support for version control in MDE.",
+  "bukti": [
+   {
+    "kutipan": "In this paper, key aspects of the copy-modify-merge approach to version control in MDE have been analysed, formalised and illustrated.",
+    "halaman": 21,
+    "bagian": "5. Conclusion and future work"
+   },
+   {
+    "kutipan": "The formalisation given in this paper ensures the necessary foundation for tool support for version control in MDE.",
+    "halaman": 22,
+    "bagian": "5. Conclusion and future work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Analyse and formalise semantic conflicts (modifications which violate the constraints given by the modelling language); introduce a reasoning system for the analysis of predicate dependencies and define a logic for this analysis; a prototype tool based on the EMF platform to compare the approach with existing approaches and to carry out a full-size case study; compare the synchronisation procedure with the approach to view updates.",
+  "bukti": [
+   {
+    "kutipan": "In a future work, we will analyse and formalise semantic conflicts; i.e. modifications which violate the constraints given by the modelling language. Moreover, we plan to introduce a reasoning system for the analysis of predicate dependencies and to define a logic for this analysis.",
+    "halaman": 22,
+    "bagian": "5. Conclusion and future work"
+   },
+   {
+    "kutipan": "A prototype tool based on the EMF platform [14] is currently being developed. The implementation of these techniques will allow us to compare our approach with existing approaches and to carry out a full-size case study.",
+    "halaman": 22,
+    "bagian": "5. Conclusion and future work"
+   },
+   {
+    "kutipan": "In a future work we will compare our synchronisation procedure with the approach to view updates given in [19].",
+    "halaman": 21,
+    "bagian": "4. Related work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "Only the detection of a predefined set of syntactic conflicts derived from experience is addressed; these dimensions are not fully explored, as the synchronisation procedure takes as input homogeneous models expressed in one modelling language; the classification is performed on the level of structural models and does not take into account operations; tool support is challenging, given the lack of mature standards for model serialisation and the issues related to the identification of model elements.",
+  "bukti": [
+   {
+    "kutipan": "In this paper, we have focused only on the detection of a predefined set of syntactic conflicts which are derived from experience.",
+    "halaman": 22,
+    "bagian": "5. Conclusion and future work"
+   },
+   {
+    "kutipan": "However, in the present paper we have not fully explored these dimensions. Our synchronisation procedure takes as input homogeneous models expressed in one modelling language.",
+    "halaman": 21,
+    "bagian": "4. Related work"
+   },
+   {
+    "kutipan": "This classification is performed on the level of structural models, meaning that we do not take into account operations; i.e. methods or functions.",
+    "halaman": 10,
+    "bagian": "3.2. Calculation and representation of differences"
+   },
+   {
+    "kutipan": "However, this is a challenging task, given the lack of mature standards for model serialisation and the issues related to the identification of model elements",
+    "halaman": 22,
+    "bagian": "5. Conclusion and future work"
+   }
+  ],
+  "catatan": ""
+ }
+]

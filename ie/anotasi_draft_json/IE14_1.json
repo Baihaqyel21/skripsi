@@ -1,0 +1,286 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "DSL development is a complex task that requires domain knowledge and language development skills, and it can be error-prone and normally time consuming; identifying the correct set of elements within a DSL and their constraints can be very demanding.",
+  "bukti": [
+   {
+    "kutipan": "However, DSL development consists in a set of tasks to be performed and some can be error-prone. Identifying the correct set of elements within a DSL and their constraints can be very demanding.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "DSL development is a complex task that requires domain knowledge and language development skills. Further, it can be error-prone and normally time consuming.",
+    "halaman": 1,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To present a generic innovative methodology using Alloy in DSL engineering, in order to find and tune language constraints in a systematic way, focusing on activities number 1, 2 and 4.",
+  "bukti": [
+   {
+    "kutipan": "So, this paper presents a generic innovative methodology using Alloy in DSL engineering, in order to find and tune language constraints in a systematic way.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "In this paper we will focus on activities number 1, 2 and 4. We provide a methodology using Alloy (Jackson, 2011) to support previous activities.",
+    "halaman": 1,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "tersedia",
+  "informasi": "RQ. Can Alloy be useful in assisting to discover constraints of a DSL, and therefore systematize the process of building a DSL?",
+  "bukti": [
+   {
+    "kutipan": "RQ. Can Alloy be useful in assisting to discover constraints of a DSL, and therefore systematize the process of building a DSL?",
+    "halaman": 4,
+    "bagian": "5 Empirical Evaluation"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "A novel approach using Alloy in DSL engineering; a detailed step-by-step method to find and tune DSL language constraints using Alloy; an empirical study supporting the methodology.",
+  "bukti": [
+   {
+    "kutipan": "a novel approach using Alloy in DSL engineering;",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "a detailed step by step description (guidance) of a method to find and tune DSL language constraints using Alloy;",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "an empirical study to support the proposed methodology.",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "The Object Constraint Language (OCL), the constraint language of UML; Z, a formal specification language based on Zermelo-Fraenkel set theory and first order predicate logic; the Vienna Development Method (VDM); Spoofax, a language workbench for developing textual DSLs built on top of the Eclipse Framework, with grammars specified using a syntax definition formalism (SDF) and the Stratego transformation language; validators implemented to perform additional constraint checks to validate a DSL.",
+  "bukti": [
+   {
+    "kutipan": "The Object Constraint Language (OCL) is the constraint language of UML.",
+    "halaman": 2,
+    "bagian": "2 Background"
+   },
+   {
+    "kutipan": "Z is a formal specification language based on Zermelo-Fraenkel set theory and first order predicate logic.",
+    "halaman": 2,
+    "bagian": "2 Background"
+   },
+   {
+    "kutipan": "The Vienna Development Method (VDM) was originally developed at the IBM laboratories in Vienna",
+    "halaman": 2,
+    "bagian": "2 Background"
+   },
+   {
+    "kutipan": "Spoofax (Kats and Visser, 2010) is a language workbench for developing textual DSLs, that is built on top of the Eclipse Framework.",
+    "halaman": 3,
+    "bagian": "2 Background"
+   },
+   {
+    "kutipan": "In order to validate a DSL, validators are required to be implemented to perform additional constraint checks",
+    "halaman": 3,
+    "bagian": "2 Background"
+   },
+   {
+    "kutipan": "Grammars are specified using a syntax definition formalism (SDF).",
+    "halaman": 3,
+    "bagian": "2 Background"
+   },
+   {
+    "kutipan": "Another important part is the Stratego transformation language, which allows to describe the semantics of the language",
+    "halaman": 3,
+    "bagian": "2 Background"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "Current tools simplify technical aspects in the development but lack support in terms of imposing good language design and implementation; support tools from the mentioned modeling notations do not provide simple, precise, concise and iterative ways to generate instances of the models, neither a way to graphically visualize those instances; Spoofax/IMP lacks stability; Alloy has never been used to assist the creation of DSLs in the context of GUI modeling.",
+  "bukti": [
+   {
+    "kutipan": "However, current tools simplify technical aspects in the development but lack support in terms of imposing good language design and implementation.",
+    "halaman": 1,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "Support tools from the latter mentioned modeling notations, do not provide simple, precise, concise and iterative ways to generate instances of the models, neither provide a way to graphically visualize those instances as Alloy Analyzer tool does.",
+    "halaman": 2,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "However, as indicated in (Schmitt et al., 2014), Spoofax/IMP lacks stability.",
+    "halaman": 3,
+    "bagian": "2 Background"
+   },
+   {
+    "kutipan": "Also, to the best of our knowledge, Alloy has never been used to assist the creation of DSLs in the context of GUI modeling.",
+    "halaman": 8,
+    "bagian": "6 Conclusions"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "A total of five steps that domain experts should comply with in order to design the DSL using Alloy, with steps 4, 2 and 3 repeated until no problems are found in the generated instances of the model; a case study according to Runeson and Höst to assess the applicability and real-world relevance of the method.",
+  "bukti": [
+   {
+    "kutipan": "we propose a total of five steps that domain experts should comply with, in order to design the DSL using Alloy.",
+    "halaman": 3,
+    "bagian": "4 Methodology"
+   },
+   {
+    "kutipan": "Tune the Model by Repeating Steps 4, 2 and 3 – these steps should be repeated until no problems are found in the generated instances of the model.",
+    "halaman": 4,
+    "bagian": "4 Methodology"
+   },
+   {
+    "kutipan": "To assess the applicability and real-world relevance of our method, we conducted a case study according to Runeson and",
+    "halaman": 4,
+    "bagian": "5 Empirical Evaluation"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "The PARADIGM language for Pattern Based GUI Testing (PBGT), developed from scratch and defined by four types of elements: Init, End, Structural and Behavioral.",
+  "bukti": [
+   {
+    "kutipan": "The focus of this study is on the development of PARADIGM language from scratch to be used in the context of PBGT.",
+    "halaman": 4,
+    "bagian": "5.1 Experimental Object"
+   },
+   {
+    "kutipan": "Pattern Based GUI Testing (PBGT) is a new model-based GUI testing paradigm",
+    "halaman": 4,
+    "bagian": "5.1 Experimental Object"
+   },
+   {
+    "kutipan": "PARADIGM is defined by four types of elements: Init, End, Structural and Behavioral.",
+    "halaman": 4,
+    "bagian": "5.1 Experimental Object"
+   }
+  ],
+  "catatan": "Objek eksperimen berupa DSL, bukan dataset."
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "The Alloy Analyzer tool was installed and the DSL development process started; in the last iteration no issues were found for the instance, so all restrictions were encountered and the study execution concluded.",
+  "bukti": [
+   {
+    "kutipan": "To start the experiment we installed the Alloy Analyzer tool and then started the DSL development process",
+    "halaman": 4,
+    "bagian": "5.2 Experimental Setup"
+   },
+   {
+    "kutipan": "In this iteration, for the instance (Figure 11), we did not found any issues. Therefore, we have encountered all our restrictions and we concluded the study execution.",
+    "halaman": 7,
+    "bagian": "5.3 Results and Findings"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "After five iterations, the final language constraints for PARADIGM were obtained, from LC1 (a Connector cannot connect an element to itself) to LC7 (the model must be a Form without a parent); Alloy has proved to be helpful in finding and tuning the language constraints.",
+  "bukti": [
+   {
+    "kutipan": "After five iterations, we were satisfied with the obtained results. Therefore, the final language constraints for PARADIGM were:",
+    "halaman": 7,
+    "bagian": "5.3 Results and Findings"
+   },
+   {
+    "kutipan": "LC1: A Connector cannot connect an element to itself;",
+    "halaman": 7,
+    "bagian": "5.3 Results and Findings"
+   },
+   {
+    "kutipan": "LC7: The model must be a Form without a parent.",
+    "halaman": 7,
+    "bagian": "5.3 Results and Findings"
+   },
+   {
+    "kutipan": "Alloy has proved to be helpful in finding and tuning the language constraints, until we achieved satisfaction with the results.",
+    "halaman": 7,
+    "bagian": "5.5 Discussion"
+   }
+  ],
+  "catatan": "LC2-LC6 juga tercantum di halaman 7."
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "It is feasible to use Alloy to define the language elements and its relations and to tune language constraints; a benefit of using Alloy is the simplicity in write specifications and the capability of executing these specifications (in Alloy Analyzer Tool) to be analyzed in a graphical manner.",
+  "bukti": [
+   {
+    "kutipan": "Results indicate that it is feasible to use Alloy to define the language elements and its relations and also to tune language constraints.",
+    "halaman": 8,
+    "bagian": "6 Conclusions"
+   },
+   {
+    "kutipan": "One of the benefits of using Alloy is due to the simplicity in write specifications and the capability of executing these specifications (in Alloy Analyzer Tool) in order to be analyzed in further depth in a graphical manner.",
+    "halaman": 8,
+    "bagian": "6 Conclusions"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Implement and incorporate the constraints in a modeling environment (a tool that allows to create PARADIGM models), ensuring that models are created correctly; more experimental objects could be evaluated to support the results even further.",
+  "bukti": [
+   {
+    "kutipan": "We feel that we are now able to implement and incorporate them in a modeling environment (a tool that allows to create PARADIGM models), and thus ensuring that models are created correctly.",
+    "halaman": 8,
+    "bagian": "5.5 Discussion"
+   },
+   {
+    "kutipan": "We recognize that more experimental objects could be evaluated in order to support our results even further.",
+    "halaman": 7,
+    "bagian": "5.4 Threats to Validity"
+   }
+  ],
+  "catatan": "Arah lanjutan tersirat; tidak ada bagian future work eksplisit; perlu dicek penilai."
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "A threat to the external validity of the evaluation is related with the generalization of the results to other DSL languages.",
+  "bukti": [
+   {
+    "kutipan": "A threat to the external validity of our evaluation is related with the generalization of the results to other DSL languages.",
+    "halaman": 7,
+    "bagian": "5.4 Threats to Validity"
+   }
+  ],
+  "catatan": ""
+ }
+]

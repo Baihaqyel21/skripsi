@@ -1,0 +1,305 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "The polarized attention to task-specific solutions makes them hard to reuse, customize, and combine; specifying and managing missions for MMRSs get even more complicated; on-site operators must deeply know all the types of used mobile robots (e.g., flight dynamics and hardware capabilities); vendors provide low-level APIs and basic primitives to program drones.",
+  "bukti": [
+   {
+    "kutipan": "On the other hand, the polarized attention to task-specific solutions makes them hard to reuse, customize, and combine.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Specifying and managing missions for MMRSs get even more complicated.",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "However, at the state of the art, on-site operators must deeply know all the types of used mobile robots in terms of, e.g., flight dynamics and hardware capabilities in order to correctly operate with them.",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "Vendors provide low-level APIs and basic primitives to program drones, thus making mission development",
+    "halaman": 1,
+    "bagian": "I. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To explore the exploitation of MDE for creating robotic systems for real-world applications, proposing a family of DSMLs for the specification of civilian missions of MMRSs.",
+  "bukti": [
+   {
+    "kutipan": "in this paper we explore its exploitation for creating robotic systems for real-world applications.",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "In this paper we propose a family of DSMLs for the specification of civilian missions of MMRSs.",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pertanyaan penelitian eksplisit."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "A family of domain-specific modeling languages for the specification of civilian missions of mobile multi-robot systems, composed of three different languages; the applicability of the family in two real-world application domains, unmanned multicopters and autonomous underwater vehicles; it extends and refines a previous paper; the proposed metamodels are made publicly available as Eclipse EMF-based models.",
+  "bukti": [
+   {
+    "kutipan": "In this paper we propose a family of domain-specific modeling languages for the specification of civilian missions of mobile multi-robot systems.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "The family of DSMLs is composed of three different languages",
+    "halaman": 3,
+    "bagian": "III. The Family of Domain-Specific Modeling Languages"
+   },
+   {
+    "kutipan": "Moreover, we show the applicability of the proposed family of languages in two real-world application domains: unmanned multicopters and autonomous underwater vehicles.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "This paper extends and refines a previous paper [6], in which we published first results in the direction of defining a family of DSMLs for specifying MMRSs.",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "The interested reader can find the current implementation of the proposed metamodels (made publicly available as Eclipse EMF-based models)",
+    "halaman": 4,
+    "bagian": "III. The Family of Domain-Specific Modeling Languages"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "The adoption of MDE for developing robot software systems has focused on control or mechanical design aspects; an Eclipse-based environment for the development of robot control systems; the MontiArc architectural language, providing a component and connector view of robotic systems; improving the life-cycle of robotics components by following the Model-Driven Architecture (MDA) methodology; a domain-specific language representing a robotic mission as a set of routing elements; interfaces for graphically specifying waypoints and issuing commands in a number of products; control strategies for autonomous robots modelled as Markovian jump linear systems.",
+  "bukti": [
+   {
+    "kutipan": "In many papers the adoption of MDE for developing robot software systems has focused on control [20], [21] or mechanical [22] design aspects.",
+    "halaman": 13,
+    "bagian": "V. Related Work"
+   },
+   {
+    "kutipan": "in [27] the authors propose the adoption of MontiArc architectural language, which provides a component and connector view of the structure of the robotic systems",
+    "halaman": 13,
+    "bagian": "V. Related Work"
+   },
+   {
+    "kutipan": "The domain-specific language presented in [30] represents a robotic mission as a set of routing elements for moving the robot from some location to another",
+    "halaman": 13,
+    "bagian": "V. Related Work"
+   },
+   {
+    "kutipan": "interfaces for graphically specifying waypoints and issuing commands can be found in a number of products",
+    "halaman": 14,
+    "bagian": "V. Related Work"
+   },
+   {
+    "kutipan": "In [25] the author proposes an Eclipse-based environment for the development of robot control systems, including generation of application code skeleton.",
+    "halaman": 13,
+    "bagian": "V. Related Work"
+   },
+   {
+    "kutipan": "That paper aims at improving the life-cycle of robotics components by following the Model-Driven Architecture (MDA) methodology",
+    "halaman": 13,
+    "bagian": "V. Related Work"
+   },
+   {
+    "kutipan": "In the literature, control strategies for autonomous robots are modelled as Markovian jump linear systems [31], [32]",
+    "halaman": 14,
+    "bagian": "V. Related Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "Usually there are no system development processes (a lack of overall architectural models and methods); MDE has reached mature level in other domains, but not yet in robotics; the proposed approach does not provide any concept or language for further abstracting the low-level details of the mission; instruments which allow operators to define a complete mission of multiple robots are still missing.",
+  "bukti": [
+   {
+    "kutipan": "Usually there are no system development processes (highlighted by a lack of overall architectural models and methods).",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "MDE is a technology which has reached mature level in other domains, but not yet in robotics.",
+    "halaman": 2,
+    "bagian": "I. Introduction"
+   },
+   {
+    "kutipan": "However the proposed approach does not provide any concept or language for further abstracting the low-level details of the mission (as we do via the MML language).",
+    "halaman": 13,
+    "bagian": "V. Related Work"
+   },
+   {
+    "kutipan": "but to the best of our knowledge instruments which allow operators to define a complete mission of multiple robots are still missing.",
+    "halaman": 14,
+    "bagian": "V. Related Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "The DSML family is leveraged for supporting two different robotic domains (autonomous multicopters and autonomous underwater vehicles) to assess the feasibility of the approach, and each language is analysed in terms of its expressiveness; a combination of top-down and bottom-up reasoning processes when using the languages in concrete scenarios.",
+  "bukti": [
+   {
+    "kutipan": "In order to assess the feasibility of our approach we leverage the DSML family for supporting two different robotic domains, namely: autonomous multicopters and autonomous underwater vehicles. Furthermore, we evaluate each language of the DSML family and we analyse it in terms of its expressiveness with respect to the peculiarities of each considered domain.",
+    "halaman": 9,
+    "bagian": "IV. Applications of the Proposed DSML Family"
+   },
+   {
+    "kutipan": "In order to avoid possible biases during the extension of the DSML family, we applied a combination of top-down and bottom-up reasoning processes when using the languages of the family in concrete scenarios.",
+    "halaman": 9,
+    "bagian": "IV. Applications of the Proposed DSML Family"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "An open-source platform for the definition and execution of environmental monitoring missions, called FLYAQ (research project in collaboration with Telecom Italia); an existing AUV that participated to the AUVSI Foundation and ONR's International RoboSub Competition in both 2013 and 2014.",
+  "bukti": [
+   {
+    "kutipan": "In a research project in collaboration with Telecom Italia, we are developing an open-source platform for the definition and execution of environmental monitoring missions. The platform is called FLYAQ",
+    "halaman": 9,
+    "bagian": "IV.A Autonomous Multicopters"
+   },
+   {
+    "kutipan": "we reverse-engineered our existing AUV, that participated to the AUVSI Foundation and ONR's International RoboSub Competition13 in both 2013 and 2014",
+    "halaman": 11,
+    "bagian": "IV.B.1 Extending the DSMLs for AUVs"
+   }
+  ],
+  "catatan": "Objek berupa sistem robot, bukan dataset."
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "For the AUV, since the system and its implementation were already in place and thoroughly tested, a bottom-up approach was used: the implementation was reverse engineered towards the DSMLs family to assess capabilities of the base languages and identify needed extensions.",
+  "bukti": [
+   {
+    "kutipan": "For the AUV, since the system and its implementation were already in place and thoroughly tested, we decided for a bottom-up approach: starting from the implementation we reverse engineered it towards the DSMLs family in order to assess capabilities of the base languages and identify needed extensions.",
+    "halaman": 12,
+    "bagian": "IV.B.2 AUV Implementation"
+   }
+  ],
+  "catatan": "Eksperimen terkontrol masih rencana (hal. 14)."
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "MML did not have to be extended in its mission or context layers, showing that it was already expressive enough for a concrete real-world project; the extensions performed were not substantial enough to disrupt the structure of the two languages nor the relationships among them; the only base language that had to be modified for characteristics peculiar to AUVs was the Robot language.",
+  "bukti": [
+   {
+    "kutipan": "Overall, the fact that we did not have to extend MML neither in its mission nor context layers was quite surprising, but at the same time it shows that the language was already expressive enough to suffice the needs of a concrete real-world project.",
+    "halaman": 10,
+    "bagian": "IV.A.1 Extending the DSMLs for Multicopters"
+   },
+   {
+    "kutipan": "In any case, the extensions performed were not substantial enough to disrupt the structure of the two languages nor the relationships among them.",
+    "halaman": 10,
+    "bagian": "IV.A.1 Extending the DSMLs for Multicopters"
+   },
+   {
+    "kutipan": "The only base language we had to modify in order to express characteristics mainly peculiar to AUVs was the Robot language.",
+    "halaman": 11,
+    "bagian": "IV.B.1 Extending the DSMLs for AUVs"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "A family of three domain-specific modeling languages tailored for the specification of civilian missions for mobile multi-robot systems; it allows operators to straightforwardly define monitoring missions of swarms of robots by masking the complexity of the low-level and movement dynamics-related information of the robots.",
+  "bukti": [
+   {
+    "kutipan": "In this paper we described a family of three domain-specific modeling languages tailored for the specification of civilian missions for mobile multi-robot systems.",
+    "halaman": 14,
+    "bagian": "VI. Conclusions and Future Work"
+   },
+   {
+    "kutipan": "The proposed DSMLs family allows operators to straightforwardly define monitoring missions of swarms of robots by masking all the complexity of the low-level and movement dynamics-related information of the robots.",
+    "halaman": 14,
+    "bagian": "V. Related Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Enhance the mission layer with timing properties and other environmental aspects (e.g., resource usage, safety, crowdedness); a more systematic and semiautomated language extension mechanism; refactoring the FLYAQ platform into a fully generic robotic platform for mission specification; releasing the family of languages and the FLYAQ platform as open-source software; controlled experiments to assess the expressivity, the scalability and performance, and the ergonomics and effectiveness of the concrete syntax and user interface.",
+  "bukti": [
+   {
+    "kutipan": "As future work we plan to enhance the mission layer with timing properties and other environmental aspects (e.g., resource usage, safety, crowdedness) to broaden the application scope of the family of languages.",
+    "halaman": 14,
+    "bagian": "VI. Conclusions and Future Work"
+   },
+   {
+    "kutipan": "As enhancement of our MDE approach, we are working on a more systematic and semiautomated language extension mechanism.",
+    "halaman": 14,
+    "bagian": "VI. Conclusions and Future Work"
+   },
+   {
+    "kutipan": "Additionally, we are investigating the current architecture of the FLYAQ platform with the goal of refactoring it into a fully generic robotic platform for mission specification.",
+    "halaman": 14,
+    "bagian": "VI. Conclusions and Future Work"
+   },
+   {
+    "kutipan": "We are currently in the process of releasing the family of languages and the FLYAQ platform as open-source software (under the MIT license)",
+    "halaman": 14,
+    "bagian": "VI. Conclusions and Future Work"
+   },
+   {
+    "kutipan": "Finally, we are planning to perform a set of controlled experiments to objectively assess (i) the expressivity of the family of languages with respect to the robotic systems domain, (ii) the scalability and performance of the proposed languages architecture and generic robotic platform when dealing with a large number of robots, and (iii) the ergonomics and effectiveness of the concrete syntax and user interface provided by the generic robotic platform to on-the-field operators.",
+    "halaman": 14,
+    "bagian": "VI. Conclusions and Future Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "Tasks in the mission layer are defined in terms of their locations of interest (points, lines, and polygons) only, which limits the applicability in terms of mission types; the extension for adding domain-specific concepts was realized by manually extending the metamodels; the issues deriving from non-linearity in mode switching are not addressed.",
+  "bukti": [
+   {
+    "kutipan": "In this version of the mission layer of the Monitoring Mission Language the tasks are defined in terms of their locations of interest (i.e., points, lines, and polygons) only. This is effective but at the same time limits the applicability, in terms of mission types, of the family of languages.",
+    "halaman": 14,
+    "bagian": "VI. Conclusions and Future Work"
+   },
+   {
+    "kutipan": "the extension to the family for adding domain-specific concepts was realized by manually extending the metamodels related to the various languages in the family.",
+    "halaman": 14,
+    "bagian": "VI. Conclusions and Future Work"
+   },
+   {
+    "kutipan": "In our solution we do not address the issues deriving from non-linearity in mode switching but rather focus on the linear individual modes.",
+    "halaman": 14,
+    "bagian": "V. Related Work"
+   }
+  ],
+  "catatan": ""
+ }
+]

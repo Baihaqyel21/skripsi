@@ -1,0 +1,202 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "There is still great need for reduction of the operation and maintenance costs of HSR; the maintenance paradigm of HSR in China is mainly preventive maintenance with large safety margin, which has caused considerable cost burden and challenges of sustainable growth of China's HSR system.",
+  "bukti": [
+   {
+    "kutipan": "However, there is still great need for reduction of their operation and maintenance costs.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "the maintenance paradigms of HSR in China is mainly preventive maintenance with large safety margin due to the high safety standard, which has caused considerable cost burden and challenges of sustainable growth of China's HSR system;",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To review the needs of predictive maintenance for the HSR system and present a concept design of the CPS-enabled smart operation and maintenance system, a framework design of predictive maintenance system based on the architecture of Cyber-Physical systems.",
+  "bukti": [
+   {
+    "kutipan": "This paper reviews the needs of predictive maintenance for the HSR system, and then present a concept design of the CPS-enabled smart operation and maintenance system.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "This paper discusses a framework design of predictive maintenance system based on the architecture of Cyber-Physical systems.",
+    "halaman": 2,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pertanyaan penelitian eksplisit."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "A cyber-physical system (CPS) architecture as the framework for the PHM system of the HSR real-time monitoring system; a framework for rolling stock predictive maintenance inspired by the five-level architecture design of CPS; the CPI introduces the concept of 'Time Machine' to convert the continuous and heterogeneous data source into structured data format.",
+  "bukti": [
+   {
+    "kutipan": "Considering the high task variety and big data environment in HSR real-time monitoring system, a cyber-physical system (CPS) architecture is proposed as the framework for its PHM system.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Inspired by the five-level architecture design of CPS, this paper proposes a framework for rolling stock predictive maintenance",
+    "halaman": 2,
+    "bagian": "2. PHM Framework Designed Based on Cyber-Physical Systems"
+   },
+   {
+    "kutipan": "The CPI introduces the concept of ‘Time Machine’ to convert the continuous and heterogeneous data source into structured data format for further computation.",
+    "halaman": 2,
+    "bagian": "3. A Predictive Analytics Interface to Connect Physical and Cyber Space"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "The TrainTracerTM launched by ALSTOM in 2006 for real-time remote monitoring of trains, and TrackTracerTM, complementary to and integrated with TrainTracerTM, for predictive maintenance service for track infrastructures; an implementation framework of CPS for predictive maintenance which consists of five levels; Lapira (2012) investigated clustering algorithms and peer-to-peer comparison approach for fault detection in a fleet of assets.",
+  "bukti": [
+   {
+    "kutipan": "A good example of PHM system practice in HSR is the TrainTracerTM launched by ALSTOM in 2006 for real-time remote monitoring of trains",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "TrackTracerTM has also been developed by ALSTOM that is complementary to and integrated with TrainTracerTM to further enable predictive maintenance service for track infrastructures",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "proposed an implementation framework of CPS for predictive maintenance which consists of five levels.",
+    "halaman": 2,
+    "bagian": "2. PHM Framework Designed Based on Cyber-Physical Systems"
+   },
+   {
+    "kutipan": "Lapira (2012) investigated the use of clustering algorithms and peer-to-peer comparison approach for fault detection in a fleet of assets, such as wind turbines and industrial robots.",
+    "halaman": 4,
+    "bagian": "3.3. Fleet-based Analysis for Enhanced Prognosis"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pernyataan eksplisit tentang kekurangan penelitian terdahulu; motivasi berupa kebutuhan biaya perawatan (dicatat pada Research problem)."
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "The experience of HSR condition monitoring and concepts of CPS are combined to consider a framework of PHM system architecture and discuss the elements in the framework; a case study on winding insulation degradation, a critical failure mode in the health management of locomotive induction motors.",
+  "bukti": [
+   {
+    "kutipan": "In this paper, the experience of HSR condition monitoring and concepts of CPS are combined to consider a framework of PHM system architecture and discuss the elements in the framework.",
+    "halaman": 5,
+    "bagian": "5. Conclusion"
+   },
+   {
+    "kutipan": "Winding insulation degradation is a critical failure mode in the health management of locomotive induction motors.",
+    "halaman": 4,
+    "bagian": "4. Case Study"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "Current and voltage signals from the three phases of the induction motors collected from an in-service high-speed train.",
+  "bukti": [
+   {
+    "kutipan": "In this case study, current and voltage signals from the three phases of the induction motors were collected from an in-service high-speed train.",
+    "halaman": 4,
+    "bagian": "4. Case Study"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "A frequency-domain based technique was used to estimate the motor speed during data collection; the negative-sequence impedance feature was calculated when the motors were in constant speed and used to derive the indicator to infer the health condition of motor winding.",
+  "bukti": [
+   {
+    "kutipan": "A frequency-domain based technique was used to estimate the motor speed during data collection.",
+    "halaman": 4,
+    "bagian": "4. Case Study"
+   },
+   {
+    "kutipan": "In this case study, the negative-sequence impedance feature was calculated when the motors were in constant speed, and was used to derive the indicator to infer the health condition of motor winding.",
+    "halaman": 4,
+    "bagian": "4. Case Study"
+   }
+  ],
+  "catatan": "Tidak ada metrik kuantitatif yang dilaporkan."
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "In terms of fault detection, peer-to-peer comparison of the negative impedance features between the motor fleet is proved to have better detection accuracy; for motors of two locomotives, the motor with winding fault damage is labeled in red.",
+  "bukti": [
+   {
+    "kutipan": "In terms of fault detection, peer-to-peer comparison of the negative impedance features between the motor fleet is proved to have better detection accuracy.",
+    "halaman": 4,
+    "bagian": "4. Case Study"
+   },
+   {
+    "kutipan": "Figure 6 shows the results of the analysis for motors of two locomotives, and the motor with winding fault damage is labeled in red.",
+    "halaman": 4,
+    "bagian": "4. Case Study"
+   }
+  ],
+  "catatan": "Nilai akurasi tidak dilaporkan."
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "The PHM system architecture is designed to meet the requirements and challenges in large fleets and big data environment; the health insights and decision references can be further used by different sectors of the HSR industry through App services to improve collaborative optimization and synchronization.",
+  "bukti": [
+   {
+    "kutipan": "The PHM system architecture proposed in this paper is designed to meet the requirements and challenges in large fleets and big data environment.",
+    "halaman": 5,
+    "bagian": "5. Conclusion"
+   },
+   {
+    "kutipan": "The health insights and decision references can be further used by different sectors of the HSR industry through App services to improve collaborative optimization and synchronization.",
+    "halaman": 5,
+    "bagian": "5. Conclusion"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada saran penelitian lanjutan eksplisit."
+ },
+ {
+  "aspek": "Limitation",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Penulis tidak menyatakan keterbatasan."
+ }
+]

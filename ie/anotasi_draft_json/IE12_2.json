@@ -1,0 +1,270 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "Research on affect detection in software artefacts is still in its early stage due to the lack of manually validated data and tools; there are no public manually validated datasets which link affects to software artefacts, neither standard tools for extracting affects information from software artefacts.",
+  "bukti": [
+   {
+    "kutipan": "However, research on affect detection in software artefacts is still in its early stage due to the lack of manually validated data and tools.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Today, there are no public datasets —manually validated— which link affects to software artefacts, neither standard tools for extracting affects information from software artefacts.",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": "Teks PDF memakai glyph khusus untuk ligatur 'ff' (a↵ects); kutipan ditulis 'affects'."
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To contribute to research on affects in software artefacts by addressing the lack of data, providing a manual labeling of emotions present in issue comments.",
+  "bukti": [
+   {
+    "kutipan": "In this paper, we contribute to the research of affects on software artefacts by providing a labeling of emotions present on issue comments.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "In this paper, we address the lack of data in affects associated to software artefacts, providing a manual labelling of emotions present within issue comments.",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pertanyaan penelitian eksplisit (artikel dataset)."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "392 issue comments labeled with emotions love, joy, surprise, anger, fear and sadness; 1,600 issue comments labeled with emotions love, joy, sadness; 4,000 issue sentences labeled with emotions love, joy, anger and sadness; this data is highly valuable for investigating the impact of affects on software development and training tools for affects detection.",
+  "bukti": [
+   {
+    "kutipan": "392 issue comments labeled with emotions love, joy, surprise, anger, fear and sadness",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "1,600 issue comments labeled with emotions love, joy, sadness",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "4,000 issue sentences2 labeled with emotions love, joy, anger and sadness",
+    "halaman": 2,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "This data is highly valuable for (i) investigating the impact of affects on software development as well as (ii) training tools for affects detection.",
+    "halaman": 2,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "Developers do express emotions such as love, joy, sadness towards colleagues and software artefacts; Jongeling et al. showed that general purpose tools such as SentiStrength and NLTK were unreliable for assessing sentiments in technical prose within issue comments.",
+  "bukti": [
+   {
+    "kutipan": "showed that developers do express emotions such as love, joy, sadness towards colleagues and software artefacts.",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "Jongeling et al. [6] showed that general purpose tools such as SentiStrength and NLTK were unreliable for assessing sentiments in technical prose within issue comments.",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "The subject is relatively new, and more data and tools are needed for continuing the research; publicly available tools able to detect sentiment and politeness have been created for domains different from software development and software engineering, so their performances may underachieve the expectations or lead to wrong results.",
+  "bukti": [
+   {
+    "kutipan": "However, being the subject relatively new1, we are in need of more data and tools for continuing the research.",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "Although there exist publicly available tools able to detect sentiment and politeness, they have been created for domains different from software development and software engineering. Therefore, their performances may underachieve the expectations or in the worst case lead to wrong results.",
+    "halaman": 1,
+    "bagian": "1. Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "Labeling in three groups (Group 1: 392 comments, 16 raters, emotions JOY, LOVE, SADNESS, ANGER, FEAR, SURPRISE; Group 2: 1600 comments, 3 raters, JOY, LOVE, SADNESS; Group 3: 4K sentences labeled by three raters at a sentence level for love, joy, sadness and anger); the Parrott's framework was used as a reference for emotions and each comment was labeled by four raters; each CSV file contains a column id which represents the corresponding comment ID.",
+  "bukti": [
+   {
+    "kutipan": "Group 1 Comment 392 16 JOY, LOVE, SADNESS, ANGER, FEAR, SURPRISE Group 2 Comment 1600 3 JOY, LOVE, SADNESS",
+    "halaman": 2,
+    "bagian": "2.1 The Emotional Annotated Dataset"
+   },
+   {
+    "kutipan": "We used the Parrott's framework as a reference for emotions",
+    "halaman": 2,
+    "bagian": "2.1 The Emotional Annotated Dataset"
+   },
+   {
+    "kutipan": "Moreover, each comment was labeled by four raters.",
+    "halaman": 2,
+    "bagian": "2.1 The Emotional Annotated Dataset"
+   },
+   {
+    "kutipan": "These comments were labeled by three of the authors of Murgia et al.",
+    "halaman": 2,
+    "bagian": "2.1 The Emotional Annotated Dataset"
+   },
+   {
+    "kutipan": "The files contain 4K sentences labeled by three raters, at a sentence level, who focused on four emotions: love, joy, sadness and anger.",
+    "halaman": 2,
+    "bagian": "2.1 The Emotional Annotated Dataset"
+   },
+   {
+    "kutipan": "Each file, provided in CSV format, contains a column named id which represents the corresponding comment ID",
+    "halaman": 2,
+    "bagian": "2.1 The Emotional Annotated Dataset"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "Data collected from the repositories of four open source communities: Apache, Spring, JBoss, and CodeHaus; 2,000 issue comments and 4,000 sentences written by developers manually labeled; labeled comments and sentences are linked to the previously published dataset (more than 1K projects, more than 700K issue reports and more than 2 million issue comments).",
+  "bukti": [
+   {
+    "kutipan": "This data is collected from the repositories of four open source communities: Apache, Spring, JBoss, and CodeHaus.",
+    "halaman": 2,
+    "bagian": "1. Introduction"
+   },
+   {
+    "kutipan": "We manually labeled 2,000 issue comments and 4,000 sentences written by developers with emotions such as love, joy, surprise, anger, sadness and fear.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Labeled comments and sentences are linked to software artefacts reported in our previously published dataset (containing more than 1K projects, more than 700K issue reports and more than 2 million issue comments).",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "Each rater labeled 14 comments in common with each other group member to reduce possible biases due to different nationalities, skills and cultural background; the degree of agreement for the identified emotions was calculated.",
+  "bukti": [
+   {
+    "kutipan": "Each rater labeled 14 comments in common with each other group member to reduce possible biases due to different nationalities, skills and cultural background of the participants.",
+    "halaman": 2,
+    "bagian": "2.1 The Emotional Annotated Dataset"
+   },
+   {
+    "kutipan": "We calculated the degree of agreement for the identified emotions",
+    "halaman": 2,
+    "bagian": "2.1 The Emotional Annotated Dataset"
+   }
+  ],
+  "catatan": "Kutipan dipotong sebelum simbol kappa karena simbol itu terekstrak sebagai karakter khusus; nama uji (Cohen's untuk dua penilai, Fleiss' untuk lebih dari dua penilai) ada di kalimat yang sama, hlm 2."
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "Raters agreed the most on the absence of an emotion, and having more than two raters did not have a big impact on the agreement; love, joy and sadness obtained at least fair agreement; in the second dataset the three raters achieved a level of agreement from moderate to substantial, and the majority of the comments were labeled as neutral (43.4%).",
+  "bukti": [
+   {
+    "kutipan": "The results showed that raters agreed the most on the absence of an emotion and having more than two raters did not have a big impact on the agreement. Finally, we found that love, joy and sadness obtained at least fair agreement.",
+    "halaman": 2,
+    "bagian": "2.1 The Emotional Annotated Dataset"
+   },
+   {
+    "kutipan": "In these dataset the three raters achieved a level of agreement from moderate to substantial about presence or absence of emotions. Also in this case the majority of the comments were labeled as neutral (43.4%).",
+    "halaman": 2,
+    "bagian": "2.1 The Emotional Annotated Dataset"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "The enriched dataset allows the investigation of the role of affects in software development; sharing the repository is meant to encourage the community to perform replication as well as further studies on affect analysis or classical ITS topics.",
+  "bukti": [
+   {
+    "kutipan": "The enriched dataset presented in this paper allows the investigation of the role of affects in software development.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Sharing this repository, we would like to encourage the community to perform replication as well as further studies on affect analysis or classical ITS topics.",
+    "halaman": 3,
+    "bagian": "4. Conclusion"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Future extensions of the dataset will take also other media (such as mailing list and social media) into account; consider affects in models for bug fixing time estimation; investigate the impact of affects on software quality.",
+  "bukti": [
+   {
+    "kutipan": "Future extensions of our dataset will take also these media into account.",
+    "halaman": 3,
+    "bagian": "2.2 Jira Database Description"
+   },
+   {
+    "kutipan": "consider affects in models for bug fixing time estimation",
+    "halaman": 3,
+    "bagian": "3. Research Opportunities"
+   },
+   {
+    "kutipan": "investigate the impact of affects on software quality.",
+    "halaman": 3,
+    "bagian": "3. Research Opportunities"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "Not all the discussions about an issue are held in the issue tracking system, since communication is held across different media such as mailing list and social media, which represents a major limitation; the dataset is limited to four open source ecosystems; the labeling depended on rater's personal interpretation of emotions.",
+  "bukti": [
+   {
+    "kutipan": "However, considering that the communication process of software development is held across different media such as mailing list and social media, not all the discussions about an issue are held in the issue tracking system and this represents a major limitation.",
+    "halaman": 3,
+    "bagian": "2.2 Jira Database Description"
+   },
+   {
+    "kutipan": "Although the dataset is limited to four open source ecosystems",
+    "halaman": 3,
+    "bagian": "2.2 Jira Database Description"
+   },
+   {
+    "kutipan": "The labeling depended on (i) rater's personal interpretation of emotions",
+    "halaman": 2,
+    "bagian": "2.1 The Emotional Annotated Dataset"
+   }
+  ],
+  "catatan": ""
+ }
+]

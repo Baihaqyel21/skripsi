@@ -1,0 +1,245 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "The development cost of a DSL should be modest compared to the cost of developing a general-purpose programming language, so reducing the implementation effort and providing reuse techniques are key aspects for DSL approaches to be really effective; the development of an embedded DSL tends to be an ad hoc process, neglecting the separation between concrete syntax, abstract syntax, and semantics.",
+  "bukti": [
+   {
+    "kutipan": "The development cost of a DSL should be modest compared to the cost of developing a general-purpose programming language. Reducing the implementation effort and providing reuse techniques are key aspects for DSL approaches to be really effective.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "However, the development of an embedded DSL tends to be an ad hoc process, where developers just use host language idioms, neglecting the separation between concrete syntax, abstract syntax, and semantics.",
+    "halaman": 1,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To present an approach to build embedded DSLs applying the principles of model-driven engineering (metamodeling and model transformations) and, on the basis of this approach, to tackle the development of families of DSLs as a way of promoting reuse, from both the DSL developer and user point of views.",
+  "bukti": [
+   {
+    "kutipan": "This paper aims to present an approach to build embedded DSLs applying the principles of model-driven engineering, that is, metamodeling and model transformations. On the basis of this approach, we will tackle the development of families of DSLs as a way of promoting reuse, from both the DSL developer and user point of views.",
+    "halaman": 1,
+    "bagian": "1 Introduction"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "not reported",
+  "informasi": "",
+  "bukti": [],
+  "catatan": "Tidak ada pertanyaan penelitian eksplisit."
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "Two-fold: a systematic way to develop embedded DSLs separating abstract syntax, concrete syntax and semantics using MDE principles; and the first proposal addressing reuse from both the DSL developer and user points of view with a full stack of composition mechanisms; supported by a software framework.",
+  "bukti": [
+   {
+    "kutipan": "Our main contribution is two-fold. On the one hand, we have explained how embedded DSLs can be developed in a systematic way, separating abstract syntax, concrete syntax, and semantics using the MDE principles.",
+    "halaman": 15,
+    "bagian": "8 Conclusions"
+   },
+   {
+    "kutipan": "To our knowledge, this is the first proposal addressing reuse both from the DSL developer and user point of views, providing a full stack of composition mechanisms.",
+    "halaman": 15,
+    "bagian": "8 Conclusions"
+   },
+   {
+    "kutipan": "Finally, we contribute a software framework to support our approach",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "Developing DSLs as embedded DSLs is widespread in the Haskell and Lisp functional language communities and in dynamic object-oriented language communities, such as the Smalltalk and Ruby ones; grammar-based approaches generate metamodels from grammars, whereas metamodel-based approaches work on the opposite direction; GME is a generic modeling environment which supports composition of metamodels.",
+  "bukti": [
+   {
+    "kutipan": "This form of developing DSLs is widespread in the Haskell and Lisp functional language communities [7], [8], as well as in dynamic object-oriented language communities, such as the Smalltalk and Ruby ones",
+    "halaman": 1,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "Grammar-based approaches [33] are oriented to generate metamodels from grammars, whereas metamodel-based approaches [2], [17] work on the opposite direction.",
+    "halaman": 14,
+    "bagian": "7 Related Work"
+   },
+   {
+    "kutipan": "GME is a generic modeling environment which supports composition of metamodels",
+    "halaman": 14,
+    "bagian": "7 Related Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "Little attention has been paid to this topic, and DSLs are usually developed as stand-alone entities; combining the embedded approach with the MDE paradigm had not been addressed before; concrete syntax and transformation composition are not treated; grammar-based approaches have the disadvantage of the poor quality of the generated metamodels, while with metamodel-based approaches it can be difficult to fully customize the concrete syntax.",
+  "bukti": [
+   {
+    "kutipan": "However, little attention has been paid to this topic, and DSLs are usually developed as stand-alone entities.",
+    "halaman": 1,
+    "bagian": "1 Introduction"
+   },
+   {
+    "kutipan": "With regard to combining the embedded approach with the MDE paradigm, as far as we know this is the first work addressing this issue.",
+    "halaman": 14,
+    "bagian": "7 Related Work"
+   },
+   {
+    "kutipan": "However, concrete syntax and transformation composition are not treated.",
+    "halaman": 14,
+    "bagian": "7 Related Work"
+   },
+   {
+    "kutipan": "but the former has the disadvantage of the poor quality of the generated metamodels, while with the latter, it can be difficult to fully customize the concrete syntax.",
+    "halaman": 14,
+    "bagian": "7 Related Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "An MDE framework based on embedded DSLs that automatizes the development of DSLs and provides a number of composition mechanisms; language composition is illustrated with extension and program composition with importation; three DSLs of the family, called Resources, Actions, and Modeling Actions.",
+  "bukti": [
+   {
+    "kutipan": "We have developed an MDE framework based on embedded DSLs to support our approach. It automatizes the development of DSLs and provides a number of composition mechanisms.",
+    "halaman": 2,
+    "bagian": "2 Overview"
+   },
+   {
+    "kutipan": "In this paper, we will illustrate language composition with extension and program composition with importation.",
+    "halaman": 10,
+    "bagian": "5 Families of DSLs"
+   },
+   {
+    "kutipan": "This paper will be illustrated with three DSLs of this family, called Resources, Actions, and Modeling Actions.",
+    "halaman": 3,
+    "bagian": "3.1 Running Example"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "An example that tackles a problem related to task automation in the development of Eclipse contributions, where a family of DSLs can be defined, each member allowing related Eclipse contributions to be specified.",
+  "bukti": [
+   {
+    "kutipan": "This example tackles a problem related to task automation in the development of Eclipse contributions",
+    "halaman": 3,
+    "bagian": "3.1 Running Example"
+   },
+   {
+    "kutipan": "In order to automatize the development of Eclipse contributions, a family of DSLs can be defined, where each member in the family allows related Eclipse contributions to be specified.",
+    "halaman": 3,
+    "bagian": "3.1 Running Example"
+   }
+  ],
+  "catatan": "Objek berupa contoh kasus, bukan dataset."
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "The paper is illustrated with a case study to demonstrate its practical applicability.",
+  "bukti": [
+   {
+    "kutipan": "we illustrate the paper with a case study to demonstrate its practical applicability",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": "Validasi berupa studi kasus ilustratif tanpa pengukuran; perlu dicek penilai (diperlakukan sama seperti IE04_2, IE07_2 dan IE09_1)."
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "Creating a family of DSLs requires composition mechanisms at all the levels of a DSL's definition; the main advantage of embedded DSLs is rapid development; the syntax of the DSL is determined by the syntax of the host language; four usage scenarios for embedded DSLs were identified.",
+  "bukti": [
+   {
+    "kutipan": "We have shown that creating a family of DSLs requires composition mechanisms at all the levels of a DSL's definition.",
+    "halaman": 15,
+    "bagian": "8 Conclusions"
+   },
+   {
+    "kutipan": "The main advantage of embedded DSLs is rapid development",
+    "halaman": 13,
+    "bagian": "6.1 Advantages and Disadvantages"
+   },
+   {
+    "kutipan": "The more obvious is that the syntax of the DSL is determined by the syntax of the host language.",
+    "halaman": 13,
+    "bagian": "6.1 Advantages and Disadvantages"
+   },
+   {
+    "kutipan": "We have identified four usage scenarios for embedded DSLs.",
+    "halaman": 14,
+    "bagian": "6.2 Guidelines"
+   }
+  ],
+  "catatan": "Temuan berupa hasil diskusi pengalaman, bukan pengujian kuantitatif."
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "Combining embedded DSLs and MDE leverages both of them; the two main reasons restricting the adoption of an embedded DSL by a user community are tool usability and lack of experience in the host language.",
+  "bukti": [
+   {
+    "kutipan": "We have shown that combining embedded DSLs and MDE leverages both of them.",
+    "halaman": 15,
+    "bagian": "8 Conclusions"
+   },
+   {
+    "kutipan": "Finally, we remark on the two main reasons restricting the adoption of an embedded DSL by a user community: tool usability and lack of experience in the host language.",
+    "halaman": 14,
+    "bagian": "6.2 Guidelines"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Investigating other mechanisms for DSL composition; studying how to apply product line techniques to further improve reuse; researching into evolution of DSLs by automatically generating transformations intended to adapt both DSL definition artifacts and programs.",
+  "bukti": [
+   {
+    "kutipan": "Regarding future work, we are investigating other mechanisms for DSL composition, as well as studying how to apply product line techniques to further improve reuse. We are also researching into evolution of DSLs by automatically generating transformations intended to adapt both DSL definition artifacts and programs.",
+    "halaman": 15,
+    "bagian": "8 Conclusions"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "The embedded approach is not suitable for all scenarios; other forms of composition, such as merging, are out of the scope of the paper.",
+  "bukti": [
+   {
+    "kutipan": "On the other hand, as we have pointed out, the embedded approach is not suitable for all scenarios",
+    "halaman": 14,
+    "bagian": "7 Related Work"
+   },
+   {
+    "kutipan": "Other forms of composition that are out of the scope of this paper are merging",
+    "halaman": 10,
+    "bagian": "5 Families of DSLs"
+   }
+  ],
+  "catatan": ""
+ }
+]

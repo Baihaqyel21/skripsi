@@ -1,0 +1,6 @@
+{
+ "IE01_1|Research problem|2": {"chunks": ["IE01_1_C0002"], "alasan": "Usulan, disetujui penulis 2026-11-25: huruf awal besar (drop cap) 'S' terpisah di judul, sisa kalimat utuh di C0002; kandidat lain hanya frasa umum."},
+ "IE01_1|Research gap|3": {"chunks": ["IE01_1_C0007", "IE01_1_C0008", "IE01_1_C0011"], "alasan": "Usulan, disetujui penulis 2026-11-25: kutipan dua kalimat; kalimat pertama di C0011, kalimat kedua di C0007/C0008 (urutan baca hlm 3 terpisah)."},
+ "IE06_2|Dataset|1": {"chunks": ["IE06_2_C0017"], "alasan": "Usulan, disetujui penulis 2026-11-25: satu kalimat terputus halaman 8-9; C0017 memuat lebih dari separuh."},
+ "IE12_2|Research design|1": {"chunks": ["IE12_2_C0005"], "alasan": "Usulan, disetujui penulis 2026-11-25: baris tabel, sel terbaca dalam urutan lain tetapi seluruh isinya ada di C0005."}
+}

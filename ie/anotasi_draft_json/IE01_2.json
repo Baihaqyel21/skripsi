@@ -1,0 +1,341 @@
+[
+ {
+  "aspek": "Research problem",
+  "status": "tersedia",
+  "informasi": "Links can suffer from decay, insufficient versioning and lack of bidirectional traceability; link decay has the potential of making documentation in source code comments fragile and buggy.",
+  "bukti": [
+   {
+    "kutipan": "However, despite their many undisputed benefits, links can suffer from decay, insufficient versioning, and lack of bidirectional traceability.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "Link decay has the potential of making documentation in source code comments fragile and buggy.",
+    "halaman": 2,
+    "bagian": "I. Introduction and Motivation"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research objective",
+  "status": "tersedia",
+  "informasi": "To investigate the role of links in source code comments and gain insights into their purposes, evolution and decay.",
+  "bukti": [
+   {
+    "kutipan": "In this paper, we investigate the role of links contained in source code comments from these perspectives.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "The main goal of the study is to gain insights into the purposes, evolution and decay of links in source code comments.",
+    "halaman": 2,
+    "bagian": "II.A Research Questions"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research questions",
+  "status": "tersedia",
+  "informasi": "RQ1: How prevalent are links in source code comments? RQ2: What kind of link targets are referenced in source code comments? RQ3: What purpose do links in source code serve? RQ4: How do links in source code comments evolve? RQ5: How frequently do link targets referenced in source code comments change? RQ6: How many links in source code comments are dead? RQ7: Can we fix dead links in source code comments?",
+  "bukti": [
+   {
+    "kutipan": "(RQ1): How prevalent are links in source code comments?",
+    "halaman": 2,
+    "bagian": "II.A Research Questions"
+   },
+   {
+    "kutipan": "(RQ2): What kind of link targets are referenced in source code comments?",
+    "halaman": 2,
+    "bagian": "II.A Research Questions"
+   },
+   {
+    "kutipan": "(RQ3): What purpose do links in source code serve?",
+    "halaman": 2,
+    "bagian": "II.A Research Questions"
+   },
+   {
+    "kutipan": "(RQ4): How do links in source code comments evolve?",
+    "halaman": 2,
+    "bagian": "II.A Research Questions"
+   },
+   {
+    "kutipan": "(RQ5): How frequently do link targets referenced in source code comments change?",
+    "halaman": 2,
+    "bagian": "II.A Research Questions"
+   },
+   {
+    "kutipan": "(RQ6): How many links in source code comments are dead?",
+    "halaman": 2,
+    "bagian": "II.A Research Questions"
+   },
+   {
+    "kutipan": "(RQ7): Can we fix dead links in source code comments?",
+    "halaman": 2,
+    "bagian": "II.A Research Questions"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research contribution",
+  "status": "tersedia",
+  "informasi": "Three-fold: a large-scale and comprehensive study of around 9.6 million links to establish the prevalence of links in source code comments; a mixed-methods study to identify targets, purposes and evolutionary aspects of links; an analysis of the extent to which links are affected by link decay, with all nine link-fixing pull requests already merged; an online appendix containing the 9,654,702 links.",
+  "bukti": [
+   {
+    "kutipan": "In summary, this paper's contributions are three-fold: • a large-scale and comprehensive study of around 9.6 million links to establish the prevalence of links in source code comments, • a mixed-methods study to identify targets, purposes, and evolutionary aspects of links in source code comments, and • an analysis of the extent to which links in source code comments are affected by link decay, with all nine link-fixing pull requests submitted to active open source projects already merged by the projects' maintainers.",
+    "halaman": 2,
+    "bagian": "I. Introduction and Motivation"
+   },
+   {
+    "kutipan": "Our online appendix contains our 9,654,702 links associated with the information of languages and comment location",
+    "halaman": 3,
+    "bagian": "II.C Online Appendix"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Previous method",
+  "status": "tersedia",
+  "informasi": "Tan et al. automatically identify bugs by analyzing inconsistencies between code and comments; German et al. developed the ninka tool that automatically identifies a software license in code comments; several methods to automatically recover links by searching issues related to a given commit were evaluated; a method uses similarity of attribute names of a class to identify its original class definition in design documents; Rahimi et al. proposed a rule-based method to update links between source files and requirements documents.",
+  "bukti": [
+   {
+    "kutipan": "Tan et al. [37] automatically identify bugs by analyzing inconsistencies between code and comments.",
+    "halaman": 10,
+    "bagian": "VI. Related Work"
+   },
+   {
+    "kutipan": "German et al. [12] developed the ninka tool that automatically identifies a software license in code comments.",
+    "halaman": 10,
+    "bagian": "VI. Related Work"
+   },
+   {
+    "kutipan": "They evaluated several methods to automatically recover links by searching issues related to a given commit.",
+    "halaman": 10,
+    "bagian": "VI. Related Work"
+   },
+   {
+    "kutipan": "Their method uses similarity of attribute names of a class to identify its original class definition in design documents. Rahimi et al. [30] proposed a rule-based method to update links between source files and requirements documents.",
+    "halaman": 10,
+    "bagian": "VI. Related Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research gap",
+  "status": "tersedia",
+  "informasi": "Despite research on source code comments, the role of links in source code comments has not been studied comprehensively; none of the related work provides a comprehensive study of it.",
+  "bukti": [
+   {
+    "kutipan": "Despite these research efforts, to the best of our knowledge, the role of links in source code comments has not been studied comprehensively so far.",
+    "halaman": 1,
+    "bagian": "I. Introduction and Motivation"
+   },
+   {
+    "kutipan": "However, none of the related work provides a comprehensive study of the role of links in source code comments",
+    "halaman": 10,
+    "bagian": "VI. Related Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Research design",
+  "status": "tersedia",
+  "informasi": "Large-scale study with a mixed-methods approach: (i) a quantitative study of 9,654,702 links to establish the prevalence of links in source code comments; (ii) a qualitative study of a stratified sample of 1,146 links to determine the kinds of link targets and purposes; (iii) a quantitative and qualitative study of the evolution of links and their targets; (iv) a quantitative study of link decay; fixable dead links were collected and pull requests submitted to fix them.",
+  "bukti": [
+   {
+    "kutipan": "We conducted a large-scale study of around 9.6 million links to establish their prevalence, and we used a mixed-methods approach to identify the links' targets, purposes, decay, and evolutionary aspects.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "we conducted (i) a quantitative study of 9,654,702 links from source code comments in 25,925 Git repositories to establish the prevalence of links in source code comments; (ii) a qualitative study of a stratified sample of 1,146 links to determine the kinds of link targets and purposes for including links present in our dataset; (iii) a quantitative and qualitative study to investigate the evolution of links in source code comments and their targets; and (iv) a quantitative study to determine the extent to which links in source code comments are affected by link decay.",
+    "halaman": 10,
+    "bagian": "VII. Conclusion"
+   },
+   {
+    "kutipan": "To fix dead links (RQ7), we collected fixable dead links and submitted pull requests to fix.",
+    "halaman": 9,
+    "bagian": "III.G Fixing Dead Links (RQ7)"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Dataset",
+  "status": "tersedia",
+  "informasi": "9,654,702 links collected from source code comments in 25,925 Git repositories (active software development repositories on GitHub in seven common programming languages: C, C++, Java, JavaScript, Python, PHP and Ruby) using the GHTorrent dataset; a stratified sample of 1,146 links; a statistically representative sample of 372 links investigated with the SOTorrent dataset.",
+  "bukti": [
+   {
+    "kutipan": "by collecting 9,654,702 links from source code comments in 25,925 Git repositories.",
+    "halaman": 1,
+    "bagian": "I. Introduction and Motivation"
+   },
+   {
+    "kutipan": "Using the GHTorrent dataset",
+    "halaman": 2,
+    "bagian": "II.B Data Collection"
+   },
+   {
+    "kutipan": "As common programming languages, we selected seven languages: C, C++, Java, JavaScript, Python, PHP, and Ruby.",
+    "halaman": 2,
+    "bagian": "II.B Data Collection"
+   },
+   {
+    "kutipan": "We then made use of the SOTorrent dataset [8] to investigate the extent to which Stack Overflow content had changed",
+    "halaman": 8,
+    "bagian": "III.E Link Target Evolution (RQ5)"
+   },
+   {
+    "kutipan": "We created a statistically representative sample of 372 links",
+    "halaman": 8,
+    "bagian": "III.E Link Target Evolution (RQ5)"
+   },
+   {
+    "kutipan": "Through a qualitative study of a stratified sample of 1,146 links",
+    "halaman": 1,
+    "bagian": "I. Introduction and Motivation"
+   },
+   {
+    "kutipan": "In this work, we analyzed active software development repositories on GitHub written in common programming languages.",
+    "halaman": 2,
+    "bagian": "II.B Data Collection"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Validation",
+  "status": "tersedia",
+  "informasi": "Sampling with a confidence level of 95% and a confidence interval of 5; the coding guide was checked by the four authors independently coding another 30 links (kappa agreement of 0.81, and 0.70 for the second coding guide); the results of the pull requests serve as a validation that developers care about the maintenance of links in their code.",
+  "bukti": [
+   {
+    "kutipan": "with a confidence level of 95% and a confidence interval of 5.",
+    "halaman": 4,
+    "bagian": "III.B Link Targets (RQ2)"
+   },
+   {
+    "kutipan": "The kappa agreement was 0.81",
+    "halaman": 5,
+    "bagian": "III.B Link Targets (RQ2)"
+   },
+   {
+    "kutipan": "this time leading to a kappa agreement of 0.70",
+    "halaman": 5,
+    "bagian": "III.C Link Purpose (RQ3)"
+   },
+   {
+    "kutipan": "the results can serve as a validation that developers care about the maintenance of links in their code.",
+    "halaman": 2,
+    "bagian": "II.A Research Questions"
+   },
+   {
+    "kutipan": "In the second iteration, the four authors of this paper then independently coded another 30 links from the sample, using the coding guide designed by the first two authors.",
+    "halaman": 5,
+    "bagian": "III.B Link Targets (RQ2)"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main finding",
+  "status": "tersedia",
+  "informasi": "Links are prevalent: in more than 80% of the 25,925 active repositories there exists at least one link; licenses, software homepages and specifications are common types of link targets; links are often included to provide metadata or attribution; links are rarely updated (less than 9%), but many link targets evolve; 9.1% of the link targets of all unique links are not available (404 Not Found); all nine responsive projects accepted the pull requests to fix dead links.",
+  "bukti": [
+   {
+    "kutipan": "We found that links are prevalent in source code repositories, that licenses, software homepages, and specifications are common types of link targets, and that links are often included to provide metadata or attribution. Links are rarely updated, but many link targets evolve. Almost 10% of the links included in source code comments are dead.",
+    "halaman": 1,
+    "bagian": "Abstract"
+   },
+   {
+    "kutipan": "In more than 80% of the 25,925 active repositories written in seven common languages, there exists at least one link in each repository.",
+    "halaman": 3,
+    "bagian": "III.A Prevalence of Links (RQ1)"
+   },
+   {
+    "kutipan": "Links are rarely updated (less than 9%).",
+    "halaman": 7,
+    "bagian": "III.D Link Evolution (RQ4)"
+   },
+   {
+    "kutipan": "We found that 9.1% of the link targets are not available (404 Not Found), considering all unique links.",
+    "halaman": 9,
+    "bagian": "III.F Link Decay (RQ6)"
+   },
+   {
+    "kutipan": "All nine responsive projects accepted our pull requests to fix dead links.",
+    "halaman": 9,
+    "bagian": "III.G Fixing Dead Links (RQ7)"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Main conclusion",
+  "status": "tersedia",
+  "informasi": "Links in source code comments indeed suffer from decay, from insufficient versioning when link targets evolve, and from lack of bidirectional traceability; they can be fragile.",
+  "bukti": [
+   {
+    "kutipan": "Our work has shown that links in source code comments indeed suffer from decay, from insufficient versioning (when link targets evolve), and from lack of bidirectional traceability (which could help avoid decay).",
+    "halaman": 10,
+    "bagian": "VII. Conclusion"
+   },
+   {
+    "kutipan": "Our findings indicate that links in source code comments can indeed be fragile",
+    "halaman": 1,
+    "bagian": "Abstract"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Future direction",
+  "status": "tersedia",
+  "informasi": "Understanding the role of external sources for software development; further studies of source code comments; tool support for external source referencing, tracking and updating.",
+  "bukti": [
+   {
+    "kutipan": "there are many open avenues for future work: understanding the role of external sources for software development, further studies of source code comments, and tool support for external source referencing, to name a few.",
+    "halaman": 10,
+    "bagian": "VII. Conclusion"
+   },
+   {
+    "kutipan": "Tool support for external source referencing, tracking, and updating.",
+    "halaman": 9,
+    "bagian": "IV. Recommendations"
+   },
+   {
+    "kutipan": "Similar tool support for external source referencing is a future direction of our research.",
+    "halaman": 10,
+    "bagian": "VI. Related Work"
+   }
+  ],
+  "catatan": ""
+ },
+ {
+  "aspek": "Limitation",
+  "status": "tersedia",
+  "informasi": "Links located across multiple lines cannot be extracted, since links were identified per line; the findings cannot be generalized to industry nor open source projects in general, since some open source repositories are hosted outside of GitHub; the purpose of a link had to be extrapolated from its context in the source code alone, without being able to interview the contributor who added the link.",
+  "bukti": [
+   {
+    "kutipan": "Since we identified links per line in source code comments, links located across multiple lines cannot be extracted.",
+    "halaman": 9,
+    "bagian": "V. Threats to Validity"
+   },
+   {
+    "kutipan": "we cannot generalize our findings to industry nor open source projects in general; some open source repositories are hosted outside of GitHub, e.g., on GitLab or private servers.",
+    "halaman": 9,
+    "bagian": "V. Threats to Validity"
+   },
+   {
+    "kutipan": "The somewhat lower agreement can be explained by the need to extrapolate the purpose of a link from its context in the source code alone, without being able to interview the contributor who added the link.",
+    "halaman": 5,
+    "bagian": "III.C Link Purpose (RQ3)"
+   }
+  ],
+  "catatan": ""
+ }
+]

@@ -1,0 +1,21 @@
+{
+ "nama": "Refined Prompt (RP)",
+ "dasar": "Baseline Prompt (BP) = rag.build_messages, protokol v1.0",
+ "sisipan": "Dua baris disisipkan setelah baris \"Aspect rule\": \"Aspect boundary: <batas aspek>\" dan baris batas panjang.",
+ "batas_panjang": "Write \"information\" in one to three sentences.",
+ "batas_aspek": {
+  "Research problem": "Report the issue or difficulty that the study addresses (what is wrong, missing, or hard in practice). Do not write it as an aim (do not start with 'To ...'), do not list research questions, and do not report only the shortcomings of previous studies.",
+  "Research objective": "Report the aim stated by the authors for the current study. Do not include results, achieved contributions, or future work.",
+  "Research questions": "Report only research questions that the authors explicitly state, numbered RQ1, RQ2, ... in their original order. Do not turn objectives into questions.",
+  "Research contribution": "Report what the authors claim as new (method, artifact, system, or knowledge). Do not include result values or future work.",
+  "Previous method": "Report methods, techniques, or tools attributed to other studies. Do not include the current study's own method, and do not include the motivation or gap of the current study.",
+  "Research gap": "Report the shortcoming of previous work or knowledge that motivates the study. Do not report the current study's aim, its findings, or its own limitations.",
+  "Research design": "Report the main steps or plan of the current study (approach, data collection, analysis). Do not report methods of other studies and do not report results.",
+  "Dataset": "Report the data or research objects actually used by the current study (names, sources, sizes, versions). Do not report data processing steps or data used only in other studies.",
+  "Validation": "Report how the current study evaluated its approach or results: setup, baselines, metrics, statistical tests. Do not report the results themselves, metrics found only in reviewed literature, or threats to validity.",
+  "Main finding": "Report the main results with their values, directions, and conditions. Do not report threats to validity, the research problem, or general conclusions.",
+  "Main conclusion": "Report the authors' conclusions drawn from their results. Do not include future work, deployment considerations, or a repeated list of all numbers.",
+  "Future direction": "Report only work that the authors explicitly plan or suggest for the future. Do not include conclusions, results, or current limitations.",
+  "Limitation": "Report limitations or threats to validity of the current study acknowledged by the authors. Do not report weaknesses of other studies, research gaps, or future work."
+ }
+}
